@@ -15,3 +15,7 @@ If the answers is yes to any of the points above you should NOT enter the issue 
   * Did I include the operating system I am using?
   * Did I include the steps to reproduce the problem?
   * DO NOT log multiple issues in one!
+
+
+Now that you have read and understood the rules click on the link below to go to the issues repository:
+https://github.com/wow-mania/Redemption/issues
