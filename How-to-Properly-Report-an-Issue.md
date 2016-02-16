@@ -16,6 +16,8 @@ If the answers is yes to any of the points above you should NOT enter the issue 
   * Are you using the latest Launcher?
   * Did I include the operating system I am using?
   * Did I include the steps to reproduce the problem?
+  * Include NPC/Item/Spell names (or IDs) from wowhead.com
+  * Be descriptive and precise.
   * DO NOT log multiple issues in one!
 
 
