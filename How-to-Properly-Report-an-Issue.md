@@ -1,4 +1,4 @@
-# This is a simple guideline on how to report an issue in a way that it makes it easier for us to reproduce and fix.
+### This is a simple guideline on how to report an issue in a way that it makes it easier for us to reproduce and fix.
 
 **Before anything you must:**
 
