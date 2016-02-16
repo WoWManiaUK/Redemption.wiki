@@ -1,6 +1,6 @@
-These are simple guidelines on how to report an issue in a way that it makes it easier for us to reproduce and fix.
+# This is a simple guideline on how to report an issue in a way that it makes it easier for us to reproduce and fix.
 
-Before anything you must:
+**Before anything you must:**
 
   * Search for an existing issue before reporting a problem as a new issue.
   * Is it a personal or character specific issue?
@@ -8,9 +8,10 @@ Before anything you must:
 
 If the answers is yes to any of the points above you should NOT enter the issue here. Open a ticket.
 
-Proper issue self checklist:
+**Proper issue self checklist:**
 
   * Are you using our client?
   * Are you using the latest Launcher?
   * Did I include the operating system I am using?
   * Did I include the steps to reproduce the problem?
+  * DO NOT log multiple issues in one!
