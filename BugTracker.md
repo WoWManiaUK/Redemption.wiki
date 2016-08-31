@@ -70,6 +70,7 @@ This list has been updated on: August 31th, 2016.
 |[I've Got a Flying Machine!](http://www.wow-mania.com/armory/?quest=11390)|Quest|Confirmed|Normal|[#196](https://github.com/wow-mania/Redemption/issues/196)
 |[Jagged Shards](http://www.wow-mania.com/armory/?quest=13136)|Quest|Unconfirmed|Normal|
 |[Just Following Orders](http://www.wow-mania.com/armory/?quest=12540)|Quest|Confirmed|Normal|[#191](https://github.com/wow-mania/Redemption/issues/191)
+|[Karazhan - Attumen the Huntsmen](http://www.wow-mania.com/armory/?npc=15550)|Raid|Confirmed|High|[#259](https://github.com/wow-mania/Redemption/issues/259)
 |[Keeping Pace](http://www.wow-mania.com/armory/?quest=1190)|Quest|Confirmed|Normal|[#212](https://github.com/wow-mania/Redemption/issues/212)
 |[Kharan's Tale](http://www.wow-mania.com/armory/?quest=4342)|Quest|Unconfirmed|Normal|
 |[Kurzen's Mystery](http://www.wow-mania.com/armory/?quest=207)|Quest|Confirmed|Normal|[#156](https://github.com/wow-mania/Redemption/issues/156)
@@ -97,6 +98,7 @@ This list has been updated on: August 31th, 2016.
 |[Return to the Earth](http://www.wow-mania.com/armory/?quest=12449)|Quest|Unconfirmed|Normal|
 |[Rise, Obsidion!](http://www.wow-mania.com/armory/?quest=3566)|Quest|Confirmed|Normal|[#154](https://github.com/wow-mania/Redemption/issues/154)
 |[Rivenwood Captives](http://www.wow-mania.com/armory/?quest=11296)|Quest|Confirmed|Normal|[#236](https://github.com/wow-mania/Redemption/issues/236)
+|[Ruby Sanctum - Halion](http://www.wow-mania.com/armory/?npc=39863)|Raid|Confirmed|High|[#220](https://github.com/wow-mania/Redemption/issues/220)
 |[Sarathstra, Scourge of the North](http://www.wow-mania.com/armory/?quest=12097)|Quest|Confirmed|Normal|[#214](https://github.com/wow-mania/Redemption/issues/214)
 |[Scarlet Diversions](http://www.wow-mania.com/armory/?quest=5096)|Quest|Confirmed|Normal|[#189](https://github.com/wow-mania/Redemption/issues/189)
 |[Seeds of the Blacksouled Keepers](http://www.wow-mania.com/armory/?quest=11319)|Quest|Confirmed|Normal|[#201](https://github.com/wow-mania/Redemption/issues/201)
