@@ -10,6 +10,7 @@ This list has been updated on: August 31th, 2016.
 
 |Name                           |Category|Status|Priority|GitHub|Expected fix date|
 |:------------------------------|:------:|:----:|:------:|:----:|:---------------:|
+|[Assault by Ground, A & H](http://www.wow-mania.com/armory/?quest=13301)|Quest|Fixed|Normal|[#250](https://github.com/wow-mania/Redemption/issues/250)|August 25th, 2016
 |Ulduar |Raid |Confirmed|High
 |The Oracles quest chain|Quest|Confirmed| High
 |[Among the Champions](http://www.wow-mania.com/armory/?quest=13811)|Quest|Doable!|Normal|[#268](https://github.com/wow-mania/Redemption/issues/268)
