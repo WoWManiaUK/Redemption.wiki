@@ -106,4 +106,6 @@ This list has been updated on: August 31th, 2016.
 |[The Frost Wyrm and its Master](http://www.wow-mania.com/armory/?quest=11267)|Quest|Confirmed|Normal|[#194](https://github.com/wow-mania/Redemption/issues/194)
 |[The Great Fras Siabi](http://www.wow-mania.com/armory/?quest=5214)|Quest|Confirmed|Normal|[#100](https://github.com/wow-mania/Redemption/issues/100)
 |[The Jig is Up](http://www.wow-mania.com/armory/?quest=11471)|Quest|Confirmed|Normal|[#164](https://github.com/wow-mania/Redemption/issues/164)
+|[The Last Line Of Defense](http://www.wow-mania.com/armory/?quest=13086)|Quest|Confirmed|Normal|[#263](https://github.com/wow-mania/Redemption/issues/263)
+|[The Light of Dawn](http://www.wow-mania.com/armory/?quest=12801)|Quest|Confirmed|High|[#16](https://github.com/wow-mania/Redemption/issues/16)
 
