@@ -1,1 +1,0 @@
-When the status is Doable! we've confirmed the bug, but there is a workaround which enables you to finish it yourself. Quests with the Doable! label are not to be completed by GM's.
