@@ -157,3 +157,8 @@ This list has been updated on: August 31th, 2016.
 |[Return to the Earth](http://www.wow-mania.com/armory/?quest=12449)|Quest|Unconfirmed|Normal|
 |[Shadow Vault Decree](http://www.wow-mania.com/armory/?quest=12943)|Quest|Unconfirmed|Normal|
 |[Static Shock Troops: the Bombardment](http://www.wow-mania.com/armory/?quest=13404)|Quest|Unconfirmed|Normal|
+|[Steamtank Surprise](http://www.wow-mania.com/armory/?quest=12326)|Quest|Unconfirmed|Normal|
+|[Taming the Beast](http://www.wow-mania.com/armory/?quest=6085)|Quest|Unconfirmed|Normal|
+|[That Which Creates Can Also Destroy](http://www.wow-mania.com/armory/?quest=12459)|Quest|Unconfirmed|Normal|
+|[The Balance of Light and Shadow](http://www.wow-mania.com/armory/?quest=7622)|Quest|Unconfirmed|Normal|
+|[The Grand Melee](http://www.wow-mania.com/armory/?quest=13745)|Quest|Unconfirmed|Normal|
