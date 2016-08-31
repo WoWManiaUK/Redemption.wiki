@@ -97,8 +97,10 @@ This list has been updated on: August 31th, 2016.
 |[Suntara Stones](http://www.wow-mania.com/armory/?quest=3367)|Quest|Fixed|Normal|[#299](https://github.com/wow-mania/Redemption/issues/299)|August 25th, 2016
 |[Territorial Trespass](http://www.wow-mania.com/armory/?quest=13051)|Quest|Doable!|Normal|[#121](https://github.com/wow-mania/Redemption/issues/121)
 |[Test of Lore, A & H](http://www.wow-mania.com/armory/?quest=6627)|Quest|Doable|Normal|[#34](https://github.com/wow-mania/Redemption/issues/34)
+|[That Which Creates Can Also Destroy](http://www.wow-mania.com/armory/?quest=12459)|Quest|Unconfirmed|Normal|
 |[The Air Stands Still](http://www.wow-mania.com/armory/?quest=13125)|Quest|Doable!|Normal|[#287](https://github.com/wow-mania/Redemption/issues/287)
 |[The Art of Being a Water Terror](http://www.wow-mania.com/armory/?quest=13091)|Quest|Confirmed|Normal|[#151](https://github.com/wow-mania/Redemption/issues/151)
+|[The Balance of Light and Shadow](http://www.wow-mania.com/armory/?quest=7622)|Quest|Unconfirmed|Normal|
 |[The Basilisk's Bite](http://www.wow-mania.com/armory/?quest=2601)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
 |[The Big Bone Worm](http://www.wow-mania.com/armory/?quest=10930)|Quest|Confirmed|Normal|[97](https://github.com/wow-mania/Redemption/issues/97)
 |[The Black Knight's Fall](http://www.wow-mania.com/armory/?quest=13664)|Quest|Doable!|Normal|[#301](https://github.com/wow-mania/Redemption/issues/301)
@@ -110,10 +112,14 @@ This list has been updated on: August 31th, 2016.
 |[The Denouncement](http://www.wow-mania.com/armory/?quest=12273)|Quest|Confirmed|Normal|[#227](https://github.com/wow-mania/Redemption/issues/227)
 |[The Drakkensryd](http://www.wow-mania.com/armory/?quest=12886)|Quest|Doable!|Normal|[#264](https://github.com/wow-mania/Redemption/issues/264)
 |[The Fallen Sisters](http://www.wow-mania.com/armory/?quest=11314)|Quest|Confirmed|Normal|[#166](https://github.com/wow-mania/Redemption/issues/166)
-[The Fate of Kagrosh](http://www.wow-mania.com/armory/?quest=10601)|Quest|Confirmed|Normal|[#176](https://github.com/wow-mania/Redemption/issues/176)
+|[The Fate of Bloodbane](http://www.wow-mania.com/armory/?quest=13164)|Quest|Unconfirmed|Normal|
+|[The Fate of Kagrosh](http://www.wow-mania.com/armory/?quest=10601)|Quest|Confirmed|Normal|[#176](https://github.com/wow-mania/Redemption/issues/176)
 |[The Fel and the Furious](http://www.wow-mania.com/armory/?quest=10612)|Quest|Confirmed|Normal|[#17](https://github.com/wow-mania/Redemption/issues/17)
+|[The Flesh Giant Champion](http://www.wow-mania.com/armory/?quest=13235)|Quest|Unconfirmed|Normal|
 |[The Frost Wyrm and its Master](http://www.wow-mania.com/armory/?quest=11267)|Quest|Confirmed|Normal|[#194](https://github.com/wow-mania/Redemption/issues/194)
+|[The Grand Melee](http://www.wow-mania.com/armory/?quest=13745)|Quest|Unconfirmed|Normal|
 |[The Great Fras Siabi](http://www.wow-mania.com/armory/?quest=5214)|Quest|Confirmed|Normal|[#100](https://github.com/wow-mania/Redemption/issues/100)
+|[The Halls Of Reflection, A & H](http://www.wow-mania.com/armory/?quest=24480)|Quest|Unconfirmed|Normal|
 |[The Iron Colossus](http://www.wow-mania.com/armory/?quest=13007)|Quest|Fixed|Normal|[#152](https://github.com/wow-mania/Redemption/issues/152)|August 25th, 2016
 |[The Jig is Up](http://www.wow-mania.com/armory/?quest=11471)|Quest|Confirmed|Normal|[#164](https://github.com/wow-mania/Redemption/issues/164)
 |[The Last Line Of Defense](http://www.wow-mania.com/armory/?quest=13086)|Quest|Confirmed|Normal|[#263](https://github.com/wow-mania/Redemption/issues/263)
@@ -125,14 +131,19 @@ This list has been updated on: August 31th, 2016.
 |[The Scepter of Celebras](http://www.wow-mania.com/armory/?quest=7046)|Quest|Confirmed|Normal|[#188](https://github.com/wow-mania/Redemption/issues/188)
 |[The Smallest Creatures](http://www.wow-mania.com/armory/?quest=10720)|Quest|Confirmed|Normal|[#54](https://github.com/wow-mania/Redemption/issues/54)
 |[The Stones of Vekh'nir](http://www.wow-mania.com/armory/?quest=10565)|Quest|Confirmed|Normal|[#296](https://github.com/wow-mania/Redemption/issues/296)
+|[The Storm King's Vengeance](http://www.wow-mania.com/armory/?quest=12919)|Quest|Unconfirmed|Normal|
+|[The Sum is Greater than the Parts](http://www.wow-mania.com/armory/?quest=13043)|Quest|Unconfirmed|Normal|
 |[The Thane of Voldrune](http://www.wow-mania.com/armory/?quest=12255)|Quest|Confirmed|Low|[#62](https://github.com/wow-mania/Redemption/issues/62)
 |[The Valiant's Challenge, ALL versions](http://www.wow-mania.com/armory/?quest=13669)|Quest|Doable!|Normal|[#271](https://github.com/wow-mania/Redemption/issues/271)
 |[They Grow Up So Fast](http://www.wow-mania.com/armory/?quest=13906)|Quest|Confirmed|Normal|[#177](https://github.com/wow-mania/Redemption/issues/177)
+|[Threat From Above](http://www.wow-mania.com/armory/?quest=13812)|Quest|Unconfirmed|Normal|
 |[Thrusting Hodir's Spear](http://www.wow-mania.com/armory/?quest=13003)|Quest|Confirmed|Normal|[#81](https://github.com/wow-mania/Redemption/issues/81)
 |[Trial of the Naaru: Tenacity](http://www.wow-mania.com/armory/?quest=10886)|Quest|Confirmed|Normal|[#222](https://github.com/wow-mania/Redemption/issues/222)
+|[Trial of the Sea Lion](http://www.wow-mania.com/armory/?quest=30)|Quest|Unconfirmed|Normal|
 |[Troll Patrol: High Standards](http://www.wow-mania.com/armory/?quest=12502)|Quest|Confirmed|Normal|[#150](https://github.com/wow-mania/Redemption/issues/150)
 |[Turning Point](http://www.wow-mania.com/armory/?quest=10507)|Quest|Confirmed|Normal|[#223](https://github.com/wow-mania/Redemption/issues/223)
 |Ulduar |Raid |Confirmed|High
+|[Unholy Infusion](http://www.wow-mania.com/armory/?quest=24749)|Quest|Unconfirmed|Normal|
 |[Untold Truths](http://www.wow-mania.com/armory/?quest=11614)|Quest|Confirmed|Normal|[#285](https://github.com/wow-mania/Redemption/issues/285)
 |[Ursius of the Shardtooth](http://www.wow-mania.com/armory/?quest=5054)|Quest|Confirmed|Normal|[#286](https://github.com/wow-mania/Redemption/issues/286)
 |[Vulture's Vigor](http://www.wow-mania.com/armory/?quest=2603)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
@@ -163,14 +174,13 @@ This list has been updated on: August 31th, 2016.
 |[Static Shock Troops: the Bombardment](http://www.wow-mania.com/armory/?quest=13404)|Quest|Unconfirmed|Normal|
 |[Steamtank Surprise](http://www.wow-mania.com/armory/?quest=12326)|Quest|Unconfirmed|Normal|
 |[Taming the Beast](http://www.wow-mania.com/armory/?quest=6085)|Quest|Unconfirmed|Normal|
-|[That Which Creates Can Also Destroy](http://www.wow-mania.com/armory/?quest=12459)|Quest|Unconfirmed|Normal|
-|[The Balance of Light and Shadow](http://www.wow-mania.com/armory/?quest=7622)|Quest|Unconfirmed|Normal|
-|[The Grand Melee](http://www.wow-mania.com/armory/?quest=13745)|Quest|Unconfirmed|Normal|
-|[The Fate of Bloodbane](http://www.wow-mania.com/armory/?quest=13164)|Quest|Unconfirmed|Normal|
-|[The Flesh Giant Champion](http://www.wow-mania.com/armory/?quest=13235)|Quest|Unconfirmed|Normal|
-|[The Halls Of Reflection, A & H](http://www.wow-mania.com/armory/?quest=24480)|Quest|Unconfirmed|Normal|
-|[The Storm King's Vengeance](http://www.wow-mania.com/armory/?quest=12919)|Quest|Unconfirmed|Normal|
-|[The Sum is Greater than the Parts](http://www.wow-mania.com/armory/?quest=13043)|Quest|Unconfirmed|Normal|
-|[Threat From Above](http://www.wow-mania.com/armory/?quest=13812)|Quest|Unconfirmed|Normal|
-|[Trial of the Sea Lion](http://www.wow-mania.com/armory/?quest=30)|Quest|Unconfirmed|Normal|
-|[Unholy Infusion](http://www.wow-mania.com/armory/?quest=24749)|Quest|Unconfirmed|Normal|
+
+
+
+
+
+
+
+
+
+
