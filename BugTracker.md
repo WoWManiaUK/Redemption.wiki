@@ -1,7 +1,7 @@
 ###**_UNDER CONSTRUCTION!_**
 
 <a href="http://imgur.com/vFUK6qB"><img src="http://i.imgur.com/vFUK6qB.png" title="source: imgur.com" /></a>
-### Welcome to the WoW-Mania Bugtracker.
+### Welcome to the WoW-Mania BugTracker.
 All known 'bugs' are labeled underneath. When the status is Doable! we've confirmed the bug, but there is a workaround which enables you to finish it yourself. Quests with the Doable! label are not to be completed by GM's. Please check the GitHub report to see what the workaround is. 
 
 If you want to report a bug, please read the topic [How to Properly Report an Issue](https://github.com/wow-mania/Redemption/wiki/How-to-Properly-Report-an-Issue) first.
@@ -124,4 +124,10 @@ This list has been updated on: August 31th, 2016.
 |[Untold Truths](http://www.wow-mania.com/armory/?quest=11614)|Quest|Confirmed|Normal|[#285](https://github.com/wow-mania/Redemption/issues/285)
 |[Ursius of the Shardtooth](http://www.wow-mania.com/armory/?quest=5054)|Quest|Confirmed|Normal|[#286](https://github.com/wow-mania/Redemption/issues/286)
 |[Vulture's Vigor](http://www.wow-mania.com/armory/?quest=2603)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
-
+|[Waste Not, Want Not](http://www.wow-mania.com/armory/?quest=10055)|Quest|Confirmed|Normal|[#219](https://github.com/wow-mania/Redemption/issues/219)
+|[Watts My Target](http://www.wow-mania.com/armory/?quest=13381)|Quest|Confirmed|Normal|[#42](https://github.com/wow-mania/Redemption/issues/42)
+|[We Call Him Steelfeather](http://www.wow-mania.com/armory/?quest=11418)|Quest|Confirmed|Normal|[#195](https://github.com/wow-mania/Redemption/issues/195)
+|[We Have the Power, A & H](http://www.wow-mania.com/armory/?quest=12131)|Quest|Doable!|Normal|[#283](https://github.com/wow-mania/Redemption/issues/283)
+|[Will of the Titans](http://www.wow-mania.com/armory/?quest=12705)|Quest|Confirmed|Normal|[#48](https://github.com/wow-mania/Redemption/issues/48)
+|[You, Robot](http://www.wow-mania.com/armory/?quest=10248)|Quest|Confirmed|Normal|[#153](https://github.com/wow-mania/Redemption/issues/153)
+|[Zero Tolerance](http://www.wow-mania.com/armory/?quest=12686)|Quest|Confirmed|Normal|[#157](https://github.com/wow-mania/Redemption/issues/157)
