@@ -8,3 +8,6 @@ All known 'bugs' are labeled underneath. This list has been updated on: August 3
 |[A Boar's Vitality](http://www.wow-mania.com/armory/?quest=2583) |Quest |Confirmed |Normal |[#267](https://github.com/wow-mania/Redemption/issues/267)
 |[Amped For Revolt!](http://www.wow-mania.com/armory/?quest=13374) |Quest |Confirmed |Normal |[#42](https://github.com/wow-mania/Redemption/issues/42)
 |[An Apexis Relic](http://www.wow-mania.com/armory/?quest=11058) |Quest |Confirmed |Normal |[#148](https://github.com/wow-mania/Redemption/issues/148)
+|[An End to the Suffering](http://www.wow-mania.com/armory/?quest=12647) |Quest |Confirmed |Normal |[#206](https://github.com/wow-mania/Redemption/issues/206)
+|[Anatoly Will Talk](http://www.wow-mania.com/armory/?quest=12330) |Quest |Confirmed |Normal |[#167](https://github.com/wow-mania/Redemption/issues/167)
+|[Beat Bartleby](http://www.wow-mania.com/armory/?quest=1640) |Quest |Confirmed |Normal|[#163](https://github.com/wow-mania/Redemption/issues/163)
