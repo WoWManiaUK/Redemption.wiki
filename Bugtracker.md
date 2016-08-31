@@ -1,9 +1,9 @@
 <a href="http://imgur.com/vFUK6qB"><img src="http://i.imgur.com/vFUK6qB.png" title="source: imgur.com" /></a>
-### Welcome to the Bugtracker
+### Welcome to the WoW-Mania Bugtracker.
 All known 'bugs' are labeled underneath. When the status is Doable! we've confirmed the bug, but there is a workaround which enables you to finish it yourself. Quests with the Doable! label are not to be completed by GM's. This list has been updated on: August 31th, 2016.
 
-|Name                           |Category  |Status  |Priority  |GitHub |Expected fix date |
-|:------------------------------|:--------:|:------:|:--------:|:-----:|:----------------:|
+|Name                           |Category|Status|Priority|GitHub|Expected fix date|
+|:------------------------------|:------:|:----:|:------:|:----:|:---------------:|
 |Ulduar |Raid |Confirmed|High
 |The Oracles quest chain|Quest|Confirmed| High
 |[Among the Champions](http://www.wow-mania.com/armory/?quest=13811)|Quest|Doable!|Normal|[#268](https://github.com/wow-mania/Redemption/issues/268)
@@ -21,5 +21,5 @@ All known 'bugs' are labeled underneath. When the status is Doable! we've confir
 |[Cold Hearted](http://www.wow-mania.com/armory/?quest=12856)|Quest|Doable!|Normal|[#269](https://github.com/wow-mania/Redemption/issues/269)
 |[Dahlia's Tears](http://www.wow-mania.com/armory/?quest=13078)|Quest|Confirmed|Normal|[#243](https://github.com/wow-mania/Redemption/issues/243)
 |[Destroy Naberius](http://www.wow-mania.com/armory/?quest=10320)|Quest|Confirmed|Normal|[#218](https://github.com/wow-mania/Redemption/issues/218)
-
+|[Dimensius the All-Devouring](http://www.wow-mania.com/armory/?quest=10439)|Quest|Confirmed|Normal|[#294](https://github.com/wow-mania/Redemption/issues/294)
 
