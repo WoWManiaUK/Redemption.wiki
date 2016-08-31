@@ -29,3 +29,4 @@ This list has been updated on: August 31th, 2016.
 |[Dragonmaw Race: The Ballad of Oldie McOld](http://www.wow-mania.com/armory/?quest=11064)|Quest|Corfirmed|Normal|[#274](https://github.com/wow-mania/Redemption/issues/274)
 |[Dragonmaw Race: Trope the Filth-Belcher](http://www.wow-mania.com/armory/?quest=11067)|Quest|Confirmed|Normal|[#275](https://github.com/wow-mania/Redemption/issues/275)
 |[Dragonmaw Race: Wing Commander Ichman](http://www.wow-mania.com/armory/?quest=11069)|Quest|Confirmed|Normal|[#277](https://github.com/wow-mania/Redemption/issues/277)
+|[Dragonmaw Race: Wing Commander Mulverick](http://www.wow-mania.com/armory/?quest=11070)|Quest|Confirmed|Normal|[#278](https://github.com/wow-mania/Redemption/issues/278)
