@@ -9,23 +9,14 @@ If you want to report a bug, please read the topic [How to Properly Report an Is
 This list has been updated on: August 31th, 2016.
 
 |Name                           |Category|Status|Priority|GitHub|(Expected) fix date|
-|:------------------------------|:------:|:----:|:------:|:----:|:---------------:|
-|[Assault by Ground, A & H](http://www.wow-mania.com/armory/?quest=13301)|Quest|Fixed|Normal|[#250](https://github.com/wow-mania/Redemption/issues/250)|August 25th, 2016
-|[Skywing](http://www.wow-mania.com/armory/?quest=10898)|Quest|Fixed|Normal|[#246](https://github.com/wow-mania/Redemption/issues/246)|August 25th, 2016
-|[Suntara Stones](http://www.wow-mania.com/armory/?quest=3367)|Quest|Fixed|Normal|[#299](https://github.com/wow-mania/Redemption/issues/299)|August 25th, 2016
-|[The Iron Colossus](http://www.wow-mania.com/armory/?quest=13007)|Quest|Fixed|Normal|[#152](https://github.com/wow-mania/Redemption/issues/152)|August 25th, 2016
-|[Filling the Cages](http://www.wow-mania.com/armory/?quest=11984)|Quest|Pending|Normal|[#295](https://github.com/wow-mania/Redemption/issues/295)|August 31th, 2016
-|[Foolish Endeavors](http://www.wow-mania.com/armory/?quest=11705)|Quest|Pending|Normal|[#291](https://github.com/wow-mania/Redemption/issues/291)|August 26th, 2016
-|[Get to Getry](http://www.wow-mania.com/armory/?quest=11703)|Quest|Pending|Normal|[#290](https://github.com/wow-mania/Redemption/issues/290)|August 26th, 2016
-|[Springing the Trap](http://www.wow-mania.com/armory/?quest=11969)|Quest|Pending|Normal|[#297](https://github.com/wow-mania/Redemption/issues/297)|August 31th, 2016
-|Ulduar |Raid |Confirmed|High
-|The Oracles quest chain|Quest|Confirmed| High
+|:------------------------------|:------:|:----:|:------:|:----:|:-----------------:|
 |[Among the Champions](http://www.wow-mania.com/armory/?quest=13811)|Quest|Doable!|Normal|[#268](https://github.com/wow-mania/Redemption/issues/268)
 |[A Boar's Vitality](http://www.wow-mania.com/armory/?quest=2583)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
 |[Amped For Revolt!](http://www.wow-mania.com/armory/?quest=13374)|Quest|Confirmed|Normal|[#42](https://github.com/wow-mania/Redemption/issues/42)
 |[An Apexis Relic](http://www.wow-mania.com/armory/?quest=11058)|Quest|Confirmed|Normal|[#148](https://github.com/wow-mania/Redemption/issues/148)
 |[An End to the Suffering](http://www.wow-mania.com/armory/?quest=12647)|Quest|Confirmed|Normal|[#206](https://github.com/wow-mania/Redemption/issues/206)
 |[Anatoly Will Talk](http://www.wow-mania.com/armory/?quest=12330)|Quest|Confirmed|Normal|[#167](https://github.com/wow-mania/Redemption/issues/167)
+|[Assault by Ground, A & H](http://www.wow-mania.com/armory/?quest=13301)|Quest|Fixed|Normal|[#250](https://github.com/wow-mania/Redemption/issues/250)|August 25th, 2016
 |[Beat Bartleby](http://www.wow-mania.com/armory/?quest=1640)|Quest|Confirmed|Normal|[#163](https://github.com/wow-mania/Redemption/issues/163)
 |[Betrayal](http://www.wow-mania.com/armory/?quest=12713)|Quest|Confirmed|Normal|[#302](https://github.com/wow-mania/Redemption/issues/302)
 |[Blinding the Eyes in the Sky](http://www.wow-mania.com/armory/?quest=13313)|Quest|Doable!|Normal|[#282](https://github.com/wow-mania/Redemption/issues/282)
@@ -35,6 +26,7 @@ This list has been updated on: August 31th, 2016.
 |[Captain Tyralius](http://www.wow-mania.com/armory/?quest=10422)|Quest|Confirmed|Normal|[#229](https://github.com/wow-mania/Redemption/issues/229)
 |[Cold Hearted](http://www.wow-mania.com/armory/?quest=12856)|Quest|Doable!|Normal|[#269](https://github.com/wow-mania/Redemption/issues/269)
 |[Dahlia's Tears](http://www.wow-mania.com/armory/?quest=13078)|Quest|Confirmed|Normal|[#243](https://github.com/wow-mania/Redemption/issues/243)
+|[Desecration](http://www.wow-mania.com/armory/?spell=55667)|Talent|Unconfirmed|Normal|[#293](https://github.com/wow-mania/Redemption/issues/293)
 |[Destroy Naberius](http://www.wow-mania.com/armory/?quest=10320)|Quest|Confirmed|Normal|[#218](https://github.com/wow-mania/Redemption/issues/218)
 |[Dimensius the All-Devouring](http://www.wow-mania.com/armory/?quest=10439)|Quest|Confirmed|Normal|[#294](https://github.com/wow-mania/Redemption/issues/294)
 |[Dragonmaw Race: Captain Skyshatter](http://www.wow-mania.com/armory/?quest=11071)|Quest|Confirmed|Normal|[#279](https://github.com/wow-mania/Redemption/issues/279)
@@ -47,13 +39,16 @@ This list has been updated on: August 31th, 2016.
 |[Escape from the Staging Grounds](http://www.wow-mania.com/armory/?quest=10425)|Quest|Confirmed|Normal|[#228](https://github.com/wow-mania/Redemption/issues/228)
 |[Fate, Up Against Your Will](http://www.wow-mania.com/armory/?quest=13369)|Quest|Confirmed|Normal|[#143](https://github.com/wow-mania/Redemption/issues/143)
 |[Fervor of the Frostborn](http://www.wow-mania.com/armory/?quest=12874)|Quest|Confirmed|Normal|[#231](https://github.com/wow-mania/Redemption/issues/231)
+|[Filling the Cages](http://www.wow-mania.com/armory/?quest=11984)|Quest|Pending|Normal|[#295](https://github.com/wow-mania/Redemption/issues/295)|August 31th, 2016
 |[Fire At Will!](http://www.wow-mania.com/armory/?quest=10911)|Quest|Confirmed|Normal|[#116](https://github.com/wow-mania/Redemption/issues/116)
+|[Foolish Endeavors](http://www.wow-mania.com/armory/?quest=11705)|Quest|Pending|Normal|[#291](https://github.com/wow-mania/Redemption/issues/291)|August 26th, 2016
 |[Free Your Mind](http://www.wow-mania.com/armory/?quest=12893)|Quest|Confirmed|Normal|[#175](https://github.com/wow-mania/Redemption/issues/175)
 |[Fresh Remounts](http://www.wow-mania.com/armory/?quest=12214)|Quest|Confirmed|Normal|[#88](https://github.com/wow-mania/Redemption/issues/88)
 |[Fringe Science Benefits](http://www.wow-mania.com/armory/?quest=13373)|Quest|Confirmed|Normal|[#42](https://github.com/wow-mania/Redemption/issues/42)
 |[From the Depths of Azjol-Nerub](http://www.wow-mania.com/armory/?quest=12036)|Quest|Confirmed|Normal|[#193](https://github.com/wow-mania/Redemption/issues/193)
 |[Fuel for the Fire](http://www.wow-mania.com/armory/?quest=12690)|Quest|Doable!|Normal|[#298](https://github.com/wow-mania/Redemption/issues/298)
 |[Gerenzo's Orders](http://www.wow-mania.com/armory/?quest=1090)|Quest|Confirmed|Normal|[#242](https://github.com/wow-mania/Redemption/issues/242)
+|[Get to Getry](http://www.wow-mania.com/armory/?quest=11703)|Quest|Pending|Normal|[#290](https://github.com/wow-mania/Redemption/issues/290)|August 26th, 2016
 |[Gizelton Caravan](http://www.wow-mania.com/armory/?quest=5943)|Quest|Confirmed|Normal|[#261](https://github.com/wow-mania/Redemption/issues/261)
 |[Guardian of the Monument](http://www.wow-mania.com/armory/?quest=11059)|Quest|Confirmed|Normal|[#185](https://github.com/wow-mania/Redemption/issues/185)
 |[Heated Battle](http://www.wow-mania.com/armory/?quest=12448)|Quest|Confirmed|Normal|[#224](https://github.com/wow-mania/Redemption/issues/224)
@@ -88,13 +83,16 @@ This list has been updated on: August 31th, 2016.
 |[Scarlet Diversions](http://www.wow-mania.com/armory/?quest=5096)|Quest|Confirmed|Normal|[#189](https://github.com/wow-mania/Redemption/issues/189)
 |[Seeds of the Blacksouled Keepers](http://www.wow-mania.com/armory/?quest=11319)|Quest|Confirmed|Normal|[#201](https://github.com/wow-mania/Redemption/issues/201)
 |[Shred the Alliance](http://www.wow-mania.com/armory/?quest=12270)|Quest|Confirmed|Normal|[#232](https://github.com/wow-mania/Redemption/issues/232)
+|[Skywing](http://www.wow-mania.com/armory/?quest=10898)|Quest|Fixed|Normal|[#246](https://github.com/wow-mania/Redemption/issues/246)|August 25th, 2016
 |[Slay Loguhn](http://www.wow-mania.com/armory/?quest=11959)|Quest|Confirmed|Normal|[#149](https://github.com/wow-mania/Redemption/issues/149)
 |[Snickerfang Jowls](http://www.wow-mania.com/armory/?quest=2581)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
 |[Sniffing Out the Perpetrator, A & H](http://www.wow-mania.com/armory/?quest=12855)|Quest|Confirmed|Normal|[#288](https://github.com/wow-mania/Redemption/issues/288)
 |[Spirit of the Boar](http://www.wow-mania.com/armory/?quest=2584)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
 |[Spiritual Domination](http://www.wow-mania.com/armory/?quest=2604)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
+|[Springing the Trap](http://www.wow-mania.com/armory/?quest=11969)|Quest|Pending|Normal|[#297](https://github.com/wow-mania/Redemption/issues/297)|August 31th, 2016
 |[Stunning Defeat at the Ring](http://www.wow-mania.com/armory/?quest=11300)|Quest|Confirmed|Normal|[#12](https://github.com/wow-mania/Redemption/issues/12)
 |[Subdue the Subduer](http://www.wow-mania.com/armory/?quest=11090)|Quest|Confirmed|Normal|[#190](https://github.com/wow-mania/Redemption/issues/190)
+|[Suntara Stones](http://www.wow-mania.com/armory/?quest=3367)|Quest|Fixed|Normal|[#299](https://github.com/wow-mania/Redemption/issues/299)|August 25th, 2016
 |[Territorial Trespass](http://www.wow-mania.com/armory/?quest=13051)|Quest|Doable!|Normal|[#121](https://github.com/wow-mania/Redemption/issues/121)
 |[Test of Lore, A & H](http://www.wow-mania.com/armory/?quest=6627)|Quest|Doable|Normal|[#34](https://github.com/wow-mania/Redemption/issues/34)
 |[The Air Stands Still](http://www.wow-mania.com/armory/?quest=13125)|Quest|Doable!|Normal|[#287](https://github.com/wow-mania/Redemption/issues/287)
@@ -114,10 +112,12 @@ This list has been updated on: August 31th, 2016.
 |[The Fel and the Furious](http://www.wow-mania.com/armory/?quest=10612)|Quest|Confirmed|Normal|[#17](https://github.com/wow-mania/Redemption/issues/17)
 |[The Frost Wyrm and its Master](http://www.wow-mania.com/armory/?quest=11267)|Quest|Confirmed|Normal|[#194](https://github.com/wow-mania/Redemption/issues/194)
 |[The Great Fras Siabi](http://www.wow-mania.com/armory/?quest=5214)|Quest|Confirmed|Normal|[#100](https://github.com/wow-mania/Redemption/issues/100)
+|[The Iron Colossus](http://www.wow-mania.com/armory/?quest=13007)|Quest|Fixed|Normal|[#152](https://github.com/wow-mania/Redemption/issues/152)|August 25th, 2016
 |[The Jig is Up](http://www.wow-mania.com/armory/?quest=11471)|Quest|Confirmed|Normal|[#164](https://github.com/wow-mania/Redemption/issues/164)
 |[The Last Line Of Defense](http://www.wow-mania.com/armory/?quest=13086)|Quest|Confirmed|Normal|[#263](https://github.com/wow-mania/Redemption/issues/263)
 |[The Light of Dawn](http://www.wow-mania.com/armory/?quest=12801)|Quest|Confirmed|High|[#16](https://github.com/wow-mania/Redemption/issues/16)
 |[The Missing Diplomat](http://www.wow-mania.com/armory/?quest=1249)|Quest|Confirmed|Normal|[#241](https://github.com/wow-mania/Redemption/issues/241)
+|The Oracles quest chain|Quest|Confirmed| High
 |[The Plains of Nasam](http://www.wow-mania.com/armory/?quest=11652)|Quest|Confirmed|Normal|[#244](https://github.com/wow-mania/Redemption/issues/244)
 |[The Relic's Emanation](http://www.wow-mania.com/armory/?quest=11080)|Quest|Confirmed|Normal|[#197](https://github.com/wow-mania/Redemption/issues/197)
 |[The Scepter of Celebras](http://www.wow-mania.com/armory/?quest=7046)|Quest|Confirmed|Normal|[#188](https://github.com/wow-mania/Redemption/issues/188)
@@ -130,6 +130,7 @@ This list has been updated on: August 31th, 2016.
 |[Trial of the Naaru: Tenacity](http://www.wow-mania.com/armory/?quest=10886)|Quest|Confirmed|Normal|[#222](https://github.com/wow-mania/Redemption/issues/222)
 |[Troll Patrol: High Standards](http://www.wow-mania.com/armory/?quest=12502)|Quest|Confirmed|Normal|[#150](https://github.com/wow-mania/Redemption/issues/150)
 |[Turning Point](http://www.wow-mania.com/armory/?quest=10507)|Quest|Confirmed|Normal|[#223](https://github.com/wow-mania/Redemption/issues/223)
+|Ulduar |Raid |Confirmed|High
 |[Untold Truths](http://www.wow-mania.com/armory/?quest=11614)|Quest|Confirmed|Normal|[#285](https://github.com/wow-mania/Redemption/issues/285)
 |[Ursius of the Shardtooth](http://www.wow-mania.com/armory/?quest=5054)|Quest|Confirmed|Normal|[#286](https://github.com/wow-mania/Redemption/issues/286)
 |[Vulture's Vigor](http://www.wow-mania.com/armory/?quest=2603)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
