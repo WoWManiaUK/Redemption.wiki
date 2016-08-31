@@ -5,20 +5,20 @@ All known 'bugs' are labeled underneath. When the status is Doable! we've confir
 |Name                           |Category  |Status  |Priority  |GitHub |Expected fix date |
 |:------------------------------|:--------:|:------:|:--------:|:-----:|:----------------:|
 |Ulduar |Raid |Confirmed|High
-|The Oracles quest chain |Quest |Confirmed | High
-|[Among the Champions](http://www.wow-mania.com/armory/?quest=13811)|Quest |Doable! |Normal |[#268](https://github.com/wow-mania/Redemption/issues/268) | 
-|[A Boar's Vitality](http://www.wow-mania.com/armory/?quest=2583) |Quest |Doable! |Normal |[#267](https://github.com/wow-mania/Redemption/issues/267)
-|[Amped For Revolt!](http://www.wow-mania.com/armory/?quest=13374) |Quest |Confirmed |Normal |[#42](https://github.com/wow-mania/Redemption/issues/42)
-|[An Apexis Relic](http://www.wow-mania.com/armory/?quest=11058) |Quest |Confirmed |Normal |[#148](https://github.com/wow-mania/Redemption/issues/148)
-|[An End to the Suffering](http://www.wow-mania.com/armory/?quest=12647) |Quest |Confirmed |Normal |[#206](https://github.com/wow-mania/Redemption/issues/206)
-|[Anatoly Will Talk](http://www.wow-mania.com/armory/?quest=12330) |Quest |Confirmed |Normal |[#167](https://github.com/wow-mania/Redemption/issues/167)
-|[Beat Bartleby](http://www.wow-mania.com/armory/?quest=1640) |Quest |Confirmed |Normal |[#163](https://github.com/wow-mania/Redemption/issues/163)
-|[Betrayal](http://www.wow-mania.com/armory/?quest=12713) |Quest |Confirmed |Normal |[#302](https://github.com/wow-mania/Redemption/issues/302)
-|[Blinding the Eyes in the Sky](http://www.wow-mania.com/armory/?quest=13313) |Quest |Doable! |Normal |[#282](https://github.com/wow-mania/Redemption/issues/282)
-|[Blueleaf Tubers](http://www.wow-mania.com/armory/?quest=1221) |Quest |Confirmed |Normal |[#226](https://github.com/wow-mania/Redemption/issues/226)
-|[Bodyguard for Hire](http://www.wow-mania.com/armory/?quest=5821) |Quest |Confirmed |Normal |[#262](https://github.com/wow-mania/Redemption/issues/262)
-|[Captain Tyralius](http://www.wow-mania.com/armory/?quest=10422) |Quest |Confirmed |Normal |[#229](https://github.com/wow-mania/Redemption/issues/229)
-|[Cold Hearted](http://www.wow-mania.com/armory/?quest=12856) |Quest |Doable! |Normal |[#269](https://github.com/wow-mania/Redemption/issues/269)
-|[Dahlia's Tears](http://www.wow-mania.com/armory/?quest=13078) |Quest | Confirmed |Normal |[#243](https://github.com/wow-mania/Redemption/issues/243)
+|The Oracles quest chain|Quest|Confirmed| High
+|[Among the Champions](http://www.wow-mania.com/armory/?quest=13811)|Quest|Doable!|Normal|[#268](https://github.com/wow-mania/Redemption/issues/268)
+|[A Boar's Vitality](http://www.wow-mania.com/armory/?quest=2583)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
+|[Amped For Revolt!](http://www.wow-mania.com/armory/?quest=13374)|Quest|Confirmed|Normal|[#42](https://github.com/wow-mania/Redemption/issues/42)
+|[An Apexis Relic](http://www.wow-mania.com/armory/?quest=11058)|Quest|Confirmed|Normal|[#148](https://github.com/wow-mania/Redemption/issues/148)
+|[An End to the Suffering](http://www.wow-mania.com/armory/?quest=12647)|Quest|Confirmed|Normal|[#206](https://github.com/wow-mania/Redemption/issues/206)
+|[Anatoly Will Talk](http://www.wow-mania.com/armory/?quest=12330)|Quest|Confirmed|Normal|[#167](https://github.com/wow-mania/Redemption/issues/167)
+|[Beat Bartleby](http://www.wow-mania.com/armory/?quest=1640)|Quest|Confirmed|Normal|[#163](https://github.com/wow-mania/Redemption/issues/163)
+|[Betrayal](http://www.wow-mania.com/armory/?quest=12713)|Quest|Confirmed|Normal|[#302](https://github.com/wow-mania/Redemption/issues/302)
+|[Blinding the Eyes in the Sky](http://www.wow-mania.com/armory/?quest=13313)|Quest|Doable!|Normal|[#282](https://github.com/wow-mania/Redemption/issues/282)
+|[Blueleaf Tubers](http://www.wow-mania.com/armory/?quest=1221)|Quest|Confirmed|Normal|[#226](https://github.com/wow-mania/Redemption/issues/226)
+|[Bodyguard for Hire](http://www.wow-mania.com/armory/?quest=5821)|Quest|Confirmed|Normal|[#262](https://github.com/wow-mania/Redemption/issues/262)
+|[Captain Tyralius](http://www.wow-mania.com/armory/?quest=10422)|Quest|Confirmed|Normal|[#229](https://github.com/wow-mania/Redemption/issues/229)
+|[Cold Hearted](http://www.wow-mania.com/armory/?quest=12856)|Quest|Doable!|Normal|[#269](https://github.com/wow-mania/Redemption/issues/269)
+|[Dahlia's Tears](http://www.wow-mania.com/armory/?quest=13078)|Quest|Confirmed|Normal|[#243](https://github.com/wow-mania/Redemption/issues/243)
 
 
