@@ -1,0 +1,1 @@
+[WoW-Mania Armory](http://www.wow-mania.com/armory/)
