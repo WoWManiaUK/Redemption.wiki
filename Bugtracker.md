@@ -1,6 +1,6 @@
 <a href="http://imgur.com/vFUK6qB"><img src="http://i.imgur.com/vFUK6qB.png" title="source: imgur.com" /></a>
 ### Welcome to the Bugtracker
-All known 'bugs' are labeled underneath. This list has been updated on: August 31th, 2016.
+All known 'bugs' are labeled underneath. When the status is Doable! we've confirmed the bug, but there is a workaround which enables you to finish it yourself. Quests with the Doable! label are not to be completed by GM's. This list has been updated on: August 31th, 2016.
 
 |Name                           |Category  |Status  |Priority  |GitHub |Expected fix date |
 |:------------------------------|:--------:|:------:|:--------:|:-----:|:----------------:|
@@ -21,4 +21,3 @@ All known 'bugs' are labeled underneath. This list has been updated on: August 3
 |[Cold Hearted](http://www.wow-mania.com/armory/?quest=12856) |Quest |Doable! |Normal |[#269](https://github.com/wow-mania/Redemption/issues/269)
 
 
-When the status is Doable! we've confirmed the bug, but there is a workaround which enables you to finish it yourself. Quests with the Doable! label are not to be completed by GM's.
