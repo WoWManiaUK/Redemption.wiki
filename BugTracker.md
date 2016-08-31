@@ -26,6 +26,7 @@ This list has been updated on: August 31th, 2016.
 |[Captain Tyralius](http://www.wow-mania.com/armory/?quest=10422)|Quest|Confirmed|Normal|[#229](https://github.com/wow-mania/Redemption/issues/229)
 |[Cold Hearted](http://www.wow-mania.com/armory/?quest=12856)|Quest|Doable!|Normal|[#269](https://github.com/wow-mania/Redemption/issues/269)
 |[Dahlia's Tears](http://www.wow-mania.com/armory/?quest=13078)|Quest|Confirmed|Normal|[#243](https://github.com/wow-mania/Redemption/issues/243)
+|[Dalaran Sewers](http://www.wow-mania.com/armory/?zone=4378)|Arena|Unconfirmed|High|[#281](https://github.com/wow-mania/Redemption/issues/281)
 |[Desecration](http://www.wow-mania.com/armory/?spell=55667)|Talent|Unconfirmed|Normal|[#293](https://github.com/wow-mania/Redemption/issues/293)
 |[Destroy Naberius](http://www.wow-mania.com/armory/?quest=10320)|Quest|Confirmed|Normal|[#218](https://github.com/wow-mania/Redemption/issues/218)
 |[Dimensius the All-Devouring](http://www.wow-mania.com/armory/?quest=10439)|Quest|Confirmed|Normal|[#294](https://github.com/wow-mania/Redemption/issues/294)
@@ -50,6 +51,7 @@ This list has been updated on: August 31th, 2016.
 |[Gerenzo's Orders](http://www.wow-mania.com/armory/?quest=1090)|Quest|Confirmed|Normal|[#242](https://github.com/wow-mania/Redemption/issues/242)
 |[Get to Getry](http://www.wow-mania.com/armory/?quest=11703)|Quest|Pending|Normal|[#290](https://github.com/wow-mania/Redemption/issues/290)|August 26th, 2016
 |[Gizelton Caravan](http://www.wow-mania.com/armory/?quest=5943)|Quest|Confirmed|Normal|[#261](https://github.com/wow-mania/Redemption/issues/261)
+|[Grace](http://www.wow-mania.com/armory/?spell=47517)|Talent|Unconfirmed|High|[#258](https://github.com/wow-mania/Redemption/issues/258)
 |[Guardian of the Monument](http://www.wow-mania.com/armory/?quest=11059)|Quest|Confirmed|Normal|[#185](https://github.com/wow-mania/Redemption/issues/185)
 |[Heated Battle](http://www.wow-mania.com/armory/?quest=12448)|Quest|Confirmed|Normal|[#224](https://github.com/wow-mania/Redemption/issues/224)
 |[Humble Beginnings](http://www.wow-mania.com/armory/?quest=399)|Quest|Confirmed|Normal|[#230](https://github.com/wow-mania/Redemption/issues/230)
