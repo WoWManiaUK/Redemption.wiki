@@ -115,6 +115,6 @@ This list has been updated on: August 31th, 2016.
 |[The Smallest Creatures](http://www.wow-mania.com/armory/?quest=10720)|Quest|Confirmed|Normal|[#54](https://github.com/wow-mania/Redemption/issues/54)
 |[The Stones of Vekh'nir](http://www.wow-mania.com/armory/?quest=10565)|Quest|Confirmed|Normal|[#296](https://github.com/wow-mania/Redemption/issues/296)
 |[The Thane of Voldrune](http://www.wow-mania.com/armory/?quest=12255)|Quest|Confirmed|Low|[#62](https://github.com/wow-mania/Redemption/issues/62)
-|[The Valiant's Challenge, ALL versions](http://www.wow-mania.com/armory/?quest=13669|Quest|Doable!|Normal|[The Valiant's Challenge](http://www.wow-mania.com/armory/?quest=13699)
+|[The Valiant's Challenge], ALL versions](http://www.wow-mania.com/armory/?quest=13669|Quest|Doable!|Normal|[The Valiant's Challenge](http://www.wow-mania.com/armory/?quest=13699)
 
 
