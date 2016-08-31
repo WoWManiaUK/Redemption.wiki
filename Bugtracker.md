@@ -48,3 +48,5 @@ This list has been updated on: August 31th, 2016.
 |[Heated Battle](http://www.wow-mania.com/armory/?quest=12448)|Quest|Confirmed|Normal|[#224](https://github.com/wow-mania/Redemption/issues/224)
 |[Humble Beginnings](http://www.wow-mania.com/armory/?quest=399)|Quest|Confirmed|Normal|[#230](https://github.com/wow-mania/Redemption/issues/230)
 |[Into the World of Spirits](http://www.wow-mania.com/armory/?quest=11333)|Quest|Doable!|Normal|[#145](https://github.com/wow-mania/Redemption/issues/145)
+|[It Goes to 11...](http://www.wow-mania.com/armory/?quest=11421)|Quest|Confirmed|Normal|[#162](https://github.com/wow-mania/Redemption/issues/162)
+|[It's All Fun and Games](http://www.wow-mania.com/armory/?quest=12887)|Quest|Confirmed|Normal|[#169](https://github.com/wow-mania/Redemption/issues/169)
