@@ -27,4 +27,4 @@ This list has been updated on: August 31th, 2016.
 |[Dragonmaw Race: Captain Skyshatter](http://www.wow-mania.com/armory/?quest=11071)|Quest|Confirmed|Normal|[#279](https://github.com/wow-mania/Redemption/issues/279)
 |[Dragonmaw Race: Corlok the Vet](http://www.wow-mania.com/armory/?quest=11068)|Quest|Confirmed|Normal|[#279](https://github.com/wow-mania/Redemption/issues/276)
 |[Dragonmaw Race: The Ballad of Oldie McOld](http://www.wow-mania.com/armory/?quest=11064)|Quest|Corfirmed|Normal|[#274](https://github.com/wow-mania/Redemption/issues/274)
-
+|[Dragonmaw Race: Trope the Filth-Belcher](http://www.wow-mania.com/armory/?quest=11067)|Quest|Confirmed|Normal|[#275](https://github.com/wow-mania/Redemption/issues/275)
