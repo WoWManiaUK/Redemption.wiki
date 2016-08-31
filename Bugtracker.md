@@ -94,3 +94,6 @@ This list has been updated on: August 31th, 2016.
 |[The Big Bone Worm](http://www.wow-mania.com/armory/?quest=10930)|Quest|Confirmed|Normal|[97](https://github.com/wow-mania/Redemption/issues/97)
 |[The Black Knight's Fall](http://www.wow-mania.com/armory/?quest=13664)|Quest|Doable!|Normal|[#301](https://github.com/wow-mania/Redemption/issues/301)
 |[The Blessing of Zim'Rhuk](http://www.wow-mania.com/armory/?quest=12655)|Quest|Confirmed|Normal|[#205](https://github.com/wow-mania/Redemption/issues/205)
+|[The Brothers Bronzebeard](http://www.wow-mania.com/armory/?quest=12973)|Quest|Doable!|Normal|[#256](https://github.com/wow-mania/Redemption/issues/256)
+|[The Cipher of Damnation - Borak's Charge](http://www.wow-mania.com/armory/?quest=10578)|Quest|Confirmed|Normal|[#23](https://github.com/wow-mania/Redemption/issues/23)
+
