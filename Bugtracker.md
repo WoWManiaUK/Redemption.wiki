@@ -96,4 +96,8 @@ This list has been updated on: August 31th, 2016.
 |[The Blessing of Zim'Rhuk](http://www.wow-mania.com/armory/?quest=12655)|Quest|Confirmed|Normal|[#205](https://github.com/wow-mania/Redemption/issues/205)
 |[The Brothers Bronzebeard](http://www.wow-mania.com/armory/?quest=12973)|Quest|Doable!|Normal|[#256](https://github.com/wow-mania/Redemption/issues/256)
 |[The Cipher of Damnation - Borak's Charge](http://www.wow-mania.com/armory/?quest=10578)|Quest|Confirmed|Normal|[#23](https://github.com/wow-mania/Redemption/issues/23)
+|[The Deadliest Trap Ever Laid](http://www.wow-mania.com/armory/?quest=11097)|Quest|Confirmed|Normal|[#225](https://github.com/wow-mania/Redemption/issues/225)
+|[The Defias Brotherhood](http://www.wow-mania.com/armory/?quest=142)|Quest|Confirmed|Normal|[#198](https://github.com/wow-mania/Redemption/issues/198)
+|[The Denouncement](http://www.wow-mania.com/armory/?quest=12273)|Quest|Confirmed|Normal|[#227](https://github.com/wow-mania/Redemption/issues/227)
+|
 
