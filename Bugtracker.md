@@ -42,3 +42,4 @@ This list has been updated on: August 31th, 2016.
 |[Fringe Science Benefits](http://www.wow-mania.com/armory/?quest=13373)|Quest|Confirmed|Normal|[#42](https://github.com/wow-mania/Redemption/issues/42)
 |[From the Depths of Azjol-Nerub](http://www.wow-mania.com/armory/?quest=12036)|Quest|Confirmed|Normal|[#193](https://github.com/wow-mania/Redemption/issues/193)
 |[Fuel for the Fire](http://www.wow-mania.com/armory/?quest=12690)|Quest|Doable!|Normal|[#298](https://github.com/wow-mania/Redemption/issues/298)
+|[Gerenzo's Orders](http://www.wow-mania.com/armory/?quest=1090)|Quest|Confirmed|Normal|[#242](https://github.com/wow-mania/Redemption/issues/242)
