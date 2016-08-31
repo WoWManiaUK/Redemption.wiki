@@ -35,3 +35,4 @@ This list has been updated on: August 31th, 2016.
 |[Fate, Up Against Your Will](http://www.wow-mania.com/armory/?quest=13369)|Quest|Confirmed|Normal|[#143](https://github.com/wow-mania/Redemption/issues/143)
 |[Fervor of the Frostborn](http://www.wow-mania.com/armory/?quest=12874)|Quest|Confirmed|Normal|[#231](https://github.com/wow-mania/Redemption/issues/231)
 |[Fire At Will!](http://www.wow-mania.com/armory/?quest=10911)|Quest|Confirmed|Normal|[#116](https://github.com/wow-mania/Redemption/issues/116)
+|[Free Your Mind](http://www.wow-mania.com/armory/?quest=12893)|Quest|Confirmed|Normal|[#175](https://github.com/wow-mania/Redemption/issues/175)
