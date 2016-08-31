@@ -65,3 +65,5 @@ This list has been updated on: August 31th, 2016.
 |[Lost Thunderbrew Recipe](http://www.wow-mania.com/armory/?quest=4134)|Quest|Confirmed|Normal|[#237](https://github.com/wow-mania/Redemption/issues/237)
 |[Massacre At Light's Point](http://www.wow-mania.com/armory/?quest=12701)|Quest|Confirmed|Normal|[#207](https://github.com/wow-mania/Redemption/issues/207)
 |[Mending Fences](http://www.wow-mania.com/armory/?quest=12915)|Quest|Confirmed|Normal|[#289](https://github.com/wow-mania/Redemption/issues/289)
+|[Mutiny on the Mercy](http://www.wow-mania.com/armory/?quest=11527)|Quest|Doable!|Normal|[#270](https://github.com/wow-mania/Redemption/issues/270)
+|[No Place to Run](http://www.wow-mania.com/armory/?quest=12261)|Quest|Confirmed|Normal|[#203](https://github.com/wow-mania/Redemption/issues/203)
