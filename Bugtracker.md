@@ -19,3 +19,6 @@ All known 'bugs' are labeled underneath. This list has been updated on: August 3
 |[Bodyguard for Hire](http://www.wow-mania.com/armory/?quest=5821) |Quest |Confirmed |Normal |[#262](https://github.com/wow-mania/Redemption/issues/262)
 |[Captain Tyralius](http://www.wow-mania.com/armory/?quest=10422) |Quest |Confirmed |Normal |[#229](https://github.com/wow-mania/Redemption/issues/229)
 |[Cold Hearted](http://www.wow-mania.com/armory/?quest=12856) |Quest |Doable! |Normal |[#269](https://github.com/wow-mania/Redemption/issues/269)
+
+
+When the status is Doable! we've confirmed the bug, but there is a workaround which enables you to finish it yourself. Quests with the Doable! label are not to be completed by GM's.
