@@ -81,4 +81,6 @@ This list has been updated on: August 31th, 2016.
 |[Shred the Alliance](http://www.wow-mania.com/armory/?quest=12270)|Quest|Confirmed|Normal|[#232](https://github.com/wow-mania/Redemption/issues/232)
 |[Slay Loguhn](http://www.wow-mania.com/armory/?quest=11959)|Quest|Confirmed|Normal|[#149](https://github.com/wow-mania/Redemption/issues/149)
 |[Snickerfang Jowls](http://www.wow-mania.com/armory/?quest=2581)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
-|[Sniffing Out the Perpetrator, Horde and Alliance](http://www.wow-mania.com/armory/?quest=12855)|Quest|Confirmed|Normal|[#288](https://github.com/wow-mania/Redemption/issues/288)
+|[Sniffing Out the Perpetrator, A & H](http://www.wow-mania.com/armory/?quest=12855)|Quest|Confirmed|Normal|[#288](https://github.com/wow-mania/Redemption/issues/288)
+|[Spirit of the Boar](http://www.wow-mania.com/armory/?quest=2584)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
+|[Spiritual Domination](http://www.wow-mania.com/armory/?quest=2604)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
