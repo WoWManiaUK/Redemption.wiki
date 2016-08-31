@@ -42,48 +42,65 @@ This list has been updated on: August 31th, 2016.
 |[Fervor of the Frostborn](http://www.wow-mania.com/armory/?quest=12874)|Quest|Confirmed|Normal|[#231](https://github.com/wow-mania/Redemption/issues/231)
 |[Filling the Cages](http://www.wow-mania.com/armory/?quest=11984)|Quest|Pending|Normal|[#295](https://github.com/wow-mania/Redemption/issues/295)|August 31th, 2016
 |[Fire At Will!](http://www.wow-mania.com/armory/?quest=10911)|Quest|Confirmed|Normal|[#116](https://github.com/wow-mania/Redemption/issues/116)
+|[Fires Over Skettis](http://www.wow-mania.com/armory/?quest=11008)|Quest|Unconfirmed|Normal|
 |[Foolish Endeavors](http://www.wow-mania.com/armory/?quest=11705)|Quest|Pending|Normal|[#291](https://github.com/wow-mania/Redemption/issues/291)|August 26th, 2016
 |[Free Your Mind](http://www.wow-mania.com/armory/?quest=12893)|Quest|Confirmed|Normal|[#175](https://github.com/wow-mania/Redemption/issues/175)
 |[Fresh Remounts](http://www.wow-mania.com/armory/?quest=12214)|Quest|Confirmed|Normal|[#88](https://github.com/wow-mania/Redemption/issues/88)
 |[Fringe Science Benefits](http://www.wow-mania.com/armory/?quest=13373)|Quest|Confirmed|Normal|[#42](https://github.com/wow-mania/Redemption/issues/42)
 |[From the Depths of Azjol-Nerub](http://www.wow-mania.com/armory/?quest=12036)|Quest|Confirmed|Normal|[#193](https://github.com/wow-mania/Redemption/issues/193)
 |[Fuel for the Fire](http://www.wow-mania.com/armory/?quest=12690)|Quest|Doable!|Normal|[#298](https://github.com/wow-mania/Redemption/issues/298)
+|[Gambling Debt](http://www.wow-mania.com/armory/?quest=11464)|Quest|Unconfirmed|Normal|
 |[Gerenzo's Orders](http://www.wow-mania.com/armory/?quest=1090)|Quest|Confirmed|Normal|[#242](https://github.com/wow-mania/Redemption/issues/242)
 |[Get to Getry](http://www.wow-mania.com/armory/?quest=11703)|Quest|Pending|Normal|[#290](https://github.com/wow-mania/Redemption/issues/290)|August 26th, 2016
 |[Gizelton Caravan](http://www.wow-mania.com/armory/?quest=5943)|Quest|Confirmed|Normal|[#261](https://github.com/wow-mania/Redemption/issues/261)
+|[Gods like Shiny Things](http://www.wow-mania.com/armory/?quest=12572)|Quest|Unconfirmed|Normal|
 |[Grace](http://www.wow-mania.com/armory/?spell=47517)|Talent|Unconfirmed|High|[#258](https://github.com/wow-mania/Redemption/issues/258)
 |[Guardian of the Monument](http://www.wow-mania.com/armory/?quest=11059)|Quest|Confirmed|Normal|[#185](https://github.com/wow-mania/Redemption/issues/185)
 |[Heated Battle](http://www.wow-mania.com/armory/?quest=12448)|Quest|Confirmed|Normal|[#224](https://github.com/wow-mania/Redemption/issues/224)
+|[Honor Challenge](http://www.wow-mania.com/armory/?quest=12939)|Quest|Unconfirmed|Normal|
 |[Humble Beginnings](http://www.wow-mania.com/armory/?quest=399)|Quest|Confirmed|Normal|[#230](https://github.com/wow-mania/Redemption/issues/230)
+|[Hurley Blackbreath](http://www.wow-mania.com/armory/?quest=4126)|Quest|Unconfirmed|Normal|
+|[In Defense of Halaa](http://www.wow-mania.com/armory/?quest=11502)|Quest|Unconfirmed|Normal|
+|[In Dreams](http://www.wow-mania.com/armory/?quest=5944)|Quest|Unconfirmed|Normal|
 |[Into the World of Spirits](http://www.wow-mania.com/armory/?quest=11333)|Quest|Doable!|Normal|[#145](https://github.com/wow-mania/Redemption/issues/145)
 |[It Goes to 11...](http://www.wow-mania.com/armory/?quest=11421)|Quest|Confirmed|Normal|[#162](https://github.com/wow-mania/Redemption/issues/162)
 |[It's All Fun and Games](http://www.wow-mania.com/armory/?quest=12887)|Quest|Confirmed|Normal|[#169](https://github.com/wow-mania/Redemption/issues/169)
 |[Investigate the Alchemist Shop](http://www.wow-mania.com/armory/?quest=1960)|Quest|Confirmed|Normal|[#184](https://github.com/wow-mania/Redemption/issues/184)
 |[Investigate the Blue Recluse](http://www.wow-mania.com/armory/?quest=1920)|Quest|Confirmed|Normal|[#239](https://github.com/wow-mania/Redemption/issues/239)
 |[I've Got a Flying Machine!](http://www.wow-mania.com/armory/?quest=11390)|Quest|Confirmed|Normal|[#196](https://github.com/wow-mania/Redemption/issues/196)
+|[Jagged Shards](http://www.wow-mania.com/armory/?quest=13136)|Quest|Unconfirmed|Normal|
 |[Just Following Orders](http://www.wow-mania.com/armory/?quest=12540)|Quest|Confirmed|Normal|[#191](https://github.com/wow-mania/Redemption/issues/191)
 |[Keeping Pace](http://www.wow-mania.com/armory/?quest=1190)|Quest|Confirmed|Normal|[#212](https://github.com/wow-mania/Redemption/issues/212)
+|[Kharan's Tale](http://www.wow-mania.com/armory/?quest=4342)|Quest|Unconfirmed|Normal|
 |[Kurzen's Mystery](http://www.wow-mania.com/armory/?quest=207)|Quest|Confirmed|Normal|[#156](https://github.com/wow-mania/Redemption/issues/156)
 |[Lab Work](http://www.wow-mania.com/armory/?quest=12557)|Quest|Confirmed|Normal|[#249](https://github.com/wow-mania/Redemption/issues/249)
 |[Last Rites](http://www.wow-mania.com/armory/?quest=12019)|Quest|Confirmed|Normal|[#178](https://github.com/wow-mania/Redemption/issues/178)
 |[Leader of the Bloodscale](http://www.wow-mania.com/armory/?quest=9817)|Quest|Confirmed|Normal|[#245](https://github.com/wow-mania/Redemption/issues/245)
 |[Leading the Charge](http://www.wow-mania.com/armory/?quest=13380)|Quest|Confirmed|Normal|[#266](https://github.com/wow-mania/Redemption/issues/266)
+|[Learning to Leave and Return: the Magical Way](http://www.wow-mania.com/armory/?quest=12790)|Quest|Unconfirmed|Normal|
 |[Lost Thunderbrew Recipe](http://www.wow-mania.com/armory/?quest=4134)|Quest|Confirmed|Normal|[#237](https://github.com/wow-mania/Redemption/issues/237)
 |[Massacre At Light's Point](http://www.wow-mania.com/armory/?quest=12701)|Quest|Confirmed|Normal|[#207](https://github.com/wow-mania/Redemption/issues/207)
 |[Mending Fences](http://www.wow-mania.com/armory/?quest=12915)|Quest|Confirmed|Normal|[#289](https://github.com/wow-mania/Redemption/issues/289)
 |[Mutiny on the Mercy](http://www.wow-mania.com/armory/?quest=11527)|Quest|Doable!|Normal|[#270](https://github.com/wow-mania/Redemption/issues/270)
+|[Neutralizing the Plague, A & H](http://www.wow-mania.com/armory/?quest=13281)|Quest|Unconfirmed|Normal|
 |[No Place to Run](http://www.wow-mania.com/armory/?quest=12261)|Quest|Confirmed|Normal|[#203](https://github.com/wow-mania/Redemption/issues/203)
 |[On Nethery Wings](http://www.wow-mania.com/armory/?quest=10438)|Quest|Confirmed|Normal|[#147](https://github.com/wow-mania/Redemption/issues/147)
 |[Patching Up](http://www.wow-mania.com/armory/?quest=11894)|Quest|Doable!|Normal|[#161](https://github.com/wow-mania/Redemption/issues/161)
+|[Post-partum Aggression](http://www.wow-mania.com/armory/?quest=12614)|Quest|Unconfirmed|Normal|
 |[Prisoner of the Bladespire](http://www.wow-mania.com/armory/?quest=10724)|Quest|Confirmed|Normal|[#238](https://github.com/wow-mania/Redemption/issues/238)
 |[Rage of Ages](http://www.wow-mania.com/armory/?quest=2582)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
 |[Rallying the Troops](http://www.wow-mania.com/armory/?quest=12070)|Quest|Confirmed|Normal|[#168](https://github.com/wow-mania/Redemption/issues/168)
+|[Reclamation](http://www.wow-mania.com/armory/?quest=12546)|Quest|Unconfirmed|Normal|
+|[Reconnaissance Flight](http://www.wow-mania.com/armory/?quest=12671)|Quest|Unconfirmed|Normal|
+|[Redemption](http://www.wow-mania.com/armory/?quest=5742)|Quest|Unconfirmed|Normal|
 |[Return of the High Chief](http://www.wow-mania.com/armory/?quest=12069)|Quest|Confirmed|Normal|[#31](https://github.com/wow-mania/Redemption/issues/31)
+|[Return to the Earth](http://www.wow-mania.com/armory/?quest=12449)|Quest|Unconfirmed|Normal|
 |[Rise, Obsidion!](http://www.wow-mania.com/armory/?quest=3566)|Quest|Confirmed|Normal|[#154](https://github.com/wow-mania/Redemption/issues/154)
 |[Rivenwood Captives](http://www.wow-mania.com/armory/?quest=11296)|Quest|Confirmed|Normal|[#236](https://github.com/wow-mania/Redemption/issues/236)
 |[Sarathstra, Scourge of the North](http://www.wow-mania.com/armory/?quest=12097)|Quest|Confirmed|Normal|[#214](https://github.com/wow-mania/Redemption/issues/214)
 |[Scarlet Diversions](http://www.wow-mania.com/armory/?quest=5096)|Quest|Confirmed|Normal|[#189](https://github.com/wow-mania/Redemption/issues/189)
 |[Seeds of the Blacksouled Keepers](http://www.wow-mania.com/armory/?quest=11319)|Quest|Confirmed|Normal|[#201](https://github.com/wow-mania/Redemption/issues/201)
+|[Shadow Vault Decree](http://www.wow-mania.com/armory/?quest=12943)|Quest|Unconfirmed|Normal|
 |[Shred the Alliance](http://www.wow-mania.com/armory/?quest=12270)|Quest|Confirmed|Normal|[#232](https://github.com/wow-mania/Redemption/issues/232)
 |[Skywing](http://www.wow-mania.com/armory/?quest=10898)|Quest|Fixed|Normal|[#246](https://github.com/wow-mania/Redemption/issues/246)|August 25th, 2016
 |[Slay Loguhn](http://www.wow-mania.com/armory/?quest=11959)|Quest|Confirmed|Normal|[#149](https://github.com/wow-mania/Redemption/issues/149)
@@ -92,9 +109,12 @@ This list has been updated on: August 31th, 2016.
 |[Spirit of the Boar](http://www.wow-mania.com/armory/?quest=2584)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
 |[Spiritual Domination](http://www.wow-mania.com/armory/?quest=2604)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
 |[Springing the Trap](http://www.wow-mania.com/armory/?quest=11969)|Quest|Pending|Normal|[#297](https://github.com/wow-mania/Redemption/issues/297)|August 31th, 2016
+|[Static Shock Troops: the Bombardment](http://www.wow-mania.com/armory/?quest=13404)|Quest|Unconfirmed|Normal|
+|[Steamtank Surprise](http://www.wow-mania.com/armory/?quest=12326)|Quest|Unconfirmed|Normal|
 |[Stunning Defeat at the Ring](http://www.wow-mania.com/armory/?quest=11300)|Quest|Confirmed|Normal|[#12](https://github.com/wow-mania/Redemption/issues/12)
 |[Subdue the Subduer](http://www.wow-mania.com/armory/?quest=11090)|Quest|Confirmed|Normal|[#190](https://github.com/wow-mania/Redemption/issues/190)
 |[Suntara Stones](http://www.wow-mania.com/armory/?quest=3367)|Quest|Fixed|Normal|[#299](https://github.com/wow-mania/Redemption/issues/299)|August 25th, 2016
+|[Taming the Beast](http://www.wow-mania.com/armory/?quest=6085)|Quest|Unconfirmed|Normal|
 |[Territorial Trespass](http://www.wow-mania.com/armory/?quest=13051)|Quest|Doable!|Normal|[#121](https://github.com/wow-mania/Redemption/issues/121)
 |[Test of Lore, A & H](http://www.wow-mania.com/armory/?quest=6627)|Quest|Doable|Normal|[#34](https://github.com/wow-mania/Redemption/issues/34)
 |[That Which Creates Can Also Destroy](http://www.wow-mania.com/armory/?quest=12459)|Quest|Unconfirmed|Normal|
@@ -154,33 +174,3 @@ This list has been updated on: August 31th, 2016.
 |[Will of the Titans](http://www.wow-mania.com/armory/?quest=12705)|Quest|Confirmed|Normal|[#48](https://github.com/wow-mania/Redemption/issues/48)
 |[You, Robot](http://www.wow-mania.com/armory/?quest=10248)|Quest|Confirmed|Normal|[#153](https://github.com/wow-mania/Redemption/issues/153)
 |[Zero Tolerance](http://www.wow-mania.com/armory/?quest=12686)|Quest|Confirmed|Normal|[#157](https://github.com/wow-mania/Redemption/issues/157)
-|[Fires Over Skettis](http://www.wow-mania.com/armory/?quest=11008)|Quest|Unconfirmed|Normal|
-|[Gambling Debt](http://www.wow-mania.com/armory/?quest=11464)|Quest|Unconfirmed|Normal|
-|[Gods like Shiny Things](http://www.wow-mania.com/armory/?quest=12572)|Quest|Unconfirmed|Normal|
-|[Honor Challenge](http://www.wow-mania.com/armory/?quest=12939)|Quest|Unconfirmed|Normal|
-|[Hurley Blackbreath](http://www.wow-mania.com/armory/?quest=4126)|Quest|Unconfirmed|Normal|
-|[In Defense of Halaa](http://www.wow-mania.com/armory/?quest=11502)|Quest|Unconfirmed|Normal|
-|[In Dreams](http://www.wow-mania.com/armory/?quest=5944)|Quest|Unconfirmed|Normal|
-|[Jagged Shards](http://www.wow-mania.com/armory/?quest=13136)|Quest|Unconfirmed|Normal|
-|[Kharan's Tale](http://www.wow-mania.com/armory/?quest=4342)|Quest|Unconfirmed|Normal|
-|[Learning to Leave and Return: the Magical Way](http://www.wow-mania.com/armory/?quest=12790)|Quest|Unconfirmed|Normal|
-|[Neutralizing the Plague, A & H](http://www.wow-mania.com/armory/?quest=13281)|Quest|Unconfirmed|Normal|
-|[Post-partum Aggression](http://www.wow-mania.com/armory/?quest=12614)|Quest|Unconfirmed|Normal|
-|[Reclamation](http://www.wow-mania.com/armory/?quest=12546)|Quest|Unconfirmed|Normal|
-|[Reconnaissance Flight](http://www.wow-mania.com/armory/?quest=12671)|Quest|Unconfirmed|Normal|
-|[Redemption](http://www.wow-mania.com/armory/?quest=5742)|Quest|Unconfirmed|Normal|
-|[Return to the Earth](http://www.wow-mania.com/armory/?quest=12449)|Quest|Unconfirmed|Normal|
-|[Shadow Vault Decree](http://www.wow-mania.com/armory/?quest=12943)|Quest|Unconfirmed|Normal|
-|[Static Shock Troops: the Bombardment](http://www.wow-mania.com/armory/?quest=13404)|Quest|Unconfirmed|Normal|
-|[Steamtank Surprise](http://www.wow-mania.com/armory/?quest=12326)|Quest|Unconfirmed|Normal|
-|[Taming the Beast](http://www.wow-mania.com/armory/?quest=6085)|Quest|Unconfirmed|Normal|
-
-
-
-
-
-
-
-
-
-
