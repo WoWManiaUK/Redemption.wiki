@@ -56,3 +56,4 @@ This list has been updated on: August 31th, 2016.
 |[Investigate the Blue Recluse](http://www.wow-mania.com/armory/?quest=1920)|Quest|Confirmed|Normal|[#239](https://github.com/wow-mania/Redemption/issues/239)
 |[I've Got a Flying Machine!](http://www.wow-mania.com/armory/?quest=11390)|Quest|Confirmed|Normal|[#196](https://github.com/wow-mania/Redemption/issues/196)
 |[Just Following Orders](http://www.wow-mania.com/armory/?quest=12540)|Quest|Confirmed|Normal|[#191](https://github.com/wow-mania/Redemption/issues/191)
+|[Keeping Pace](http://www.wow-mania.com/armory/?quest=1190)|Quest|Confirmed|Normal|[#212](https://github.com/wow-mania/Redemption/issues/212)
