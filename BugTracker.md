@@ -139,3 +139,13 @@ This list has been updated on: August 31th, 2016.
 |[Will of the Titans](http://www.wow-mania.com/armory/?quest=12705)|Quest|Confirmed|Normal|[#48](https://github.com/wow-mania/Redemption/issues/48)
 |[You, Robot](http://www.wow-mania.com/armory/?quest=10248)|Quest|Confirmed|Normal|[#153](https://github.com/wow-mania/Redemption/issues/153)
 |[Zero Tolerance](http://www.wow-mania.com/armory/?quest=12686)|Quest|Confirmed|Normal|[#157](https://github.com/wow-mania/Redemption/issues/157)
+|[Fires Over Skettis](http://www.wow-mania.com/armory/?quest=11008)|Quest|Unconfirmed|Normal|
+|[Gambling Debt](http://www.wow-mania.com/armory/?quest=11464)|Quest|Unconfirmed|Normal|
+|[Gods like Shiny Things](http://www.wow-mania.com/armory/?quest=12572)|Quest|Unconfirmed|Normal|
+|[Honor Challenge](http://www.wow-mania.com/armory/?quest=12939)|Quest|Unconfirmed|Normal|
+|[Hurley Blackbreath](http://www.wow-mania.com/armory/?quest=4126)|Quest|Unconfirmed|Normal|
+|[In Defense of Halaa](http://www.wow-mania.com/armory/?quest=11502)|Quest|Unconfirmed|Normal|
+|[In Dreams](http://www.wow-mania.com/armory/?quest=5944)|Quest|Unconfirmed|Normal|
+|[Jagged Shards](http://www.wow-mania.com/armory/?quest=13136)|Quest|Unconfirmed|Normal|
+|[Kharan's Tale](http://www.wow-mania.com/armory/?quest=4342)|Quest|Unconfirmed|Normal|
+|[Learning to Leave and Return: the Magical Way](http://www.wow-mania.com/armory/?quest=12790)|Quest|Unconfirmed|Normal|
