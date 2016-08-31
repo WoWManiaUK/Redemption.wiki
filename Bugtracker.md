@@ -1,3 +1,4 @@
+Alt-H6
 <a href="http://imgur.com/vFUK6qB"><img src="http://i.imgur.com/vFUK6qB.png" title="source: imgur.com" /></a>
 ### Welcome to the Bugtracker
 All known 'bugs' are labeled underneath. This list has been updated on: August 31th, 2016.
