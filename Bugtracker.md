@@ -63,3 +63,5 @@ This list has been updated on: August 31th, 2016.
 |[Leader of the Bloodscale](http://www.wow-mania.com/armory/?quest=9817)|Quest|Confirmed|Normal|[#245](https://github.com/wow-mania/Redemption/issues/245)
 |[Leading the Charge](http://www.wow-mania.com/armory/?quest=13380)|Quest|Confirmed|Normal|[#266](https://github.com/wow-mania/Redemption/issues/266)
 |[Lost Thunderbrew Recipe](http://www.wow-mania.com/armory/?quest=4134)|Quest|Confirmed|Normal|[#237](https://github.com/wow-mania/Redemption/issues/237)
+|[Massacre At Light's Point](http://www.wow-mania.com/armory/?quest=12701)|Quest|Confirmed|Normal|[#207](https://github.com/wow-mania/Redemption/issues/207)
+|[Mending Fences](http://www.wow-mania.com/armory/?quest=12915)|Quest|Confirmed|Normal|[#289](https://github.com/wow-mania/Redemption/issues/289)
