@@ -99,5 +99,8 @@ This list has been updated on: August 31th, 2016.
 |[The Deadliest Trap Ever Laid](http://www.wow-mania.com/armory/?quest=11097)|Quest|Confirmed|Normal|[#225](https://github.com/wow-mania/Redemption/issues/225)
 |[The Defias Brotherhood](http://www.wow-mania.com/armory/?quest=142)|Quest|Confirmed|Normal|[#198](https://github.com/wow-mania/Redemption/issues/198)
 |[The Denouncement](http://www.wow-mania.com/armory/?quest=12273)|Quest|Confirmed|Normal|[#227](https://github.com/wow-mania/Redemption/issues/227)
-|
-
+|[The Drakkensryd](http://www.wow-mania.com/armory/?quest=12886)|Quest|Doable!|Normal|[#264](https://github.com/wow-mania/Redemption/issues/264)
+|[The Fallen Sisters](http://www.wow-mania.com/armory/?quest=11314)|Quest|Confirmed|Normal|[#166](https://github.com/wow-mania/Redemption/issues/166)
+[The Fate of Kagrosh](http://www.wow-mania.com/armory/?quest=10601)|Quest|Confirmed|Normal|[#176](https://github.com/wow-mania/Redemption/issues/176)
+|[The Fel and the Furious](http://www.wow-mania.com/armory/?quest=10612)|Quest|Confirmed|Normal|[#17](https://github.com/wow-mania/Redemption/issues/17)
+|[The Frost Wyrm and its Master](http://www.wow-mania.com/armory/?quest=11267)|Quest|Confirmed|Normal|[#194](https://github.com/wow-mania/Redemption/issues/194)
