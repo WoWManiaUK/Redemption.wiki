@@ -1,6 +1,7 @@
 <a href="http://imgur.com/vFUK6qB"><img src="http://i.imgur.com/vFUK6qB.png" title="source: imgur.com" /></a>
 ### Welcome to the WoW-Mania Bugtracker.
 All known 'bugs' are labeled underneath. When the status is Doable! we've confirmed the bug, but there is a workaround which enables you to finish it yourself. Quests with the Doable! label are not to be completed by GM's. Please check the GitHub report to see what the workaround is. 
+
 This list has been updated on: August 31th, 2016.
 
 |Name                           |Category|Status|Priority|GitHub|Expected fix date|
