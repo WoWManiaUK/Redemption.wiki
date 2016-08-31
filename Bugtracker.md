@@ -46,3 +46,4 @@ This list has been updated on: August 31th, 2016.
 |[Gizelton Caravan](http://www.wow-mania.com/armory/?quest=5943)|Quest|Confirmed|Normal|[#261](https://github.com/wow-mania/Redemption/issues/261)
 |[Guardian of the Monument](http://www.wow-mania.com/armory/?quest=11059)|Quest|Confirmed|Normal|[#185](https://github.com/wow-mania/Redemption/issues/185)
 |[Heated Battle](http://www.wow-mania.com/armory/?quest=12448)|Quest|Confirmed|Normal|[#224](https://github.com/wow-mania/Redemption/issues/224)
+|[Humble Beginnings](http://www.wow-mania.com/armory/?quest=399)|Quest|Confirmed|Normal|[#230](https://github.com/wow-mania/Redemption/issues/230)
