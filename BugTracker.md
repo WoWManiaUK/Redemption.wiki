@@ -162,3 +162,11 @@ This list has been updated on: August 31th, 2016.
 |[That Which Creates Can Also Destroy](http://www.wow-mania.com/armory/?quest=12459)|Quest|Unconfirmed|Normal|
 |[The Balance of Light and Shadow](http://www.wow-mania.com/armory/?quest=7622)|Quest|Unconfirmed|Normal|
 |[The Grand Melee](http://www.wow-mania.com/armory/?quest=13745)|Quest|Unconfirmed|Normal|
+|[The Fate of Bloodbane](http://www.wow-mania.com/armory/?quest=13164)|Quest|Unconfirmed|Normal|
+|[The Flesh Giant Champion](http://www.wow-mania.com/armory/?quest=13235)|Quest|Unconfirmed|Normal|
+|[The Halls Of Reflection, A & H](http://www.wow-mania.com/armory/?quest=24480)|Quest|Unconfirmed|Normal|
+|[The Storm King's Vengeance](http://www.wow-mania.com/armory/?quest=12919)|Quest|Unconfirmed|Normal|
+|[The Sum is Greater than the Parts](http://www.wow-mania.com/armory/?quest=13043)|Quest|Unconfirmed|Normal|
+|[Threat From Above](http://www.wow-mania.com/armory/?quest=13812)|Quest|Unconfirmed|Normal|
+|[Trial of the Sea Lion](http://www.wow-mania.com/armory/?quest=30)|Quest|Unconfirmed|Normal|
+|[Unholy Infusion](http://www.wow-mania.com/armory/?quest=24749)|Quest|Unconfirmed|Normal|
