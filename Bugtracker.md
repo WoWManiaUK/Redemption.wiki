@@ -78,3 +78,7 @@ This list has been updated on: August 31th, 2016.
 |[Sarathstra, Scourge of the North](http://www.wow-mania.com/armory/?quest=12097)|Quest|Confirmed|Normal|[#214](https://github.com/wow-mania/Redemption/issues/214)
 |[Scarlet Diversions](http://www.wow-mania.com/armory/?quest=5096)|Quest|Confirmed|Normal|[#189](https://github.com/wow-mania/Redemption/issues/189)
 |[Seeds of the Blacksouled Keepers](http://www.wow-mania.com/armory/?quest=11319)|Quest|Confirmed|Normal|[#201](https://github.com/wow-mania/Redemption/issues/201)
+|[Shred the Alliance](http://www.wow-mania.com/armory/?quest=12270)|Quest|Confirmed|Normal|[#232](https://github.com/wow-mania/Redemption/issues/232)
+|[Slay Loguhn](http://www.wow-mania.com/armory/?quest=11959)|Quest|Confirmed|Normal|[#149](https://github.com/wow-mania/Redemption/issues/149)
+|[Snickerfang Jowls](http://www.wow-mania.com/armory/?quest=2581)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
+|[Sniffing Out the Perpetrator, Horde and Alliance](http://www.wow-mania.com/armory/?quest=12855)|Quest|Confirmed|Normal|[#288](https://github.com/wow-mania/Redemption/issues/288)
