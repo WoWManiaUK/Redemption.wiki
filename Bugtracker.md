@@ -90,3 +90,7 @@ This list has been updated on: August 31th, 2016.
 |[Test of Lore, A & H](http://www.wow-mania.com/armory/?quest=6627)|Quest|Doable|Normal|[#34](https://github.com/wow-mania/Redemption/issues/34)
 |[The Air Stands Still](http://www.wow-mania.com/armory/?quest=13125)|Quest|Doable!|Normal|[#287](https://github.com/wow-mania/Redemption/issues/287)
 |[The Art of Being a Water Terror](http://www.wow-mania.com/armory/?quest=13091)|Quest|Confirmed|Normal|[#151](https://github.com/wow-mania/Redemption/issues/151)
+|[The Basilisk's Bite](http://www.wow-mania.com/armory/?quest=2601)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
+|[The Big Bone Worm](http://www.wow-mania.com/armory/?quest=10930)|Quest|Confirmed|Normal|[97](https://github.com/wow-mania/Redemption/issues/97)
+|[The Black Knight's Fall](http://www.wow-mania.com/armory/?quest=13664)|Quest|Doable!|Normal|[#301](https://github.com/wow-mania/Redemption/issues/301)
+|[The Blessing of Zim'Rhuk](http://www.wow-mania.com/armory/?quest=12655)|Quest|Confirmed|Normal|[#205](https://github.com/wow-mania/Redemption/issues/205)
