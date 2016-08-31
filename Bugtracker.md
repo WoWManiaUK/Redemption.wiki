@@ -24,4 +24,6 @@ This list has been updated on: August 31th, 2016.
 |[Dahlia's Tears](http://www.wow-mania.com/armory/?quest=13078)|Quest|Confirmed|Normal|[#243](https://github.com/wow-mania/Redemption/issues/243)
 |[Destroy Naberius](http://www.wow-mania.com/armory/?quest=10320)|Quest|Confirmed|Normal|[#218](https://github.com/wow-mania/Redemption/issues/218)
 |[Dimensius the All-Devouring](http://www.wow-mania.com/armory/?quest=10439)|Quest|Confirmed|Normal|[#294](https://github.com/wow-mania/Redemption/issues/294)
+|[Dragonmaw Race: Captain Skyshatter](http://www.wow-mania.com/armory/?quest=11071)|Quest|Confirmed|Normal|[#279](https://github.com/wow-mania/Redemption/issues/279)
+|[Dragonmaw Race: Corlok the Vet](http://www.wow-mania.com/armory/?quest=11068)|Quest|Confirmed|Normal|[#279](https://github.com/wow-mania/Redemption/issues/276)
 
