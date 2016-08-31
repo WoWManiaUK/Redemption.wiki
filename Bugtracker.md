@@ -38,3 +38,4 @@ This list has been updated on: August 31th, 2016.
 |[Free Your Mind](http://www.wow-mania.com/armory/?quest=12893)|Quest|Confirmed|Normal|[#175](https://github.com/wow-mania/Redemption/issues/175)
 |[Fresh Remounts](http://www.wow-mania.com/armory/?quest=12214)|Quest|Confirmed|Normal|[#88](https://github.com/wow-mania/Redemption/issues/88)
 |[Fringe Science Benefits](http://www.wow-mania.com/armory/?quest=13373)|Quest|Confirmed|Normal|[#42](https://github.com/wow-mania/Redemption/issues/42)
+|[From the Depths of Azjol-Nerub](http://www.wow-mania.com/armory/?quest=12036)|Quest|Confirmed|Normal|[#193](https://github.com/wow-mania/Redemption/issues/193)
