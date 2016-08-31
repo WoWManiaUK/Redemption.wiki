@@ -8,9 +8,12 @@ If you want to report a bug, please read the topic [How to Properly Report an Is
 
 This list has been updated on: August 31th, 2016.
 
-|Name                           |Category|Status|Priority|GitHub|Expected fix date|
+|Name                           |Category|Status|Priority|GitHub|(Expected) fix date|
 |:------------------------------|:------:|:----:|:------:|:----:|:---------------:|
 |[Assault by Ground, A & H](http://www.wow-mania.com/armory/?quest=13301)|Quest|Fixed|Normal|[#250](https://github.com/wow-mania/Redemption/issues/250)|August 25th, 2016
+|[Skywing](http://www.wow-mania.com/armory/?quest=10898)|Quest|Fixed|Normal|[#246](https://github.com/wow-mania/Redemption/issues/246)|August 25th, 2016
+|[Suntara Stones](http://www.wow-mania.com/armory/?quest=3367)|Quest|Fixed|Normal|[#299](https://github.com/wow-mania/Redemption/issues/299)|August 25th, 2016
+|[The Iron Colossus](http://www.wow-mania.com/armory/?quest=13007)|Quest|Fixed|Normal|[#152](https://github.com/wow-mania/Redemption/issues/152)|August 25th, 2016
 |Ulduar |Raid |Confirmed|High
 |The Oracles quest chain|Quest|Confirmed| High
 |[Among the Champions](http://www.wow-mania.com/armory/?quest=13811)|Quest|Doable!|Normal|[#268](https://github.com/wow-mania/Redemption/issues/268)
