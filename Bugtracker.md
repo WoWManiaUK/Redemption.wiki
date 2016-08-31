@@ -62,3 +62,4 @@ This list has been updated on: August 31th, 2016.
 |[Last Rites](http://www.wow-mania.com/armory/?quest=12019)|Quest|Confirmed|Normal|[#178](https://github.com/wow-mania/Redemption/issues/178)
 |[Leader of the Bloodscale](http://www.wow-mania.com/armory/?quest=9817)|Quest|Confirmed|Normal|[#245](https://github.com/wow-mania/Redemption/issues/245)
 |[Leading the Charge](http://www.wow-mania.com/armory/?quest=13380)|Quest|Confirmed|Normal|[#266](https://github.com/wow-mania/Redemption/issues/266)
+|[Lost Thunderbrew Recipe](http://www.wow-mania.com/armory/?quest=4134)|Quest|Confirmed|Normal|[#237](https://github.com/wow-mania/Redemption/issues/237)
