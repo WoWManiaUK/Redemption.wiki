@@ -149,3 +149,11 @@ This list has been updated on: August 31th, 2016.
 |[Jagged Shards](http://www.wow-mania.com/armory/?quest=13136)|Quest|Unconfirmed|Normal|
 |[Kharan's Tale](http://www.wow-mania.com/armory/?quest=4342)|Quest|Unconfirmed|Normal|
 |[Learning to Leave and Return: the Magical Way](http://www.wow-mania.com/armory/?quest=12790)|Quest|Unconfirmed|Normal|
+|[Neutralizing the Plague, A & H](http://www.wow-mania.com/armory/?quest=13281)|Quest|Unconfirmed|Normal|
+|[Post-partum Aggression](http://www.wow-mania.com/armory/?quest=12614)|Quest|Unconfirmed|Normal|
+|[Reclamation](http://www.wow-mania.com/armory/?quest=12546)|Quest|Unconfirmed|Normal|
+|[Reconnaissance Flight](http://www.wow-mania.com/armory/?quest=12671)|Quest|Unconfirmed|Normal|
+|[Redemption](http://www.wow-mania.com/armory/?quest=5742)|Quest|Unconfirmed|Normal|
+|[Return to the Earth](http://www.wow-mania.com/armory/?quest=12449)|Quest|Unconfirmed|Normal|
+|[Shadow Vault Decree](http://www.wow-mania.com/armory/?quest=12943)|Quest|Unconfirmed|Normal|
+|[Static Shock Troops: the Bombardment](http://www.wow-mania.com/armory/?quest=13404)|Quest|Unconfirmed|Normal|
