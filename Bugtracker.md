@@ -115,6 +115,13 @@ This list has been updated on: August 31th, 2016.
 |[The Smallest Creatures](http://www.wow-mania.com/armory/?quest=10720)|Quest|Confirmed|Normal|[#54](https://github.com/wow-mania/Redemption/issues/54)
 |[The Stones of Vekh'nir](http://www.wow-mania.com/armory/?quest=10565)|Quest|Confirmed|Normal|[#296](https://github.com/wow-mania/Redemption/issues/296)
 |[The Thane of Voldrune](http://www.wow-mania.com/armory/?quest=12255)|Quest|Confirmed|Low|[#62](https://github.com/wow-mania/Redemption/issues/62)
-|[The Valiant's Challenge], ALL versions](http://www.wow-mania.com/armory/?quest=13669|Quest|Doable!|Normal|[The Valiant's Challenge](http://www.wow-mania.com/armory/?quest=13699)
-
+|[The Valiant's Challenge, ALL versions](http://www.wow-mania.com/armory/?quest=13669)|Quest|Doable!|Normal|[#271](https://github.com/wow-mania/Redemption/issues/271)
+|[They Grow Up So Fast](http://www.wow-mania.com/armory/?quest=13906)|Quest|Confirmed|Normal|[#177](https://github.com/wow-mania/Redemption/issues/177)
+|[Thrusting Hodir's Spear](http://www.wow-mania.com/armory/?quest=13003)|Quest|Confirmed|Normal|[#81](https://github.com/wow-mania/Redemption/issues/81)
+|[Trial of the Naaru: Tenacity](http://www.wow-mania.com/armory/?quest=10886)|Quest|Confirmed|Normal|[#222](https://github.com/wow-mania/Redemption/issues/222)
+|[Troll Patrol: High Standards](http://www.wow-mania.com/armory/?quest=12502)|Quest|Confirmed|Normal|[#150](https://github.com/wow-mania/Redemption/issues/150)
+|[Turning Point](http://www.wow-mania.com/armory/?quest=10507)|Quest|Confirmed|Normal|[#223](https://github.com/wow-mania/Redemption/issues/223)
+|[Untold Truths](http://www.wow-mania.com/armory/?quest=11614)|Quest|Confirmed|Normal|[#285](https://github.com/wow-mania/Redemption/issues/285)
+|[Ursius of the Shardtooth](http://www.wow-mania.com/armory/?quest=5054)|Quest|Confirmed|Normal|[#286](https://github.com/wow-mania/Redemption/issues/286)
+|[Vulture's Vigor](http://www.wow-mania.com/armory/?quest=2603)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
 
