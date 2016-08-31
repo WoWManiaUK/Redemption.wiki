@@ -14,6 +14,10 @@ This list has been updated on: August 31th, 2016.
 |[Skywing](http://www.wow-mania.com/armory/?quest=10898)|Quest|Fixed|Normal|[#246](https://github.com/wow-mania/Redemption/issues/246)|August 25th, 2016
 |[Suntara Stones](http://www.wow-mania.com/armory/?quest=3367)|Quest|Fixed|Normal|[#299](https://github.com/wow-mania/Redemption/issues/299)|August 25th, 2016
 |[The Iron Colossus](http://www.wow-mania.com/armory/?quest=13007)|Quest|Fixed|Normal|[#152](https://github.com/wow-mania/Redemption/issues/152)|August 25th, 2016
+|[Filling the Cages](http://www.wow-mania.com/armory/?quest=11984)|Quest|Pending|Normal|[#295](https://github.com/wow-mania/Redemption/issues/295)|August 31th, 2016
+|[Foolish Endeavors](http://www.wow-mania.com/armory/?quest=11705)|Quest|Pending|Normal|[#291](https://github.com/wow-mania/Redemption/issues/291)|August 26th, 2016
+|[Get to Getry](http://www.wow-mania.com/armory/?quest=11703)|Quest|Pending|Normal|[#290](https://github.com/wow-mania/Redemption/issues/290)|August 26th, 2016
+|[Springing the Trap](http://www.wow-mania.com/armory/?quest=11969)|Quest|Pending|Normal|[#297](https://github.com/wow-mania/Redemption/issues/297)|August 31th, 2016
 |Ulduar |Raid |Confirmed|High
 |The Oracles quest chain|Quest|Confirmed| High
 |[Among the Champions](http://www.wow-mania.com/armory/?quest=13811)|Quest|Doable!|Normal|[#268](https://github.com/wow-mania/Redemption/issues/268)
