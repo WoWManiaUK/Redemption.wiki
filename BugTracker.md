@@ -87,7 +87,7 @@ This list has been updated on: September 1st, 2016.
 |[No Place to Run](http://www.wow-mania.com/armory/?quest=12261)|Quest|Confirmed|Normal|[#203](https://github.com/wow-mania/Redemption/issues/203)
 |[On Nethery Wings](http://www.wow-mania.com/armory/?quest=10438)|Quest|Confirmed|Normal|[#147](https://github.com/wow-mania/Redemption/issues/147)
 |[Patching Up](http://www.wow-mania.com/armory/?quest=11894)|Quest|Doable!|Normal|[#161](https://github.com/wow-mania/Redemption/issues/161)
-|[Pit of Saron - Cave Encounter](http://www.wow-mania.com/armory/?zone=4813)|Dungeon|Confirmed|High|[#120](https://github.com/wow-mania/Redemption/issues/120)
+|[Pit of Saron - Cave Encounter](http://www.wow-mania.com/armory/?zone=4813)|Dungeon|Fixed|High|[#120](https://github.com/wow-mania/Redemption/issues/120)|August 31th, 2016
 |[Post-partum Aggression](http://www.wow-mania.com/armory/?quest=12614)|Quest|Unconfirmed|Normal|
 |[Prisoner of the Bladespire](http://www.wow-mania.com/armory/?quest=10724)|Quest|Confirmed|Normal|[#238](https://github.com/wow-mania/Redemption/issues/238)
 |[Rage of Ages](http://www.wow-mania.com/armory/?quest=2582)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
