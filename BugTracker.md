@@ -169,6 +169,7 @@ This list has been updated on: September 1st, 2016.
 |[Unholy Infusion](http://www.wow-mania.com/armory/?quest=24749)|Quest|Unconfirmed|Normal|
 |[Untold Truths](http://www.wow-mania.com/armory/?quest=11614)|Quest|Confirmed|Normal|[#285](https://github.com/wow-mania/Redemption/issues/285)
 |[Ursius of the Shardtooth](http://www.wow-mania.com/armory/?quest=5054)|Quest|Confirmed|Normal|[#286](https://github.com/wow-mania/Redemption/issues/286)
+|[Utgarde Keep-Ingvar the Plunderer](http://www.wow-mania.com/armory/?zone=206)|Dungeon|Doable!|High|[#172](https://github.com/wow-mania/Redemption/issues/172)
 |[Vulture's Vigor](http://www.wow-mania.com/armory/?quest=2603)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
 |[Waste Not, Want Not](http://www.wow-mania.com/armory/?quest=10055)|Quest|Confirmed|Normal|[#219](https://github.com/wow-mania/Redemption/issues/219)
 |[Watts My Target](http://www.wow-mania.com/armory/?quest=13381)|Quest|Confirmed|Normal|[#42](https://github.com/wow-mania/Redemption/issues/42)
