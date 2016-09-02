@@ -159,7 +159,7 @@ This list has been updated on: September 2nd, 2016.
 |[The Plains of Nasam](http://www.wow-mania.com/armory/?quest=11652)|Quest|Confirmed|Normal|[#244](https://github.com/wow-mania/Redemption/issues/244)
 |[The Relic's Emanation](http://www.wow-mania.com/armory/?quest=11080)|Quest|Confirmed|Normal|[#197](https://github.com/wow-mania/Redemption/issues/197)
 |[The Scepter of Celebras](http://www.wow-mania.com/armory/?quest=7046)|Quest|Confirmed|Normal|[#188](https://github.com/wow-mania/Redemption/issues/188)
-|[The Shining Light](http://www.wow-mania.com/armory/?quest=11288)|Quest|Confirmed|Normal|[[#144](https://github.com/wow-mania/Redemption/issues/144)
+|[The Shining Light](http://www.wow-mania.com/armory/?quest=11288)|Quest|Confirmed|Normal|[#144](https://github.com/wow-mania/Redemption/issues/144)
 |[The Smallest Creatures](http://www.wow-mania.com/armory/?quest=10720)|Quest|Confirmed|Normal|[#54](https://github.com/wow-mania/Redemption/issues/54)
 |[The Stones of Vekh'nir](http://www.wow-mania.com/armory/?quest=10565)|Quest|Confirmed|Normal|[#296](https://github.com/wow-mania/Redemption/issues/296)
 |[The Storm King's Vengeance](http://www.wow-mania.com/armory/?quest=12919)|Quest|Unconfirmed|Normal|
