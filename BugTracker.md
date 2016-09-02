@@ -92,6 +92,7 @@ This list has been updated on: September 2nd, 2016.
 |[Patching Up](http://www.wow-mania.com/armory/?quest=11894)|Quest|Doable!|Normal|[#161](https://github.com/wow-mania/Redemption/issues/161)
 |[Pit of Saron - Cave Encounter](http://www.wow-mania.com/armory/?zone=4813)|Dungeon|Fixed|High|[#120](https://github.com/wow-mania/Redemption/issues/120)|August 31th, 2016
 |[Post-partum Aggression](http://www.wow-mania.com/armory/?quest=12614)|Quest|Unconfirmed|Normal|
+|[Precarious Predicament](http://www.wow-mania.com/armory/?quest=4121)|Quest|Unconfirmed|Normal
 |[Prisoner of the Bladespire](http://www.wow-mania.com/armory/?quest=10724)|Quest|Confirmed|Normal|[#238](https://github.com/wow-mania/Redemption/issues/238)
 |[Rage of Ages](http://www.wow-mania.com/armory/?quest=2582)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
 |[Rallying the Troops](http://www.wow-mania.com/armory/?quest=12070)|Quest|Confirmed|Normal|[#168](https://github.com/wow-mania/Redemption/issues/168)
