@@ -183,5 +183,6 @@ This list has been updated on: September 2nd, 2016.
 |[We Call Him Steelfeather](http://www.wow-mania.com/armory/?quest=11418)|Quest|Confirmed|Normal|[#195](https://github.com/wow-mania/Redemption/issues/195)
 |[We Have the Power, A & H](http://www.wow-mania.com/armory/?quest=12131)|Quest|Doable!|Normal|[#283](https://github.com/wow-mania/Redemption/issues/283)
 |[Will of the Titans](http://www.wow-mania.com/armory/?quest=12705)|Quest|Confirmed|Normal|[#48](https://github.com/wow-mania/Redemption/issues/48)
+|[Willix the Importer](http://www.wow-mania.com/armory/?quest=1144)|Dungeon|Unconfirmed|Normal
 |[You, Robot](http://www.wow-mania.com/armory/?quest=10248)|Quest|Confirmed|Normal|[#153](https://github.com/wow-mania/Redemption/issues/153)
 |[Zero Tolerance](http://www.wow-mania.com/armory/?quest=12686)|Quest|Confirmed|Normal|[#157](https://github.com/wow-mania/Redemption/issues/157)
