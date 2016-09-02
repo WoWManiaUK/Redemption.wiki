@@ -17,6 +17,7 @@ This list has been updated on: September 2nd, 2016.
 |[Assault by Ground, A & H](http://www.wow-mania.com/armory/?quest=13301)|Quest|Fixed|Normal|[#250](https://github.com/wow-mania/Redemption/issues/250)|August 25th, 2016
 |[Beat Bartleby](http://www.wow-mania.com/armory/?quest=1640)|Quest|Confirmed|Normal|[#163](https://github.com/wow-mania/Redemption/issues/163)
 |[Betrayal](http://www.wow-mania.com/armory/?quest=12713)|Quest|Confirmed|Normal|[#302](https://github.com/wow-mania/Redemption/issues/302)
+|[Blackhand's Command](http://www.wow-mania.com/armory/?quest=7761)|Dungeon|Unconfirmed|Normal
 |[Blinding the Eyes in the Sky](http://www.wow-mania.com/armory/?quest=13313)|Quest|Doable!|Normal|[#282](https://github.com/wow-mania/Redemption/issues/282)
 |[Bloody Breakout](http://www.wow-mania.com/armory/?quest=12727)|Quest|Confirmed|Normal|[#303](https://github.com/wow-mania/Redemption/issues/303)
 |[Blueleaf Tubers](http://www.wow-mania.com/armory/?quest=1221)|Quest|Confirmed|Normal|[#226](https://github.com/wow-mania/Redemption/issues/226)
@@ -50,6 +51,7 @@ This list has been updated on: September 2nd, 2016.
 |[From the Depths of Azjol-Nerub](http://www.wow-mania.com/armory/?quest=12036)|Quest|Confirmed|Normal|[#193](https://github.com/wow-mania/Redemption/issues/193)
 |[Fuel for the Fire](http://www.wow-mania.com/armory/?quest=12690)|Quest|Doable!|Normal|[#298](https://github.com/wow-mania/Redemption/issues/298)
 |[Gambling Debt](http://www.wow-mania.com/armory/?quest=11464)|Quest|Unconfirmed|Normal|
+|[General Drakkisath's Demise](http://www.wow-mania.com/armory/?quest=5102)|Dungeon|Unconfirmed|Normal
 |[Gerenzo's Orders](http://www.wow-mania.com/armory/?quest=1090)|Quest|Confirmed|Normal|[#242](https://github.com/wow-mania/Redemption/issues/242)
 |[Get to Getry](http://www.wow-mania.com/armory/?quest=11703)|Quest|Pending|Normal|[#290](https://github.com/wow-mania/Redemption/issues/290)|August 26th, 2016
 |[Gizelton Caravan](http://www.wow-mania.com/armory/?quest=5943)|Quest|Confirmed|Normal|[#261](https://github.com/wow-mania/Redemption/issues/261)
@@ -123,6 +125,7 @@ This list has been updated on: September 2nd, 2016.
 |[Test of Lore, A & H](http://www.wow-mania.com/armory/?quest=6627)|Quest|Doable|Normal|[#34](https://github.com/wow-mania/Redemption/issues/34)
 |[That Which Creates Can Also Destroy](http://www.wow-mania.com/armory/?quest=12459)|Quest|Unconfirmed|Normal|
 |[The Air Stands Still](http://www.wow-mania.com/armory/?quest=13125)|Quest|Doable!|Normal|[#287](https://github.com/wow-mania/Redemption/issues/287)
+|[The Air Strikes Must Continue](http://www.wow-mania.com/armory/?quest=11533)|Quest|Unconfirmed|Normal
 |[The Art of Being a Water Terror](http://www.wow-mania.com/armory/?quest=13091)|Quest|Confirmed|Normal|[#151](https://github.com/wow-mania/Redemption/issues/151)
 |[The Balance of Light and Shadow](http://www.wow-mania.com/armory/?quest=7622)|Quest|Unconfirmed|Normal|
 |[The Basilisk's Bite](http://www.wow-mania.com/armory/?quest=2601)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
