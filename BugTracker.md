@@ -4,7 +4,7 @@ All known 'bugs' are labeled underneath. When the status is Doable! we've confir
 
 If you want to report a bug, please read the topic [How to Properly Report an Issue](https://github.com/wow-mania/Redemption/wiki/How-to-Properly-Report-an-Issue) first.
 
-This list has been updated on: September 3rd, 2016.
+This list has been updated on: September 4th, 2016.
 
 |Name                           |Category|Status|Priority|GitHub|(Expected) fix date|
 |:------------------------------|:------:|:----:|:------:|:----:|:-----------------:|
@@ -92,7 +92,6 @@ This list has been updated on: September 3rd, 2016.
 |[On Nethery Wings](http://www.wow-mania.com/armory/?quest=10438)|Quest|Confirmed|Normal|[#147](https://github.com/wow-mania/Redemption/issues/147)
 |[Patching Up](http://www.wow-mania.com/armory/?quest=11894)|Quest|Doable!|Normal|[#161](https://github.com/wow-mania/Redemption/issues/161)
 |[Pit of Saron - Cave Encounter](http://www.wow-mania.com/armory/?zone=4813)|Dungeon|Fixed|High|[#120](https://github.com/wow-mania/Redemption/issues/120)|August 31th, 2016
-|[Post-partum Aggression](http://www.wow-mania.com/armory/?quest=12614)|Quest|Unconfirmed|Normal|
 |[Precarious Predicament](http://www.wow-mania.com/armory/?quest=4121)|Quest|Unconfirmed|Normal
 |[Prisoner of the Bladespire](http://www.wow-mania.com/armory/?quest=10724)|Quest|Confirmed|Normal|[#238](https://github.com/wow-mania/Redemption/issues/238)
 |[Rage of Ages](http://www.wow-mania.com/armory/?quest=2582)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
