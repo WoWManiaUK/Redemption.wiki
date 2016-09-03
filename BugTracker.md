@@ -115,7 +115,7 @@ This list has been updated on: September 2nd, 2016.
 |[Sniffing Out the Perpetrator, A & H](http://www.wow-mania.com/armory/?quest=12855)|Quest|Confirmed|Normal|[#288](https://github.com/wow-mania/Redemption/issues/288)
 |[Spirit of the Boar](http://www.wow-mania.com/armory/?quest=2584)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
 |[Spiritual Domination](http://www.wow-mania.com/armory/?quest=2604)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
-|[Springing the Trap](http://www.wow-mania.com/armory/?quest=11969)|Quest|Pending|Normal|[#297](https://github.com/wow-mania/Redemption/issues/297)|August 31th, 2016
+|[Springing the Trap](http://www.wow-mania.com/armory/?quest=11969)|Fixed|Pending|Normal|[#297](https://github.com/wow-mania/Redemption/issues/297)|August 31th, 2016
 |[Static Shock Troops: the Bombardment](http://www.wow-mania.com/armory/?quest=13404)|Quest|Unconfirmed|Normal|
 |[Steamtank Surprise](http://www.wow-mania.com/armory/?quest=12326)|Quest|Unconfirmed|Normal|
 |[Stunning Defeat at the Ring](http://www.wow-mania.com/armory/?quest=11300)|Quest|Confirmed|Normal|[#12](https://github.com/wow-mania/Redemption/issues/12)
