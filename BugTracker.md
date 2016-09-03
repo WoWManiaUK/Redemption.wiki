@@ -46,7 +46,7 @@ This list has been updated on: September 4th, 2016.
 |[Fire At Will!](http://www.wow-mania.com/armory/?quest=10911)|Quest|Confirmed|Normal|[#116](https://github.com/wow-mania/Redemption/issues/116)
 |[Fires Over Skettis](http://www.wow-mania.com/armory/?quest=11008)|Quest|Unconfirmed|Normal|
 |[Flame Fury - NPC](http://www.wow-mania.com/armory/?spell=50348)|Spell|Confirmed|Normal|[#273](https://github.com/wow-mania/Redemption/issues/273)
-|[Foolish Endeavors](http://www.wow-mania.com/armory/?quest=11705)|Quest|Pending|Normal|[#291](https://github.com/wow-mania/Redemption/issues/291)|August 26th, 2016
+|[Foolish Endeavors](http://www.wow-mania.com/armory/?quest=11705)|Quest|Fixed|Normal|[#291](https://github.com/wow-mania/Redemption/issues/291)|August 26th, 2016
 |[Free Your Mind](http://www.wow-mania.com/armory/?quest=12893)|Quest|Confirmed|Normal|[#175](https://github.com/wow-mania/Redemption/issues/175)
 |[Fresh Remounts](http://www.wow-mania.com/armory/?quest=12214)|Quest|Confirmed|Normal|[#88](https://github.com/wow-mania/Redemption/issues/88)
 |[Fringe Science Benefits](http://www.wow-mania.com/armory/?quest=13373)|Quest|Confirmed|Normal|[#42](https://github.com/wow-mania/Redemption/issues/42)
@@ -55,7 +55,7 @@ This list has been updated on: September 4th, 2016.
 |[Gambling Debt](http://www.wow-mania.com/armory/?quest=11464)|Quest|Confirmed|Normal|[#306](https://github.com/wow-mania/Redemption/issues/306)
 |[General Drakkisath's Demise](http://www.wow-mania.com/armory/?quest=5102)|Dungeon|Unconfirmed|Normal
 |[Gerenzo's Orders](http://www.wow-mania.com/armory/?quest=1090)|Quest|Confirmed|Normal|[#242](https://github.com/wow-mania/Redemption/issues/242)
-|[Get to Getry](http://www.wow-mania.com/armory/?quest=11703)|Quest|Pending|Normal|[#290](https://github.com/wow-mania/Redemption/issues/290)|August 26th, 2016
+|[Get to Getry](http://www.wow-mania.com/armory/?quest=11703)|Quest|Fixed|Normal|[#290](https://github.com/wow-mania/Redemption/issues/290)|August 26th, 2016
 |[Gizelton Caravan](http://www.wow-mania.com/armory/?quest=5943)|Quest|Confirmed|Normal|[#261](https://github.com/wow-mania/Redemption/issues/261)
 |[Gods like Shiny Things](http://www.wow-mania.com/armory/?quest=12572)|Quest|Unconfirmed|Normal|
 |[Grace - Priest](http://www.wow-mania.com/armory/?spell=47517)|Talent|Confirmed|High|[#258](https://github.com/wow-mania/Redemption/issues/258)
