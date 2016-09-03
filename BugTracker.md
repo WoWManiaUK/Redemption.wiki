@@ -19,7 +19,7 @@ This list has been updated on: September 3rd, 2016.
 |[Betrayal](http://www.wow-mania.com/armory/?quest=12713)|Quest|Confirmed|Normal|[#302](https://github.com/wow-mania/Redemption/issues/302)
 |[Blackhand's Command](http://www.wow-mania.com/armory/?quest=7761)|Dungeon|Unconfirmed|Normal
 |[Blinding the Eyes in the Sky](http://www.wow-mania.com/armory/?quest=13313)|Quest|Doable!|Normal|[#282](https://github.com/wow-mania/Redemption/issues/282)
-|[Bloody Breakout](http://www.wow-mania.com/armory/?quest=12727)|Quest|Confirmed|Normal|[#303](https://github.com/wow-mania/Redemption/issues/303)
+|[Bloody Breakout](http://www.wow-mania.com/armory/?quest=12727)|Quest|Pending|Normal|[#303](https://github.com/wow-mania/Redemption/issues/303)|September 7th, 2016
 |[Blueleaf Tubers](http://www.wow-mania.com/armory/?quest=1221)|Quest|Confirmed|Normal|[#226](https://github.com/wow-mania/Redemption/issues/226)
 |[Bodyguard for Hire](http://www.wow-mania.com/armory/?quest=5821)|Quest|Confirmed|Normal|[#262](https://github.com/wow-mania/Redemption/issues/262)
 |[Captain Tyralius](http://www.wow-mania.com/armory/?quest=10422)|Quest|Confirmed|Normal|[#229](https://github.com/wow-mania/Redemption/issues/229)
