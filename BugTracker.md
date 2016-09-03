@@ -85,7 +85,7 @@ This list has been updated on: September 4th, 2016.
 |[Learning to Leave and Return: the Magical Way](http://www.wow-mania.com/armory/?quest=12790)|Quest|Unconfirmed|Normal|
 |[Lost Thunderbrew Recipe](http://www.wow-mania.com/armory/?quest=4134)|Quest|Confirmed|Normal|[#237](https://github.com/wow-mania/Redemption/issues/237)
 |[Massacre At Light's Point](http://www.wow-mania.com/armory/?quest=12701)|Quest|Confirmed|Normal|[#207](https://github.com/wow-mania/Redemption/issues/207)
-|[Mending Fences](http://www.wow-mania.com/armory/?quest=12915)|Quest|Confirmed|Normal|[#289](https://github.com/wow-mania/Redemption/issues/289)
+|[Mending Fences](http://www.wow-mania.com/armory/?quest=12915)|Quest|Fixed|Normal|[#289](https://github.com/wow-mania/Redemption/issues/289)|August 25th, 2016
 |[Mutiny on the Mercy](http://www.wow-mania.com/armory/?quest=11527)|Quest|Doable!|Normal|[#270](https://github.com/wow-mania/Redemption/issues/270)
 |[Neutralizing the Plague, A & H](http://www.wow-mania.com/armory/?quest=13281)|Quest|Unconfirmed|Normal|
 |[No Place to Run](http://www.wow-mania.com/armory/?quest=12261)|Quest|Confirmed|Normal|[#203](https://github.com/wow-mania/Redemption/issues/203)
