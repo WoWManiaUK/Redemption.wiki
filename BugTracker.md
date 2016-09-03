@@ -71,7 +71,6 @@ This list has been updated on: September 2nd, 2016.
 |[Investigate the Alchemist Shop](http://www.wow-mania.com/armory/?quest=1960)|Quest|Confirmed|Normal|[#184](https://github.com/wow-mania/Redemption/issues/184)
 |[Investigate the Blue Recluse](http://www.wow-mania.com/armory/?quest=1920)|Quest|Confirmed|Normal|[#239](https://github.com/wow-mania/Redemption/issues/239)
 |[I've Got a Flying Machine!](http://www.wow-mania.com/armory/?quest=11390)|Quest|Confirmed|Normal|[#196](https://github.com/wow-mania/Redemption/issues/196)
-|[Jagged Shards](http://www.wow-mania.com/armory/?quest=13136)|Quest|Unconfirmed|Normal|
 |[Just Following Orders](http://www.wow-mania.com/armory/?quest=12540)|Quest|Confirmed|Normal|[#191](https://github.com/wow-mania/Redemption/issues/191)
 |[Karazhan - Attumen the Huntsmen](http://www.wow-mania.com/armory/?npc=15550)|Raid|Confirmed|High|[#259](https://github.com/wow-mania/Redemption/issues/259)
 |[Kharazan - Opera Event](http://www.wow-mania.com/armory/?npc=17533)|Raid|Confirmed|High|[#155](https://github.com/wow-mania/Redemption/issues/155)
