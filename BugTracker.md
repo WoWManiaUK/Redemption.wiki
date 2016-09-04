@@ -60,6 +60,7 @@ This list has been updated on: September 4th, 2016.
 |[Grace - Priest](http://www.wow-mania.com/armory/?spell=47517)|Talent|Confirmed|High|[#258](https://github.com/wow-mania/Redemption/issues/258)
 |[Guardian of the Monument](http://www.wow-mania.com/armory/?quest=11059)|Quest|Confirmed|Normal|[#185](https://github.com/wow-mania/Redemption/issues/185)
 |[Heated Battle](http://www.wow-mania.com/armory/?quest=12448)|Quest|Confirmed|Normal|[#224](https://github.com/wow-mania/Redemption/issues/224)
+|[High Commander Halford Wyrmbane](http://www.wow-mania.com/armory/?quest=12174)|Quest|Unconfirmed|Normal|[#310](https://github.com/wow-mania/Redemption/issues/310)
 |[Honor Challenge](http://www.wow-mania.com/armory/?quest=12939)|Quest|Unconfirmed|Normal|
 |[Humble Beginnings](http://www.wow-mania.com/armory/?quest=399)|Quest|Confirmed|Normal|[#230](https://github.com/wow-mania/Redemption/issues/230)
 |[Hurley Blackbreath](http://www.wow-mania.com/armory/?quest=4126)|Quest|Unconfirmed|Normal|
