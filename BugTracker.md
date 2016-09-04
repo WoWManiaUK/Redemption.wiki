@@ -97,11 +97,11 @@ This list has been updated on: September 4th, 2016.
 |[Precarious Predicament](http://www.wow-mania.com/armory/?quest=4121)|Quest|Unconfirmed|Normal
 |[Prisoner of the Bladespire](http://www.wow-mania.com/armory/?quest=10724)|Quest|Confirmed|Normal|[#238](https://github.com/wow-mania/Redemption/issues/238)
 |[Rage of Ages](http://www.wow-mania.com/armory/?quest=2582)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
-|[Reins of the White War Talbuk](http://www.wow-mania.com/armory/?item=29103)|Item|Confirmed|Normal|[#171](https://github.com/wow-mania/Redemption/issues/171)
 |[Rallying the Troops](http://www.wow-mania.com/armory/?quest=12070)|Quest|Confirmed|Normal|[#168](https://github.com/wow-mania/Redemption/issues/168)
 |[Reclamation](http://www.wow-mania.com/armory/?quest=12546)|Quest|Unconfirmed|Normal|
 |[Reconnaissance Flight](http://www.wow-mania.com/armory/?quest=12671)|Quest|Unconfirmed|Normal|
 |[Redemption](http://www.wow-mania.com/armory/?quest=5742)|Quest|Unconfirmed|Normal|
+|[Reins of the White War Talbuk](http://www.wow-mania.com/armory/?item=29103)|Item|Confirmed|Normal|[#171](https://github.com/wow-mania/Redemption/issues/171)
 |[Return of the High Chief](http://www.wow-mania.com/armory/?quest=12069)|Quest|Confirmed|Normal|[#31](https://github.com/wow-mania/Redemption/issues/31)
 |[Return to the Earth](http://www.wow-mania.com/armory/?quest=12449)|Quest|Unconfirmed|Normal|
 |[Rise, Obsidion!](http://www.wow-mania.com/armory/?quest=3566)|Quest|Confirmed|Normal|[#154](https://github.com/wow-mania/Redemption/issues/154)
