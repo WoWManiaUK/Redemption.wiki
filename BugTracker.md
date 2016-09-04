@@ -44,7 +44,6 @@ This list has been updated on: September 4th, 2016.
 |[Fervor of the Frostborn](http://www.wow-mania.com/armory/?quest=12874)|Quest|Confirmed|Normal|[#231](https://github.com/wow-mania/Redemption/issues/231)
 |[Filling the Cages](http://www.wow-mania.com/armory/?quest=11984)|Quest|Fixed|Normal|[#295](https://github.com/wow-mania/Redemption/issues/295)|August 31th, 2016
 |[Fire At Will!](http://www.wow-mania.com/armory/?quest=10911)|Quest|Confirmed|Normal|[#116](https://github.com/wow-mania/Redemption/issues/116)
-|[Fires Over Skettis](http://www.wow-mania.com/armory/?quest=11008)|Quest|Unconfirmed|Normal|
 |[Flame Fury - NPC](http://www.wow-mania.com/armory/?spell=50348)|Spell|Confirmed|Normal|[#273](https://github.com/wow-mania/Redemption/issues/273)
 |[Foolish Endeavors](http://www.wow-mania.com/armory/?quest=11705)|Quest|Fixed|Normal|[#291](https://github.com/wow-mania/Redemption/issues/291)|August 26th, 2016
 |[Free Your Mind](http://www.wow-mania.com/armory/?quest=12893)|Quest|Confirmed|Normal|[#175](https://github.com/wow-mania/Redemption/issues/175)
