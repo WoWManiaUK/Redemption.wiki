@@ -25,6 +25,7 @@ This list has been updated on: September 4th, 2016.
 |[Bodyguard for Hire](http://www.wow-mania.com/armory/?quest=5821)|Quest|Confirmed|Normal|[#262](https://github.com/wow-mania/Redemption/issues/262)
 |[Captain Tyralius](http://www.wow-mania.com/armory/?quest=10422)|Quest|Confirmed|Normal|[#229](https://github.com/wow-mania/Redemption/issues/229)
 |[Cave Medicine](http://www.wow-mania.com/armory/?quest=13055)|Quest|Confirmed|Normal|[#304](https://github.com/wow-mania/Redemption/issues/304)
+|[Cleverly Encrypted Letter](http://www.wow-mania.com/armory/?item=3521)|Item|Confirmed|Normal|[#233](https://github.com/wow-mania/Redemption/issues/233)
 |[Cold Hearted](http://www.wow-mania.com/armory/?quest=12856)|Quest|Doable!|Normal|[#269](https://github.com/wow-mania/Redemption/issues/269)
 |[Convocation at Zol'Heb](http://www.wow-mania.com/armory/?quest=12730)|Quest|Unconfirmed|Normal|
 |[Dahlia's Tears](http://www.wow-mania.com/armory/?quest=13078)|Quest|Confirmed|Normal|[#243](https://github.com/wow-mania/Redemption/issues/243)
