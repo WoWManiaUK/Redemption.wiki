@@ -92,6 +92,7 @@ This list has been updated on: September 5th, 2016.
 |[Massacre At Light's Point](http://www.wow-mania.com/armory/?quest=12701)|Quest|Confirmed|Normal|[#207](https://github.com/wow-mania/Redemption/issues/207)
 |[Mending Fences](http://www.wow-mania.com/armory/?quest=12915)|Quest|Fixed|Normal|[#289](https://github.com/wow-mania/Redemption/issues/289)|August 25th, 2016
 |[Mutiny on the Mercy](http://www.wow-mania.com/armory/?quest=11527)|Quest|Doable!|Normal|[#270](https://github.com/wow-mania/Redemption/issues/270)
+|[Neltharaku](http://www.wow-mania.com/armory/?npc=21657)|NPC|Confirmed|Normal|[#142](https://github.com/wow-mania/Redemption/issues/142)
 |[Neutralizing the Plague, A & H](http://www.wow-mania.com/armory/?quest=13281)|Quest|Unconfirmed|Normal|
 |[No Place to Run](http://www.wow-mania.com/armory/?quest=12261)|Quest|Confirmed|Normal|[#203](https://github.com/wow-mania/Redemption/issues/203)
 |[On Nethery Wings](http://www.wow-mania.com/armory/?quest=10438)|Quest|Confirmed|Normal|[#147](https://github.com/wow-mania/Redemption/issues/147)
