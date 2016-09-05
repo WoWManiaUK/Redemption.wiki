@@ -157,7 +157,8 @@ This list has been updated on: September 5th, 2016.
 |[The Last Line Of Defense](http://www.wow-mania.com/armory/?quest=13086)|Quest|Confirmed|Normal|[#263](https://github.com/wow-mania/Redemption/issues/263)
 |[The Light of Dawn](http://www.wow-mania.com/armory/?quest=12801)|Quest|Confirmed|High|[#16](https://github.com/wow-mania/Redemption/issues/16)
 |[The Missing Diplomat](http://www.wow-mania.com/armory/?quest=1249)|Quest|Confirmed|Normal|[#241](https://github.com/wow-mania/Redemption/issues/241)
-|The Oracles quest chain|Quest|Confirmed| High
+|The Oracles quest chain|Quest|Confirmed|High
+|[The Perfect Dissemblance](http://www.wow-mania.com/armory/?quest=12260)|Quest|Unconfirmed|Normal
 |[The Plains of Nasam](http://www.wow-mania.com/armory/?quest=11652)|Quest|Confirmed|Normal|[#244](https://github.com/wow-mania/Redemption/issues/244)
 |[The Relic's Emanation](http://www.wow-mania.com/armory/?quest=11080)|Quest|Confirmed|Normal|[#197](https://github.com/wow-mania/Redemption/issues/197)
 |[The Scepter of Celebras](http://www.wow-mania.com/armory/?quest=7046)|Quest|Confirmed|Normal|[#188](https://github.com/wow-mania/Redemption/issues/188)
