@@ -72,7 +72,7 @@ This list has been updated on: September 5th, 2016.
 |[In Dreams](http://www.wow-mania.com/armory/?quest=5944)|Quest|Unconfirmed|Normal|
 |[Into Hostile Territory](http://www.wow-mania.com/armory/?quest=12325)|Quest|Unconfirmed|Normal|[#46](https://github.com/wow-mania/Redemption/issues/46)
 |[Into the World of Spirits](http://www.wow-mania.com/armory/?quest=11333)|Quest|Doable!|Normal|[#145](https://github.com/wow-mania/Redemption/issues/145)
-|[It Goes to 11...](http://www.wow-mania.com/armory/?quest=11421)|Quest|Unconfirmed|Normal|[#162](https://github.com/wow-mania/Redemption/issues/162)
+|[It Goes to 11...](http://www.wow-mania.com/armory/?quest=11421)|Quest|Pending|Normal|[#162](https://github.com/wow-mania/Redemption/issues/162)|September 7th, 2016
 |[It's a Fel Reaver, But with Heart](http://www.wow-mania.com/armory/?quest=10309)|Quest|Unconfirmed|Normal|
 |[It's All Fun and Games](http://www.wow-mania.com/armory/?quest=12887)|Quest|Confirmed|Normal|[#169](https://github.com/wow-mania/Redemption/issues/169)
 |[Investigate the Alchemist Shop](http://www.wow-mania.com/armory/?quest=1960)|Quest|Confirmed|Normal|[#184](https://github.com/wow-mania/Redemption/issues/184)
