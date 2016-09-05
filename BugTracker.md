@@ -19,6 +19,7 @@ This list has been updated on: September 5th, 2016.
 |[Beat Bartleby](http://www.wow-mania.com/armory/?quest=1640)|Quest|Confirmed|Normal|[#163](https://github.com/wow-mania/Redemption/issues/163)
 |[Betrayal](http://www.wow-mania.com/armory/?quest=12713)|Quest|Confirmed|Normal|[#302](https://github.com/wow-mania/Redemption/issues/302)
 |[Blackhand's Command](http://www.wow-mania.com/armory/?quest=7761)|Dungeon|Unconfirmed|Normal
+|[Blackwing Lair Nefarian](http://www.wow-mania.com/armory/?achievement=685)|Raid|Confirmed|Normal|[#311](https://github.com/wow-mania/Redemption/issues/311)
 |[Blinding the Eyes in the Sky](http://www.wow-mania.com/armory/?quest=13313)|Quest|Doable!|Normal|[#282](https://github.com/wow-mania/Redemption/issues/282)
 |[Bloody Breakout](http://www.wow-mania.com/armory/?quest=12727)|Quest|Pending|Normal|[#303](https://github.com/wow-mania/Redemption/issues/303)|September 7th, 2016
 |[Blueleaf Tubers](http://www.wow-mania.com/armory/?quest=1221)|Quest|Confirmed|Normal|[#226](https://github.com/wow-mania/Redemption/issues/226)
