@@ -69,6 +69,7 @@ This list has been updated on: September 5th, 2016.
 |[Hurley Blackbreath](http://www.wow-mania.com/armory/?quest=4126)|Quest|Unconfirmed|Normal|
 |[In Defense of Halaa](http://www.wow-mania.com/armory/?quest=11502)|Quest|Unconfirmed|Normal|
 |[In Dreams](http://www.wow-mania.com/armory/?quest=5944)|Quest|Unconfirmed|Normal|
+|[Into Hostile Territory](http://www.wow-mania.com/armory/?quest=12325)|Quest|Unconfirmed|Normal|[#46](https://github.com/wow-mania/Redemption/issues/46)
 |[Into the World of Spirits](http://www.wow-mania.com/armory/?quest=11333)|Quest|Doable!|Normal|[#145](https://github.com/wow-mania/Redemption/issues/145)
 |[It Goes to 11...](http://www.wow-mania.com/armory/?quest=11421)|Quest|Unconfirmed|Normal|[#162](https://github.com/wow-mania/Redemption/issues/162)
 |[It's a Fel Reaver, But with Heart](http://www.wow-mania.com/armory/?quest=10309)|Quest|Unconfirmed|Normal|
