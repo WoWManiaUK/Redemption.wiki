@@ -136,7 +136,7 @@ This list has been updated on: September 6th, 2016.
 |[Territorial Trespass](http://www.wow-mania.com/armory/?quest=13051)|Quest|Doable!|Normal|[#121](https://github.com/wow-mania/Redemption/issues/121)
 |[Test of Lore, A & H](http://www.wow-mania.com/armory/?quest=6627)|Quest|Doable|Normal|[#34](https://github.com/wow-mania/Redemption/issues/34)
 |[That Which Creates Can Also Destroy](http://www.wow-mania.com/armory/?quest=12459)|Quest|Unconfirmed|Normal|
-|[The Air Stands Still](http://www.wow-mania.com/armory/?quest=13125)|Quest|Pending|Normal|[#287](https://github.com/wow-mania/Redemption/issues/287)|September 7th, 2016
+|[The Air Stands Still](http://www.wow-mania.com/armory/?quest=13125)|Quest|Fixed|Normal|[#287](https://github.com/wow-mania/Redemption/issues/287)|September 7th, 2016
 |[The Air Strikes Must Continue](http://www.wow-mania.com/armory/?quest=11533)|Quest|Unconfirmed|Normal
 |[The Art of Being a Water Terror](http://www.wow-mania.com/armory/?quest=13091)|Quest|Confirmed|Normal|[#151](https://github.com/wow-mania/Redemption/issues/151)
 |[The Balance of Light and Shadow](http://www.wow-mania.com/armory/?quest=7622)|Quest|Unconfirmed|Normal|
