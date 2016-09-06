@@ -4,7 +4,7 @@ All known 'bugs' are labeled underneath. When the status is Doable! we've confir
 
 If you want to report a bug, please read the topic [How to Properly Report an Issue](https://github.com/wow-mania/Redemption/wiki/How-to-Properly-Report-an-Issue) first.
 
-This list has been updated on: September 5th, 2016.
+This list has been updated on: September 6th, 2016.
 
 |Name                           |Category|Status|Priority|GitHub|(Expected) fix date|
 |:------------------------------|:------:|:----:|:------:|:----:|:-----------------:|
@@ -56,7 +56,7 @@ This list has been updated on: September 5th, 2016.
 |[Fringe Science Benefits](http://www.wow-mania.com/armory/?quest=13373)|Quest|Confirmed|Normal|[#42](https://github.com/wow-mania/Redemption/issues/42)
 |[From the Depths of Azjol-Nerub](http://www.wow-mania.com/armory/?quest=12036)|Quest|Confirmed|Normal|[#193](https://github.com/wow-mania/Redemption/issues/193)
 |[Fuel for the Fire](http://www.wow-mania.com/armory/?quest=12690)|Quest|Doable!|Normal|[#298](https://github.com/wow-mania/Redemption/issues/298)
-|[Gambling Debt](http://www.wow-mania.com/armory/?quest=11464)|Quest|Confirmed|Normal|[#306](https://github.com/wow-mania/Redemption/issues/306)
+|[Gambling Debt](http://www.wow-mania.com/armory/?quest=11464)|Quest|Pending|Normal|[#306](https://github.com/wow-mania/Redemption/issues/306)|September 7th, 2016
 |[General Drakkisath's Demise](http://www.wow-mania.com/armory/?quest=5102)|Dungeon|Unconfirmed|Normal
 |[Gerenzo's Orders](http://www.wow-mania.com/armory/?quest=1090)|Quest|Confirmed|Normal|[#242](https://github.com/wow-mania/Redemption/issues/242)
 |[Get to Getry](http://www.wow-mania.com/armory/?quest=11703)|Quest|Fixed|Normal|[#290](https://github.com/wow-mania/Redemption/issues/290)|August 26th, 2016
