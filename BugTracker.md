@@ -26,7 +26,7 @@ This list has been updated on: September 6th, 2016.
 |[Blueleaf Tubers](http://www.wow-mania.com/armory/?quest=1221)|Quest|Confirmed|Normal|[#226](https://github.com/wow-mania/Redemption/issues/226)
 |[Bodyguard for Hire](http://www.wow-mania.com/armory/?quest=5821)|Quest|Confirmed|Normal|[#262](https://github.com/wow-mania/Redemption/issues/262)
 |[Captain Tyralius](http://www.wow-mania.com/armory/?quest=10422)|Quest|Confirmed|Normal|[#229](https://github.com/wow-mania/Redemption/issues/229)
-|[Cave Medicine](http://www.wow-mania.com/armory/?quest=13055)|Quest|Pending|Normal|[#304](https://github.com/wow-mania/Redemption/issues/304)|September 7th, 2016
+|[Cave Medicine](http://www.wow-mania.com/armory/?quest=13055)|Quest|Fixed|Normal|[#304](https://github.com/wow-mania/Redemption/issues/304)|September 7th, 2016
 |[Cleverly Encrypted Letter](http://www.wow-mania.com/armory/?item=3521)|Item|Confirmed|Normal|[#233](https://github.com/wow-mania/Redemption/issues/233)
 |[Coilfang Ray](http://www.wow-mania.com/armory/?npc=21128)|NPC|Confirmed|Normal|[#170](https://github.com/wow-mania/Redemption/issues/170)
 |[Cold Hearted](http://www.wow-mania.com/armory/?quest=12856)|Quest|Doable!|Normal|[#269](https://github.com/wow-mania/Redemption/issues/269)
