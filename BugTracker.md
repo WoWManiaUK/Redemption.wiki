@@ -205,4 +205,5 @@ This list has been updated on: September 5th, 2016.
 |[Will of the Titans](http://www.wow-mania.com/armory/?quest=12705)|Quest|Unconfirmed|Normal|[#48](https://github.com/wow-mania/Redemption/issues/48)
 |[Willix the Importer](http://www.wow-mania.com/armory/?quest=1144)|Dungeon|Unconfirmed|Normal
 |[You, Robot](http://www.wow-mania.com/armory/?quest=10248)|Quest|Confirmed|Normal|[#153](https://github.com/wow-mania/Redemption/issues/153)
+|[You'll Need a Gryphon](http://www.wow-mania.com/armory/?quest=12814)|Quest|Unconfirmed|Normal|[#41](https://github.com/wow-mania/Redemption/issues/41)
 |[Zero Tolerance](http://www.wow-mania.com/armory/?quest=12686)|Quest|Unconfirmed|Normal|[#157](https://github.com/wow-mania/Redemption/issues/157)
