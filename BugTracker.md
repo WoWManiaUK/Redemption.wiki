@@ -156,7 +156,7 @@ This list has been updated on: September 5th, 2016.
 |[The Fel and the Furious](http://www.wow-mania.com/armory/?quest=10612)|Quest|Confirmed|Normal|[#17](https://github.com/wow-mania/Redemption/issues/17)
 |[The Flesh Giant Champion](http://www.wow-mania.com/armory/?quest=13235)|Quest|Unconfirmed|Normal|
 |[The Frost Wyrm and its Master](http://www.wow-mania.com/armory/?quest=11267)|Quest|Confirmed|Normal|[#194](https://github.com/wow-mania/Redemption/issues/194)
-|[The Grand Melee](http://www.wow-mania.com/armory/?quest=13745)|Quest|Unconfirmed|Normal|
+|[The Grand Melee](http://www.wow-mania.com/armory/?quest=13745)|Quest|Confirmed|Normal|[#32](https://github.com/wow-mania/Redemption/issues/32)
 |[The Great Fras Siabi](http://www.wow-mania.com/armory/?quest=5214)|Quest|Confirmed|Normal|[#100](https://github.com/wow-mania/Redemption/issues/100)
 |[The Halls Of Reflection, A & H](http://www.wow-mania.com/armory/?quest=24480)|Quest|Unconfirmed|Normal|
 |[The Heart of the Mountain](http://www.wow-mania.com/armory/?quest=4123)|Quest|Unconfirmed|Normal|[#103](https://github.com/wow-mania/Redemption/issues/103)
