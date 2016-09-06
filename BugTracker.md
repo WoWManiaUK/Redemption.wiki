@@ -201,7 +201,7 @@ This list has been updated on: September 6th, 2016.
 |[Vulture's Vigor](http://www.wow-mania.com/armory/?quest=2603)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
 |[Waste Not, Want Not](http://www.wow-mania.com/armory/?quest=10055)|Quest|Confirmed|Normal|[#219](https://github.com/wow-mania/Redemption/issues/219)
 |[Watts My Target](http://www.wow-mania.com/armory/?quest=13381)|Quest|Confirmed|Normal|[#42](https://github.com/wow-mania/Redemption/issues/42)
-|[We Call Him Steelfeather](http://www.wow-mania.com/armory/?quest=11418)|Quest|Fixed|Normal|[#195](https://github.com/wow-mania/Redemption/issues/195)
+|[We Call Him Steelfeather](http://www.wow-mania.com/armory/?quest=11418)|Quest|Fixed|Normal|[#195](https://github.com/wow-mania/Redemption/issues/195)|September 7th, 2016
 |[We Have the Power, A & H](http://www.wow-mania.com/armory/?quest=12131)|Quest|Doable!|Normal|[#283](https://github.com/wow-mania/Redemption/issues/283)
 |[What Is Going On?](http://www.wow-mania.com/armory/?quest=4001)|Quest|Unconfirmed|Normal
 |[Will of the Titans](http://www.wow-mania.com/armory/?quest=12705)|Quest|Unconfirmed|Normal|[#48](https://github.com/wow-mania/Redemption/issues/48)
