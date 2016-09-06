@@ -185,7 +185,7 @@ This list has been updated on: September 6th, 2016.
 |[Thrusting Hodir's Spear](http://www.wow-mania.com/armory/?quest=13003)|Quest|Confirmed|Normal|[#81](https://github.com/wow-mania/Redemption/issues/81)
 |[To Venomspite!](http://www.wow-mania.com/armory/?quest=12182)|Quest|Unconfirmed|Normal|[#216](https://github.com/wow-mania/Redemption/issues/216)
 |[Trial of the Champion - The Black Knight](http://www.wow-mania.com/armory/?zone=4723)|Dungeon|Confirmed|High|
-|[Trial of the Crusader 10/25man Icehowl](http://www.wow-mania.com/armory/?zone=4722)|Raid|Confirmed|High|[#309](https://github.com/wow-mania/Redemption/issues/309)
+|[Trial of the Crusader 10/25man Icehowl](http://www.wow-mania.com/armory/?zone=4722)|Raid|Pending|High|[#309](https://github.com/wow-mania/Redemption/issues/309)|September, 7th 2016
 |[Trial of the Naaru: Tenacity](http://www.wow-mania.com/armory/?quest=10886)|Quest|Confirmed|Normal|[#222](https://github.com/wow-mania/Redemption/issues/222)
 |[Trial of the Sea Lion](http://www.wow-mania.com/armory/?quest=30)|Quest|Unconfirmed|Normal|
 |[Troll Patrol: High Standards](http://www.wow-mania.com/armory/?quest=12502)|Quest|Confirmed|Normal|[#150](https://github.com/wow-mania/Redemption/issues/150)
