@@ -171,6 +171,7 @@ This list has been updated on: September 8th, 2016.
 |[The Light of Dawn](http://www.wow-mania.com/armory/?quest=12801)|Quest|Confirmed|High|[#16](https://github.com/wow-mania/Redemption/issues/16)
 |[The Madness Within](http://www.wow-mania.com/armory/?quest=7461)|Quest|Confirmed|Normal|[#126](https://github.com/wow-mania/Redemption/issues/126)
 |[The Missing Diplomat](http://www.wow-mania.com/armory/?quest=1249)|Quest|Confirmed|Normal|[#241](https://github.com/wow-mania/Redemption/issues/241)
+|[The Nightmare Manifests](http://www.wow-mania.com/armory/?quest=8736)|Quest|Confirmed|Normal|[#314](https://github.com/wow-mania/Redemption/issues/314)
 |The Oracles quest chain|Quest|Confirmed|High
 |[The Perfect Dissemblance](http://www.wow-mania.com/armory/?quest=12260)|Quest|Unconfirmed|Normal
 |[The Plains of Nasam](http://www.wow-mania.com/armory/?quest=11652)|Quest|Confirmed|Normal|[#244](https://github.com/wow-mania/Redemption/issues/244)
