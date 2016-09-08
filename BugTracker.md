@@ -79,6 +79,7 @@ This list has been updated on: September 8th, 2016.
 |[Investigate the Alchemist Shop](http://www.wow-mania.com/armory/?quest=1960)|Quest|Confirmed|Normal|[#184](https://github.com/wow-mania/Redemption/issues/184)
 |[Investigate the Blue Recluse](http://www.wow-mania.com/armory/?quest=1920)|Quest|Confirmed|Normal|[#239](https://github.com/wow-mania/Redemption/issues/239)
 |[Iron Rune Constructs and You: Rocket Jumping](http://www.wow-mania.com/armory/?quest=11485)|Quest|Confirmed|Normal|[#312](https://github.com/wow-mania/Redemption/issues/312)
+|[Iron Rune Constructs and You: The Bluff](http://www.wow-mania.com/armory/?quest=11491)|Quest|Confirmed|Normal|[#313](https://github.com/wow-mania/Redemption/issues/313)
 |[It Goes to 11...](http://www.wow-mania.com/armory/?quest=11421)|Quest|Fixed|Normal|[#162](https://github.com/wow-mania/Redemption/issues/162)|September 7th, 2016
 |[It's a Fel Reaver, But with Heart](http://www.wow-mania.com/armory/?quest=10309)|Quest|Unconfirmed|Normal|
 |[It's All Fun and Games](http://www.wow-mania.com/armory/?quest=12887)|Quest|Confirmed|Normal|[#169](https://github.com/wow-mania/Redemption/issues/169)
