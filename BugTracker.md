@@ -73,7 +73,7 @@ This list has been updated on: September 8th, 2016.
 |[Hurley Blackbreath](http://www.wow-mania.com/armory/?quest=4126)|Quest|Unconfirmed|Normal|
 |[I've Got a Flying Machine!](http://www.wow-mania.com/armory/?quest=11390)|Quest|Confirmed|Normal|[#196](https://github.com/wow-mania/Redemption/issues/196)
 |[In Defense of Halaa](http://www.wow-mania.com/armory/?quest=11502)|Quest|Unconfirmed|Normal|
-|[In Dreams](http://www.wow-mania.com/armory/?quest=5944)|Quest|Unconfirmed|Normal|
+|[In Dreams](http://www.wow-mania.com/armory/?quest=5944)|Quest|Confirmed|Normal|
 |[Into Hostile Territory](http://www.wow-mania.com/armory/?quest=12325)|Quest|Unconfirmed|Normal|[#46](https://github.com/wow-mania/Redemption/issues/46)
 |[Into the World of Spirits](http://www.wow-mania.com/armory/?quest=11333)|Quest|Doable!|Normal|[#145](https://github.com/wow-mania/Redemption/issues/145)
 |[Investigate the Alchemist Shop](http://www.wow-mania.com/armory/?quest=1960)|Quest|Confirmed|Normal|[#184](https://github.com/wow-mania/Redemption/issues/184)
