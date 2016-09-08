@@ -4,7 +4,7 @@ All known 'bugs' are labeled underneath. When the status is Doable! we've confir
 
 If you want to report a bug, please read the topic [How to Properly Report an Issue](https://github.com/wow-mania/Redemption/wiki/How-to-Properly-Report-an-Issue) first.
 
-This list has been updated on: September 6th, 2016.
+This list has been updated on: September 8th, 2016.
 
 |Name                           |Category|Status|Priority|GitHub|(Expected) fix date|
 |:------------------------------|:------:|:----:|:------:|:----:|:-----------------:|
@@ -75,6 +75,7 @@ This list has been updated on: September 6th, 2016.
 |[In Dreams](http://www.wow-mania.com/armory/?quest=5944)|Quest|Unconfirmed|Normal|
 |[Into Hostile Territory](http://www.wow-mania.com/armory/?quest=12325)|Quest|Unconfirmed|Normal|[#46](https://github.com/wow-mania/Redemption/issues/46)
 |[Into the World of Spirits](http://www.wow-mania.com/armory/?quest=11333)|Quest|Doable!|Normal|[#145](https://github.com/wow-mania/Redemption/issues/145)
+|[Iron Rune Constructs and You: Rocket Jumping](http://www.wow-mania.com/armory/?quest=11485)|Quest|Confirmed|Normal|[#312](https://github.com/wow-mania/Redemption/issues/312)
 |[It Goes to 11...](http://www.wow-mania.com/armory/?quest=11421)|Quest|Fixed|Normal|[#162](https://github.com/wow-mania/Redemption/issues/162)|September 7th, 2016
 |[It's a Fel Reaver, But with Heart](http://www.wow-mania.com/armory/?quest=10309)|Quest|Unconfirmed|Normal|
 |[It's All Fun and Games](http://www.wow-mania.com/armory/?quest=12887)|Quest|Confirmed|Normal|[#169](https://github.com/wow-mania/Redemption/issues/169)
