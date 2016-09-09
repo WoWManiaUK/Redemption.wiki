@@ -29,7 +29,7 @@ This list has been updated on: September 8th, 2016.
 |[Cave Medicine](http://www.wow-mania.com/armory/?quest=13055)|Quest|Fixed|Normal|[#304](https://github.com/wow-mania/Redemption/issues/304)|September 7th, 2016
 |[Cleverly Encrypted Letter](http://www.wow-mania.com/armory/?item=3521)|Item|Confirmed|Normal|[#233](https://github.com/wow-mania/Redemption/issues/233)
 |[Coilfang Ray](http://www.wow-mania.com/armory/?npc=21128)|NPC|Confirmed|Normal|[#170](https://github.com/wow-mania/Redemption/issues/170)
-|[Cold Hearted](http://www.wow-mania.com/armory/?quest=12856)|Quest|Doable!|Normal|[#269](https://github.com/wow-mania/Redemption/issues/269)
+|[Cold Hearted](http://www.wow-mania.com/armory/?quest=12856)|Quest|Pending|Normal|[#269](https://github.com/wow-mania/Redemption/issues/269)|September 21, 2016
 |[Convocation at Zol'Heb](http://www.wow-mania.com/armory/?quest=12730)|Quest|Unconfirmed|Normal|
 |[Dahlia's Tears](http://www.wow-mania.com/armory/?quest=13078)|Quest|Confirmed|Normal|[#243](https://github.com/wow-mania/Redemption/issues/243)
 |[Dalaran Sewers](http://www.wow-mania.com/armory/?zone=4378)|Arena|Unconfirmed|High|[#281](https://github.com/wow-mania/Redemption/issues/281)
