@@ -88,6 +88,7 @@ This list has been updated on: September 9th, 2016.
 |[Karazhan - Attumen the Huntsmen](http://www.wow-mania.com/armory/?npc=15550)|Raid|Confirmed|High|[#259](https://github.com/wow-mania/Redemption/issues/259)
 |[Kharazan - Opera Event](http://www.wow-mania.com/armory/?npc=17533)|Raid|Confirmed|High|[#155](https://github.com/wow-mania/Redemption/issues/155)
 |[Keeping Pace](http://www.wow-mania.com/armory/?quest=1190)|Quest|Confirmed|Normal|[#212](https://github.com/wow-mania/Redemption/issues/212)
+|[Keeping the Enemy at Bay](http://www.wow-mania.com/armory/?quest=11543)|Quest|Confirmed|Normal|[#318](https://github.com/wow-mania/Redemption/issues/318)
 |[Kharan's Tale](http://www.wow-mania.com/armory/?quest=4342)|Quest|Unconfirmed|Normal|
 |[Kurzen's Mystery](http://www.wow-mania.com/armory/?quest=207)|Quest|Confirmed|Normal|[#156](https://github.com/wow-mania/Redemption/issues/156)
 |[Lab Work](http://www.wow-mania.com/armory/?quest=12557)|Quest|Confirmed|Normal|[#249](https://github.com/wow-mania/Redemption/issues/249)
