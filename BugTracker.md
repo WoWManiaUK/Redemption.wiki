@@ -38,6 +38,7 @@ This list has been updated on: September 9th, 2016.
 |[Desecration](http://www.wow-mania.com/armory/?spell=55667)|Talent|Pending|High|[#293](https://github.com/wow-mania/Redemption/issues/293)|September 21, 2016
 |[Destroy Naberius](http://www.wow-mania.com/armory/?quest=10320)|Quest|Confirmed|Normal|[#218](https://github.com/wow-mania/Redemption/issues/218)
 |[Dimensius the All-Devouring](http://www.wow-mania.com/armory/?quest=10439)|Quest|Confirmed|Normal|[#294](https://github.com/wow-mania/Redemption/issues/294)
+|[Blackwing Lair - Nefarian](http://www.wow-mania.com/armory/?npc=11583)|Raid|Pending|High|[#311](https://github.com/wow-mania/Redemption/issues/311)|September 21, 2016
 |[Dragonmaw Race: Captain Skyshatter](http://www.wow-mania.com/armory/?quest=11071)|Quest|Confirmed|Normal|[#279](https://github.com/wow-mania/Redemption/issues/279)
 |[Dragonmaw Race: Corlok the Vet](http://www.wow-mania.com/armory/?quest=11068)|Quest|Confirmed|Normal|[#279](https://github.com/wow-mania/Redemption/issues/276)
 |[Dragonmaw Race: The Ballad of Oldie McOld](http://www.wow-mania.com/armory/?quest=11064)|Quest|Corfirmed|Normal|[#274](https://github.com/wow-mania/Redemption/issues/274)
