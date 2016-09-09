@@ -152,6 +152,7 @@ This list has been updated on: September 9th, 2016.
 |[The Culling of Stratholme - Arthas / Mal'Ganis](http://www.wow-mania.com/armory/?zone=4100)|Dungeon|Fixed|High| |September 1st, 2016|
 |[The Deadliest Trap Ever Laid](http://www.wow-mania.com/armory/?quest=11097)|Quest|Confirmed|Normal|[#225](https://github.com/wow-mania/Redemption/issues/225)
 |[The Defias Brotherhood](http://www.wow-mania.com/armory/?quest=142)|Quest|Confirmed|Normal|[#198](https://github.com/wow-mania/Redemption/issues/198)
+|[The Demon Hunter](http://www.wow-mania.com/armory/?quest=2744)|Quest|Confirmed|Normal|[#315](https://github.com/wow-mania/Redemption/issues/315)
 |[The Denouncement](http://www.wow-mania.com/armory/?quest=12273)|Quest|Confirmed|Normal|[#227](https://github.com/wow-mania/Redemption/issues/227)
 |[The Drakkensryd](http://www.wow-mania.com/armory/?quest=12886)|Quest|Doable!|Normal|[#264](https://github.com/wow-mania/Redemption/issues/264)
 |[The Fallen Sisters](http://www.wow-mania.com/armory/?quest=11314)|Quest|Confirmed|Normal|[#166](https://github.com/wow-mania/Redemption/issues/166)
