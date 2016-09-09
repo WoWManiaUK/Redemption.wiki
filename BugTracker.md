@@ -35,7 +35,7 @@ This list has been updated on: September 8th, 2016.
 |[Dalaran Sewers](http://www.wow-mania.com/armory/?zone=4378)|Arena|Unconfirmed|High|[#281](https://github.com/wow-mania/Redemption/issues/281)
 |[Darkshore - Spirit Healer](http://www.wow-mania.com/armory/?npc=6491)|NPC|Fixed|High|[#307](https://github.com/wow-mania/Redemption/issues/307)|September 7th, 2016
 |[Pattern: Deathchill Cloak](http://www.wow-mania.com/armory/?item=42190), [Pattern: Wispcloak](http://www.wow-mania.com/armory/?item=42189)|Pattern|Confirmed|Normal|[#160](https://github.com/wow-mania/Redemption/issues/160)
-|[Desecration](http://www.wow-mania.com/armory/?spell=55667)|Talent|Unconfirmed|Normal|[#293](https://github.com/wow-mania/Redemption/issues/293)
+|[Desecration](http://www.wow-mania.com/armory/?spell=55667)|Talent|Pending|High|[#293](https://github.com/wow-mania/Redemption/issues/293)|September 21, 2016
 |[Destroy Naberius](http://www.wow-mania.com/armory/?quest=10320)|Quest|Confirmed|Normal|[#218](https://github.com/wow-mania/Redemption/issues/218)
 |[Dimensius the All-Devouring](http://www.wow-mania.com/armory/?quest=10439)|Quest|Confirmed|Normal|[#294](https://github.com/wow-mania/Redemption/issues/294)
 |[Dragonmaw Race: Captain Skyshatter](http://www.wow-mania.com/armory/?quest=11071)|Quest|Confirmed|Normal|[#279](https://github.com/wow-mania/Redemption/issues/279)
