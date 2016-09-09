@@ -201,6 +201,7 @@ This list has been updated on: September 9th, 2016.
 |Ulduar |Raid |Confirmed|High
 |[Unholy Infusion](http://www.wow-mania.com/armory/?quest=24749)|Quest|Unconfirmed|Normal|
 |[Untold Truths](http://www.wow-mania.com/armory/?quest=11614)|Quest|Confirmed|Normal|[#285](https://github.com/wow-mania/Redemption/issues/285)
+|[UpperBRS Warchief Rend Blackhand](http://www.wow-mania.com/armory/?achievement=1307)|Dungeon|Confirmed|Normal|[#319](https://github.com/wow-mania/Redemption/issues/319)
 |[Ursius of the Shardtooth](http://www.wow-mania.com/armory/?quest=5054)|Quest|Confirmed|Normal|[#286](https://github.com/wow-mania/Redemption/issues/286)
 |[Utgarde Keep - Ingvar the Plunderer](http://www.wow-mania.com/armory/?zone=206)|Dungeon|Fixed|High|[#172](https://github.com/wow-mania/Redemption/issues/172)|September 7th, 2016
 |[Utgarde Keep - Skadi the Ruthless](http://www.wow-mania.com/armory/?zone=206)|Dungeon|Fixed|High|[#113](https://github.com/wow-mania/Redemption/issues/113)|August 31th, 2016
