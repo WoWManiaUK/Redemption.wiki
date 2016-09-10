@@ -49,6 +49,7 @@ This list has been updated on: September 9th, 2016.
 |[Dragonmaw Race: Wing Commander Mulverick](http://www.wow-mania.com/armory/?quest=11070)|Quest|Confirmed|Normal|[#278](https://github.com/wow-mania/Redemption/issues/278)
 |[Escape from Silverbrook](http://www.wow-mania.com/armory/?quest=12308)|Quest|Confirmed|Normal|[#209](https://github.com/wow-mania/Redemption/issues/209)
 |[Escape from the Staging Grounds](http://www.wow-mania.com/armory/?quest=10425)|Quest|Confirmed|Normal|[#228](https://github.com/wow-mania/Redemption/issues/228)
+|[Explosive Trap](http://www.wow-mania.com/armory/?spell=27025)|Spell|Unconfirmed|High|
 |[Farseer Nobundo](http://www.wow-mania.com/armory/?npc=17204)|NPC|Confirmed|Normal|[#317](https://github.com/wow-mania/Redemption/issues/317)
 |[Fate, Up Against Your Will](http://www.wow-mania.com/armory/?quest=13369)|Quest|Unconfirmed|Normal|[#143](https://github.com/wow-mania/Redemption/issues/143)
 |[Fate of the Titans](http://www.wow-mania.com/armory/?quest=12986)|Quest|Confirmed|Normal|[#320](https://github.com/wow-mania/Redemption/issues/320)
