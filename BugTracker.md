@@ -35,6 +35,7 @@ This list has been updated on: September 9th, 2016.
 |[Convocation at Zol'Heb](http://www.wow-mania.com/armory/?quest=12730)|Quest|Unconfirmed|Normal|
 |[Dahlia's Tears](http://www.wow-mania.com/armory/?quest=13078)|Quest|Confirmed|Normal|[#243](https://github.com/wow-mania/Redemption/issues/243)
 |[Dalaran Sewers](http://www.wow-mania.com/armory/?zone=4378)|Arena|Pending|High|[#281](https://github.com/wow-mania/Redemption/issues/281)|September 21, 2016
+|[Dark Horizon](http://www.wow-mania.com/armory/?quest=12664)|Quest|Unconfirmed|
 |[Darkshore - Spirit Healer](http://www.wow-mania.com/armory/?npc=6491)|NPC|Fixed|High|[#307](https://github.com/wow-mania/Redemption/issues/307)|September 7th, 2016
 |[Pattern: Deathchill Cloak](http://www.wow-mania.com/armory/?item=42190), [Pattern: Wispcloak](http://www.wow-mania.com/armory/?item=42189)|Pattern|Confirmed|Normal|[#160](https://github.com/wow-mania/Redemption/issues/160)
 |[Desecration](http://www.wow-mania.com/armory/?spell=55667)|Talent|Pending|High|[#293](https://github.com/wow-mania/Redemption/issues/293)|September 21, 2016
