@@ -51,7 +51,7 @@ This list has been updated on: September 11th, 2016.
 |[Escape from Silverbrook](http://www.wow-mania.com/armory/?quest=12308)|Quest|Confirmed|Normal|[#209](https://github.com/wow-mania/Redemption/issues/209)
 |[Escape from the Staging Grounds](http://www.wow-mania.com/armory/?quest=10425)|Quest|Confirmed|Normal|[#228](https://github.com/wow-mania/Redemption/issues/228)
 |[Explosive Trap](http://www.wow-mania.com/armory/?spell=27025)|Spell|Unconfirmed|High|
-|[Farseer Nobundo](http://www.wow-mania.com/armory/?npc=17204)|NPC|Confirmed|Normal|[#317](https://github.com/wow-mania/Redemption/issues/317)
+|[Farseer Nobundo](http://www.wow-mania.com/armory/?npc=17204)|NPC|Fixed|Normal|[#317](https://github.com/wow-mania/Redemption/issues/317)|
 |[Fate, Up Against Your Will](http://www.wow-mania.com/armory/?quest=13369)|Quest|Unconfirmed|Normal|[#143](https://github.com/wow-mania/Redemption/issues/143)
 |[Fate of the Titans](http://www.wow-mania.com/armory/?quest=12986)|Quest|Confirmed|Normal|[#320](https://github.com/wow-mania/Redemption/issues/320)
 |[Fervor of the Frostborn](http://www.wow-mania.com/armory/?quest=12874)|Quest|Confirmed|Normal|[#231](https://github.com/wow-mania/Redemption/issues/231)
@@ -110,7 +110,7 @@ This list has been updated on: September 11th, 2016.
 |[Mutiny on the Mercy](http://www.wow-mania.com/armory/?quest=11527)|Quest|Doable!|Normal|[#270](https://github.com/wow-mania/Redemption/issues/270)
 |[Neltharaku](http://www.wow-mania.com/armory/?npc=21657)|NPC|Confirmed|Normal|[#142](https://github.com/wow-mania/Redemption/issues/142)
 |[Neutralizing the Plague, A & H](http://www.wow-mania.com/armory/?quest=13281)|Quest|Unconfirmed|Normal|
-|[No Place to Run](http://www.wow-mania.com/armory/?quest=12261)|Quest|Confirmed|Normal|[#203](https://github.com/wow-mania/Redemption/issues/203)
+|[No Place to Run](http://www.wow-mania.com/armory/?quest=12261)|Quest|Pending|Normal|[#203](https://github.com/wow-mania/Redemption/issues/203)|September 21st, 2016
 |[On Nethery Wings](http://www.wow-mania.com/armory/?quest=10438)|Quest|Confirmed|Normal|[#147](https://github.com/wow-mania/Redemption/issues/147)
 |[Patching Up](http://www.wow-mania.com/armory/?quest=11894)|Quest|Doable!|Normal|[#161](https://github.com/wow-mania/Redemption/issues/161)
 |[Pit of Saron - Cave Encounter](http://www.wow-mania.com/armory/?zone=4813)|Dungeon|Fixed|High|[#120](https://github.com/wow-mania/Redemption/issues/120)|August 31th, 2016
