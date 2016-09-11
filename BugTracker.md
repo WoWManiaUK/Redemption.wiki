@@ -127,6 +127,7 @@ This list has been updated on: September 11th, 2016.
 |[Rise, Obsidion!](http://www.wow-mania.com/armory/?quest=3566)|Quest|Confirmed|Normal|[#154](https://github.com/wow-mania/Redemption/issues/154)
 |[Rivenwood Captives](http://www.wow-mania.com/armory/?quest=11296)|Quest|Confirmed|Normal|[#236](https://github.com/wow-mania/Redemption/issues/236)
 |[Ruby Sanctum - Halion](http://www.wow-mania.com/armory/?npc=39863)|Raid|Confirmed|High|[#220](https://github.com/wow-mania/Redemption/issues/220)
+|[Sacred Cleansing](http://www.wow-mania.com/armory/?spell=53553)|Talent|Unconfirmed|High|[#322](https://github.com/wow-mania/Redemption/issues/322)
 |[Sarathstra, Scourge of the North](http://www.wow-mania.com/armory/?quest=12097)|Quest|Confirmed|Normal|[#214](https://github.com/wow-mania/Redemption/issues/214)
 |[Scarlet Diversions](http://www.wow-mania.com/armory/?quest=5096)|Quest|Confirmed|Normal|[#189](https://github.com/wow-mania/Redemption/issues/189)
 |[Seeds of the Blacksouled Keepers](http://www.wow-mania.com/armory/?quest=11319)|Quest|Confirmed|Normal|[#201](https://github.com/wow-mania/Redemption/issues/201)
