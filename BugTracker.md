@@ -105,6 +105,7 @@ This list has been updated on: September 11th, 2016.
 |[Learning to Leave and Return: the Magical Way](http://www.wow-mania.com/armory/?quest=12790)|Quest|Unconfirmed|Normal|
 |[Loramus](http://www.wow-mania.com/armory/?quest=3141)|Quest|Pending|Normal|[#316](https://github.com/wow-mania/Redemption/issues/316)|September 21, 2016
 |[Lost Thunderbrew Recipe](http://www.wow-mania.com/armory/?quest=4134)|Quest|Confirmed|Normal|[#237](https://github.com/wow-mania/Redemption/issues/237)
+|[Magic Carpet Ride](http://www.wow-mania.com/armory/?quest=11636)|Quest|Confirmed|Normal|[#328](https://github.com/wow-mania/Redemption/issues/328)
 |[Massacre At Light's Point](http://www.wow-mania.com/armory/?quest=12701)|Quest|Confirmed|Normal|[#207](https://github.com/wow-mania/Redemption/issues/207)
 |[Mending Fences](http://www.wow-mania.com/armory/?quest=12915)|Quest|Fixed|Normal|[#289](https://github.com/wow-mania/Redemption/issues/289)|August 25th, 2016
 |[Mutiny on the Mercy](http://www.wow-mania.com/armory/?quest=11527)|Quest|Doable!|Normal|[#270](https://github.com/wow-mania/Redemption/issues/270)
