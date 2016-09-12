@@ -90,6 +90,7 @@ This list has been updated on: September 12, 2016.
 |[Iron Rune Constructs and You: Rocket Jumping](http://www.wow-mania.com/armory/?quest=11485)|Quest|Confirmed|Normal|[#312](https://github.com/wow-mania/Redemption/issues/312)
 |[Iron Rune Constructs and You: The Bluff](http://www.wow-mania.com/armory/?quest=11491)|Quest|Confirmed|Normal|[#313](https://github.com/wow-mania/Redemption/issues/313)
 |[It Goes to 11...](http://www.wow-mania.com/armory/?quest=11421)|Quest|Fixed|Normal|[#162](https://github.com/wow-mania/Redemption/issues/162)|September 7th, 2016
+|[It Rolls Downhill](http://www.wow-mania.com/armory/?quest=12673)|Quest|Confirmed|High|[#334](https://github.com/wow-mania/Redemption/issues/334)
 |[It's a Fel Reaver, But with Heart](http://www.wow-mania.com/armory/?quest=10309)|Quest|Unconfirmed|Normal|
 |[It's All Fun and Games](http://www.wow-mania.com/armory/?quest=12887)|Quest|Confirmed|High|[#169](https://github.com/wow-mania/Redemption/issues/169)
 |[Just Following Orders](http://www.wow-mania.com/armory/?quest=12540)|Quest|Confirmed|Normal|[#191](https://github.com/wow-mania/Redemption/issues/191)
