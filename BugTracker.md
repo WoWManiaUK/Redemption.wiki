@@ -183,7 +183,6 @@ This list has been updated on: September 12, 2016.
 |[The Iron Colossus](http://www.wow-mania.com/armory/?quest=13007)|Quest|Fixed|Normal|[#152](https://github.com/wow-mania/Redemption/issues/152)|August 25th, 2016
 |[The Jig is Up](http://www.wow-mania.com/armory/?quest=11471)|Quest|Confirmed|Normal|[#164](https://github.com/wow-mania/Redemption/issues/164)
 |[The Last Line Of Defense](http://www.wow-mania.com/armory/?quest=13086)|Quest|Confirmed|Normal|[#263](https://github.com/wow-mania/Redemption/issues/263)
-|[The Light of Dawn](http://www.wow-mania.com/armory/?quest=12801)|Quest|Confirmed|High|[#16](https://github.com/wow-mania/Redemption/issues/16)
 |[The Madness Within](http://www.wow-mania.com/armory/?quest=7461)|Quest|Confirmed|Normal|[#126](https://github.com/wow-mania/Redemption/issues/126)
 |[The Missing Diplomat](http://www.wow-mania.com/armory/?quest=1249)|Quest|Confirmed|Normal|[#241](https://github.com/wow-mania/Redemption/issues/241)
 |[The Nightmare Manifests](http://www.wow-mania.com/armory/?quest=8736)|Quest|Confirmed|Normal|[#314](https://github.com/wow-mania/Redemption/issues/314)
