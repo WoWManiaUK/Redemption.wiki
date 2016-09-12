@@ -43,6 +43,7 @@ This list has been updated on: September 12, 2016.
 |[Desecration](http://www.wow-mania.com/armory/?spell=55667)|Talent|Fixed|High|[#293](https://github.com/wow-mania/Redemption/issues/293)|September 9, 2016
 |[Destroy Naberius](http://www.wow-mania.com/armory/?quest=10320)|Quest|Confirmed|Normal|[#218](https://github.com/wow-mania/Redemption/issues/218)
 |[Dimensius the All-Devouring](http://www.wow-mania.com/armory/?quest=10439)|Quest|Confirmed|Normal|[#294](https://github.com/wow-mania/Redemption/issues/294)
+|Dire Maul West|Dungeon|Confirmed|High|[#335](https://github.com/wow-mania/Redemption/issues/335)
 |[Dragonmaw Race: Captain Skyshatter](http://www.wow-mania.com/armory/?quest=11071)|Quest|Confirmed|Normal|[#279](https://github.com/wow-mania/Redemption/issues/279)
 |[Dragonmaw Race: Corlok the Vet](http://www.wow-mania.com/armory/?quest=11068)|Quest|Confirmed|Normal|[#279](https://github.com/wow-mania/Redemption/issues/276)
 |[Dragonmaw Race: The Ballad of Oldie McOld](http://www.wow-mania.com/armory/?quest=11064)|Quest|Corfirmed|Normal|[#274](https://github.com/wow-mania/Redemption/issues/274)
@@ -231,4 +232,4 @@ This list has been updated on: September 12, 2016.
 |[Willix the Importer](http://www.wow-mania.com/armory/?quest=1144)|Dungeon|Unconfirmed|Normal
 |[You, Robot](http://www.wow-mania.com/armory/?quest=10248)|Quest|Confirmed|Normal|[#153](https://github.com/wow-mania/Redemption/issues/153)
 |[You'll Need a Gryphon](http://www.wow-mania.com/armory/?quest=12814)|Quest|Unconfirmed|Normal|[#41](https://github.com/wow-mania/Redemption/issues/41)
-|[Zero Tolerance](http://www.wow-mania.com/armory/?quest=12686)|Quest|Unconfirmed|Normal|[#157](https://github.com/wow-mania/Redemption/issues/157)
+|[Zero Tolerance](http://www.wow-mania.com/armory/?quest=12686)|Quest|Confirmed|Normal|[#157](https://github.com/wow-mania/Redemption/issues/157)
