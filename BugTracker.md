@@ -204,6 +204,7 @@ This list has been updated on: September 12, 2016.
 |[Threat From Above](http://www.wow-mania.com/armory/?quest=13812)|Quest|Unconfirmed|Normal|
 |[Thrusting Hodir's Spear](http://www.wow-mania.com/armory/?quest=13003)|Quest|Confirmed|Normal|[#81](https://github.com/wow-mania/Redemption/issues/81)
 |[To Venomspite!](http://www.wow-mania.com/armory/?quest=12182)|Quest|Confirmed|Normal|[#216](https://github.com/wow-mania/Redemption/issues/216)
+|[Triage](http://www.wow-mania.com/armory/?quest=6624)|Quest|Confirmed|Normal|[#331](https://github.com/wow-mania/Redemption/issues/331)
 |[Trial of the Champion - The Black Knight](http://www.wow-mania.com/armory/?zone=4723)|Dungeon|Confirmed|High|
 |[Trial of the Crusader 10/25man Icehowl](http://www.wow-mania.com/armory/?zone=4722)|Raid|Fixed|High|[#309](https://github.com/wow-mania/Redemption/issues/309)|September, 7th 2016
 |[Trial of the Naaru: Tenacity](http://www.wow-mania.com/armory/?quest=10886)|Quest|Confirmed|Normal|[#222](https://github.com/wow-mania/Redemption/issues/222)
