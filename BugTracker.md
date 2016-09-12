@@ -52,7 +52,7 @@ This list has been updated on: September 12, 2016.
 |[Escape from the Staging Grounds](http://www.wow-mania.com/armory/?quest=10425)|Quest|Confirmed|Normal|[#228](https://github.com/wow-mania/Redemption/issues/228)
 |[Explosive Trap](http://www.wow-mania.com/armory/?spell=27025)|Spell|Unconfirmed|High|
 |[Farseer Nobundo](http://www.wow-mania.com/armory/?npc=17204)|NPC|Fixed|Normal|[#317](https://github.com/wow-mania/Redemption/issues/317)|September 9, 2016
-|[Fate, Up Against Your Will](http://www.wow-mania.com/armory/?quest=13369)|Quest|Unconfirmed|High|[#143](https://github.com/wow-mania/Redemption/issues/143)
+|[Fate, Up Against Your Will](http://www.wow-mania.com/armory/?quest=13369)|Quest|Confirmed|High|[#143](https://github.com/wow-mania/Redemption/issues/143)
 |[Fate of the Titans](http://www.wow-mania.com/armory/?quest=12986)|Quest|Confirmed|Normal|[#320](https://github.com/wow-mania/Redemption/issues/320)
 |[Fervor of the Frostborn](http://www.wow-mania.com/armory/?quest=12874)|Quest|Confirmed|Normal|[#231](https://github.com/wow-mania/Redemption/issues/231)
 |[Filling the Cages](http://www.wow-mania.com/armory/?quest=11984)|Quest|Fixed|Normal|[#295](https://github.com/wow-mania/Redemption/issues/295)|August 31th, 2016
