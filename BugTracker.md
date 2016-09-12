@@ -34,6 +34,7 @@ This list has been updated on: September 12, 2016.
 |[Cold Hearted](http://www.wow-mania.com/armory/?quest=12856)|Quest|Pending|Normal|[#269](https://github.com/wow-mania/Redemption/issues/269)|September 21, 2016
 |[Consecration](http://www.wow-mania.com/armory/?spell=20924)|Spell|Fixed|High|[#5](https://github.com/wow-mania/Redemption/issues/5)|September 9, 2016
 |[Convocation at Zol'Heb](http://www.wow-mania.com/armory/?quest=12730)|Quest|Unconfirmed|Normal|
+|[Counterattack](http://www.wow-mania.com/armory/?quest=4021)|Quest|Confirmed|Normal|[#329](https://github.com/wow-mania/Redemption/issues/329)
 |[Dahlia's Tears](http://www.wow-mania.com/armory/?quest=13078)|Quest|Confirmed|Normal|[#243](https://github.com/wow-mania/Redemption/issues/243)
 |[Dark Horizon](http://www.wow-mania.com/armory/?quest=12664)|Quest|Confirmed|Normal|[#326](https://github.com/wow-mania/Redemption/issues/326)
 |[Darkshore - Spirit Healer](http://www.wow-mania.com/armory/?npc=6491)|NPC|Fixed|High|[#307](https://github.com/wow-mania/Redemption/issues/307)|September 7th, 2016
