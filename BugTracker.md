@@ -119,7 +119,7 @@ This list has been updated on: September 12, 2016.
 |[Precarious Predicament](http://www.wow-mania.com/armory/?quest=4121)|Quest|Unconfirmed|Normal
 |[Prisoner of the Bladespire](http://www.wow-mania.com/armory/?quest=10724)|Quest|Confirmed|Normal|[#238](https://github.com/wow-mania/Redemption/issues/238)
 |[Rage of Ages](http://www.wow-mania.com/armory/?quest=2582)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
-|[Raise the Barricades](http://www.wow-mania.com/armory/?quest=13332)|Quest|Unconfirmed|Normal|[#332](https://github.com/wow-mania/Redemption/issues/new)
+|[Raise the Barricades](http://www.wow-mania.com/armory/?quest=13332)|Quest|Confirmed|Normal|[#332](https://github.com/wow-mania/Redemption/issues/new)
 |[Rallying the Troops](http://www.wow-mania.com/armory/?quest=12070)|Quest|Confirmed|Normal|[#168](https://github.com/wow-mania/Redemption/issues/168)
 |[Reclamation](http://www.wow-mania.com/armory/?quest=12546)|Quest|Unconfirmed|Normal|
 |[Reconnaissance Flight](http://www.wow-mania.com/armory/?quest=12671)|Quest|Unconfirmed|Normal|
