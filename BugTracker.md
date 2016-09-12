@@ -21,7 +21,7 @@ This list has been updated on: September 11th, 2016.
 |[Beat Bartleby](http://www.wow-mania.com/armory/?quest=1640)|Quest|Confirmed|Normal|[#163](https://github.com/wow-mania/Redemption/issues/163)
 |[Betrayal](http://www.wow-mania.com/armory/?quest=12713)|Quest|Fixed|Normal|[#302](https://github.com/wow-mania/Redemption/issues/302)|September 7th, 2016
 |[Blackhand's Command](http://www.wow-mania.com/armory/?quest=7761)|Dungeon|Unconfirmed|Normal
-|[Blackwing Lair - Nefarian](http://www.wow-mania.com/armory/?npc=11583)|Raid|Pending|High|[#311](https://github.com/wow-mania/Redemption/issues/311)|September 21, 2016
+|[Blackwing Lair - Nefarian](http://www.wow-mania.com/armory/?npc=11583)|Raid|Fixed|High|[#311](https://github.com/wow-mania/Redemption/issues/311)|September 9, 2016
 |[Blinding the Eyes in the Sky](http://www.wow-mania.com/armory/?quest=13313)|Quest|Doable!|Normal|[#282](https://github.com/wow-mania/Redemption/issues/282)
 |[Bloody Breakout](http://www.wow-mania.com/armory/?quest=12727)|Quest|Fixed|Normal|[#303](https://github.com/wow-mania/Redemption/issues/303)|September 7th, 2016
 |[Blueleaf Tubers](http://www.wow-mania.com/armory/?quest=1221)|Quest|Confirmed|Normal|[#226](https://github.com/wow-mania/Redemption/issues/226)
@@ -32,14 +32,13 @@ This list has been updated on: September 11th, 2016.
 |[Cleverly Encrypted Letter](http://www.wow-mania.com/armory/?item=3521)|Item|Confirmed|Normal|[#233](https://github.com/wow-mania/Redemption/issues/233)
 |[Coilfang Ray](http://www.wow-mania.com/armory/?npc=21128)|NPC|Confirmed|Normal|[#170](https://github.com/wow-mania/Redemption/issues/170)
 |[Cold Hearted](http://www.wow-mania.com/armory/?quest=12856)|Quest|Pending|Normal|[#269](https://github.com/wow-mania/Redemption/issues/269)|September 21, 2016
-|[Consecration](http://www.wow-mania.com/armory/?spell=20924)|Spell|Pending|High|[#5](https://github.com/wow-mania/Redemption/issues/5)|September 21, 2016
+|[Consecration](http://www.wow-mania.com/armory/?spell=20924)|Spell|Fixed|High|[#5](https://github.com/wow-mania/Redemption/issues/5)|September 9, 2016
 |[Convocation at Zol'Heb](http://www.wow-mania.com/armory/?quest=12730)|Quest|Unconfirmed|Normal|
 |[Dahlia's Tears](http://www.wow-mania.com/armory/?quest=13078)|Quest|Confirmed|Normal|[#243](https://github.com/wow-mania/Redemption/issues/243)
-|[Dalaran Sewers](http://www.wow-mania.com/armory/?zone=4378)|Arena|Pending|High|[#281](https://github.com/wow-mania/Redemption/issues/281)|September 21, 2016
 |[Dark Horizon](http://www.wow-mania.com/armory/?quest=12664)|Quest|Confirmed|Normal|[#326](https://github.com/wow-mania/Redemption/issues/326)
 |[Darkshore - Spirit Healer](http://www.wow-mania.com/armory/?npc=6491)|NPC|Fixed|High|[#307](https://github.com/wow-mania/Redemption/issues/307)|September 7th, 2016
 |[Pattern: Deathchill Cloak](http://www.wow-mania.com/armory/?item=42190), [Pattern: Wispcloak](http://www.wow-mania.com/armory/?item=42189)|Pattern|Confirmed|Normal|[#160](https://github.com/wow-mania/Redemption/issues/160)
-|[Desecration](http://www.wow-mania.com/armory/?spell=55667)|Talent|Pending|High|[#293](https://github.com/wow-mania/Redemption/issues/293)|September 21, 2016
+|[Desecration](http://www.wow-mania.com/armory/?spell=55667)|Talent|Fixed|High|[#293](https://github.com/wow-mania/Redemption/issues/293)|September 9, 2016
 |[Destroy Naberius](http://www.wow-mania.com/armory/?quest=10320)|Quest|Confirmed|Normal|[#218](https://github.com/wow-mania/Redemption/issues/218)
 |[Dimensius the All-Devouring](http://www.wow-mania.com/armory/?quest=10439)|Quest|Confirmed|Normal|[#294](https://github.com/wow-mania/Redemption/issues/294)
 |[Dragonmaw Race: Captain Skyshatter](http://www.wow-mania.com/armory/?quest=11071)|Quest|Confirmed|Normal|[#279](https://github.com/wow-mania/Redemption/issues/279)
@@ -51,7 +50,7 @@ This list has been updated on: September 11th, 2016.
 |[Escape from Silverbrook](http://www.wow-mania.com/armory/?quest=12308)|Quest|Confirmed|Normal|[#209](https://github.com/wow-mania/Redemption/issues/209)
 |[Escape from the Staging Grounds](http://www.wow-mania.com/armory/?quest=10425)|Quest|Confirmed|Normal|[#228](https://github.com/wow-mania/Redemption/issues/228)
 |[Explosive Trap](http://www.wow-mania.com/armory/?spell=27025)|Spell|Unconfirmed|High|
-|[Farseer Nobundo](http://www.wow-mania.com/armory/?npc=17204)|NPC|Fixed|Normal|[#317](https://github.com/wow-mania/Redemption/issues/317)|
+|[Farseer Nobundo](http://www.wow-mania.com/armory/?npc=17204)|NPC|Fixed|Normal|[#317](https://github.com/wow-mania/Redemption/issues/317)|September 9, 2016
 |[Fate, Up Against Your Will](http://www.wow-mania.com/armory/?quest=13369)|Quest|Unconfirmed|Normal|[#143](https://github.com/wow-mania/Redemption/issues/143)
 |[Fate of the Titans](http://www.wow-mania.com/armory/?quest=12986)|Quest|Confirmed|Normal|[#320](https://github.com/wow-mania/Redemption/issues/320)
 |[Fervor of the Frostborn](http://www.wow-mania.com/armory/?quest=12874)|Quest|Confirmed|Normal|[#231](https://github.com/wow-mania/Redemption/issues/231)
@@ -103,7 +102,7 @@ This list has been updated on: September 11th, 2016.
 |[Leader of the Bloodscale](http://www.wow-mania.com/armory/?quest=9817)|Quest|Confirmed|Normal|[#245](https://github.com/wow-mania/Redemption/issues/245)
 |[Leading the Charge](http://www.wow-mania.com/armory/?quest=13380)|Quest|Confirmed|Normal|[#266](https://github.com/wow-mania/Redemption/issues/266)
 |[Learning to Leave and Return: the Magical Way](http://www.wow-mania.com/armory/?quest=12790)|Quest|Unconfirmed|Normal|
-|[Loramus](http://www.wow-mania.com/armory/?quest=3141)|Quest|Pending|Normal|[#316](https://github.com/wow-mania/Redemption/issues/316)|September 21, 2016
+|[Loramus](http://www.wow-mania.com/armory/?quest=3141)|Quest|Fixed|Normal|[#316](https://github.com/wow-mania/Redemption/issues/316)|September 9, 2016
 |[Lost Thunderbrew Recipe](http://www.wow-mania.com/armory/?quest=4134)|Quest|Confirmed|Normal|[#237](https://github.com/wow-mania/Redemption/issues/237)
 |[Magic Carpet Ride](http://www.wow-mania.com/armory/?quest=11636)|Quest|Confirmed|Normal|[#328](https://github.com/wow-mania/Redemption/issues/328)
 |[Massacre At Light's Point](http://www.wow-mania.com/armory/?quest=12701)|Quest|Confirmed|Normal|[#207](https://github.com/wow-mania/Redemption/issues/207)
@@ -128,7 +127,7 @@ This list has been updated on: September 11th, 2016.
 |[Rise, Obsidion!](http://www.wow-mania.com/armory/?quest=3566)|Quest|Confirmed|Normal|[#154](https://github.com/wow-mania/Redemption/issues/154)
 |[Rivenwood Captives](http://www.wow-mania.com/armory/?quest=11296)|Quest|Confirmed|Normal|[#236](https://github.com/wow-mania/Redemption/issues/236)
 |[Ruby Sanctum - Halion](http://www.wow-mania.com/armory/?npc=39863)|Raid|Confirmed|High|[#220](https://github.com/wow-mania/Redemption/issues/220)
-|[Sacred Cleansing](http://www.wow-mania.com/armory/?spell=53553)|Talent|Unconfirmed|High|[#322](https://github.com/wow-mania/Redemption/issues/322)
+|[Sacred Cleansing](http://www.wow-mania.com/armory/?spell=53553)|Talent|Pending|High|[#322](https://github.com/wow-mania/Redemption/issues/322)|September 21, 2016
 |[Sarathstra, Scourge of the North](http://www.wow-mania.com/armory/?quest=12097)|Quest|Confirmed|Normal|[#214](https://github.com/wow-mania/Redemption/issues/214)
 |[Scarlet Diversions](http://www.wow-mania.com/armory/?quest=5096)|Quest|Confirmed|Normal|[#189](https://github.com/wow-mania/Redemption/issues/189)
 |[Seeds of the Blacksouled Keepers](http://www.wow-mania.com/armory/?quest=11319)|Quest|Confirmed|Normal|[#201](https://github.com/wow-mania/Redemption/issues/201)
@@ -212,7 +211,7 @@ This list has been updated on: September 11th, 2016.
 |Ulduar |Raid |Confirmed|High
 |[Unholy Infusion](http://www.wow-mania.com/armory/?quest=24749)|Quest|Unconfirmed|Normal|
 |[Untold Truths](http://www.wow-mania.com/armory/?quest=11614)|Quest|Confirmed|Normal|[#285](https://github.com/wow-mania/Redemption/issues/285)
-|[UpperBRS Warchief Rend Blackhand](http://www.wow-mania.com/armory/?achievement=1307)|Dungeon|Fixed|Normal|[#319](https://github.com/wow-mania/Redemption/issues/319)|September 21st, 2016
+|[UpperBRS Warchief Rend Blackhand](http://www.wow-mania.com/armory/?achievement=1307)|Dungeon|Fixed|Normal|[#319](https://github.com/wow-mania/Redemption/issues/319)|September 9, 2016
 |[Ursius of the Shardtooth](http://www.wow-mania.com/armory/?quest=5054)|Quest|Confirmed|Normal|[#286](https://github.com/wow-mania/Redemption/issues/286)
 |[Utgarde Keep - Ingvar the Plunderer](http://www.wow-mania.com/armory/?zone=206)|Dungeon|Fixed|High|[#172](https://github.com/wow-mania/Redemption/issues/172)|September 7th, 2016
 |[Utgarde Keep - Skadi the Ruthless](http://www.wow-mania.com/armory/?zone=206)|Dungeon|Fixed|High|[#113](https://github.com/wow-mania/Redemption/issues/113)|August 31th, 2016
