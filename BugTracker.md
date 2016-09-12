@@ -64,6 +64,7 @@ This list has been updated on: September 12, 2016.
 |[Fringe Science Benefits](http://www.wow-mania.com/armory/?quest=13373)|Quest|Confirmed|Normal|[#42](https://github.com/wow-mania/Redemption/issues/42)
 |[From the Depths of Azjol-Nerub](http://www.wow-mania.com/armory/?quest=12036)|Quest|Confirmed|Normal|[#193](https://github.com/wow-mania/Redemption/issues/193)
 |[Fuel for the Fire](http://www.wow-mania.com/armory/?quest=12690)|Quest|Doable!|Normal|[#298](https://github.com/wow-mania/Redemption/issues/298)
+|[Further Conversions](http://www.wow-mania.com/armory/?quest=11525)|Quest|Confirmed|Normal|[#330](https://github.com/wow-mania/Redemption/issues/330)
 |[Gambling Debt](http://www.wow-mania.com/armory/?quest=11464)|Quest|Fixed|Normal|[#306](https://github.com/wow-mania/Redemption/issues/306)|September 7th, 2016
 |[General Drakkisath's Demise](http://www.wow-mania.com/armory/?quest=5102)|Dungeon|Unconfirmed|Normal
 |[Gerenzo's Orders](http://www.wow-mania.com/armory/?quest=1090)|Quest|Confirmed|Normal|[#242](https://github.com/wow-mania/Redemption/issues/242)
