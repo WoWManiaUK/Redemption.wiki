@@ -15,7 +15,7 @@ This list has been updated on: September 13, 2016.
 |[Amped For Revolt!](http://www.wow-mania.com/armory/?quest=13374)|Quest|Confirmed|Normal|[#42](https://github.com/wow-mania/Redemption/issues/42)
 |[An Apexis Relic](http://www.wow-mania.com/armory/?quest=11058)|Quest|Confirmed|Normal|[#148](https://github.com/wow-mania/Redemption/issues/148)
 |[An End to the Suffering](http://www.wow-mania.com/armory/?quest=12647)|Quest|Confirmed|Normal|[#206](https://github.com/wow-mania/Redemption/issues/206)
-|[Anatoly Will Talk](http://www.wow-mania.com/armory/?quest=12330)|Quest|Unconfirmed|Normal|[#167](https://github.com/wow-mania/Redemption/issues/167)
+|[Anatoly Will Talk](http://www.wow-mania.com/armory/?quest=12330)|Quest|Confirmed|Normal|[#167](https://github.com/wow-mania/Redemption/issues/167)
 |[Army of the Damned, A & H](http://www.wow-mania.com/armory/?quest=13395)|Quest|Pending|High|[#321](https://github.com/wow-mania/Redemption/issues/321)|September 21, 2016
 |[Assault by Ground, A & H](http://www.wow-mania.com/armory/?quest=13301)|Quest|Fixed|Normal|[#250](https://github.com/wow-mania/Redemption/issues/250)|August 25th, 2016
 |[Basic Chemistry](http://www.wow-mania.com/armory/?quest=13279)|Quest|Confirmed|Normal|[#333](https://github.com/wow-mania/Redemption/issues/333)
