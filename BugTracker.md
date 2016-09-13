@@ -223,6 +223,7 @@ This list has been updated on: September 13, 2016.
 |[Utgarde Keep - Skadi the Ruthless](http://www.wow-mania.com/armory/?zone=206)|Dungeon|Fixed|High|[#113](https://github.com/wow-mania/Redemption/issues/113)|August 31th, 2016
 |[Valkyrion Must Burn](http://www.wow-mania.com/armory/?quest=12953)|Quest|Unconfirmed|Normal
 |[Vulture's Vigor](http://www.wow-mania.com/armory/?quest=2603)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
+|[Warrant Officer Tracy Proudwell](http://www.wow-mania.com/armory/?npc=18266)|NPC|Confirmed|Normal|[#92](https://github.com/wow-mania/Redemption/issues/92)
 |[Waste Not, Want Not](http://www.wow-mania.com/armory/?quest=10055)|Quest|Confirmed|Normal|[#219](https://github.com/wow-mania/Redemption/issues/219)
 |[Watts My Target](http://www.wow-mania.com/armory/?quest=13381)|Quest|Confirmed|Normal|[#42](https://github.com/wow-mania/Redemption/issues/42)
 |[We Call Him Steelfeather](http://www.wow-mania.com/armory/?quest=11418)|Quest|Fixed|Normal|[#195](https://github.com/wow-mania/Redemption/issues/195)|September 7th, 2016
