@@ -183,7 +183,6 @@ This list has been updated on: September 13, 2016.
 |[The Great Fras Siabi](http://www.wow-mania.com/armory/?quest=5214)|Quest|Confirmed|Normal|[#100](https://github.com/wow-mania/Redemption/issues/100)
 |[The Halls Of Reflection, A & H](http://www.wow-mania.com/armory/?quest=24480)|Quest|Unconfirmed|Normal|
 |[The Heart of the Mountain](http://www.wow-mania.com/armory/?quest=4123)|Quest|Unconfirmed|Normal|[#103](https://github.com/wow-mania/Redemption/issues/103)
-|[The Instigator's Enchantment](http://www.wow-mania.com/armory/?quest=8950)|Quest|Unconfirmed|Normal
 |[The Iron Colossus](http://www.wow-mania.com/armory/?quest=13007)|Quest|Fixed|Normal|[#152](https://github.com/wow-mania/Redemption/issues/152)|August 25th, 2016
 |[The Jig is Up](http://www.wow-mania.com/armory/?quest=11471)|Quest|Confirmed|Normal|[#164](https://github.com/wow-mania/Redemption/issues/164)
 |[The Last Line Of Defense](http://www.wow-mania.com/armory/?quest=13086)|Quest|Confirmed|Normal|[#263](https://github.com/wow-mania/Redemption/issues/263)
