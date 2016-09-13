@@ -83,7 +83,7 @@ This list has been updated on: September 13, 2016.
 |[I've Got a Flying Machine!](http://www.wow-mania.com/armory/?quest=11390)|Quest|Confirmed|Normal|[#196](https://github.com/wow-mania/Redemption/issues/196)
 |[In Defense of Halaa](http://www.wow-mania.com/armory/?quest=11502)|Quest|Unconfirmed|Normal|
 |[In Dreams](http://www.wow-mania.com/armory/?quest=5944)|Quest|Confirmed|Normal|[#22](https://github.com/wow-mania/Redemption/issues/22)
-|[Into Hostile Territory](http://www.wow-mania.com/armory/?quest=12325)|Quest|Unconfirmed|Normal|[#46](https://github.com/wow-mania/Redemption/issues/46)
+|[Into Hostile Territory](http://www.wow-mania.com/armory/?quest=12325)|Quest|Doable!|Normal|[#46](https://github.com/wow-mania/Redemption/issues/46)
 |[Into the World of Spirits](http://www.wow-mania.com/armory/?quest=11333)|Quest|Doable!|Normal|[#145](https://github.com/wow-mania/Redemption/issues/145)
 |[Investigate the Alchemist Shop](http://www.wow-mania.com/armory/?quest=1960)|Quest|Confirmed|Normal|[#184](https://github.com/wow-mania/Redemption/issues/184)
 |[Investigate the Blue Recluse](http://www.wow-mania.com/armory/?quest=1920)|Quest|Confirmed|Normal|[#239](https://github.com/wow-mania/Redemption/issues/239)
