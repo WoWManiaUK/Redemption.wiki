@@ -101,6 +101,7 @@ This list has been updated on: September 13, 2016.
 |[Keeping the Enemy at Bay](http://www.wow-mania.com/armory/?quest=11543)|Quest|Confirmed|Normal|[#318](https://github.com/wow-mania/Redemption/issues/318)
 |[Kharan's Tale](http://www.wow-mania.com/armory/?quest=4342)|Quest|Unconfirmed|Normal|
 |[Kickin' Nass and Takin' Manes](http://www.wow-mania.com/armory/?quest=12630)|Quest|Confirmed|High|[#325](https://github.com/wow-mania/Redemption/issues/325)
+|[Killing Two Scourge With One Skeleton](http://www.wow-mania.com/armory/?quest=13144)|Quest|Confirmed|Normal|[#339](https://github.com/wow-mania/Redemption/issues/339)
 |[Krolmir, Hammer of Storms](http://www.wow-mania.com/armory/?quest=13010)|Quest|Confirmed|High|[#336](https://github.com/wow-mania/Redemption/issues/336)
 |[Kurzen's Mystery](http://www.wow-mania.com/armory/?quest=207)|Quest|Confirmed|Normal|[#156](https://github.com/wow-mania/Redemption/issues/156)
 |[Lab Work](http://www.wow-mania.com/armory/?quest=12557)|Quest|Confirmed|Normal|[#249](https://github.com/wow-mania/Redemption/issues/249)
