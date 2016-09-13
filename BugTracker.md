@@ -230,6 +230,7 @@ This list has been updated on: September 12, 2016.
 |[What Is Going On?](http://www.wow-mania.com/armory/?quest=4001)|Quest|Unconfirmed|Normal
 |[Will of the Titans](http://www.wow-mania.com/armory/?quest=12705)|Quest|Unconfirmed|Normal|[#48](https://github.com/wow-mania/Redemption/issues/48)
 |[Willix the Importer](http://www.wow-mania.com/armory/?quest=1144)|Dungeon|Unconfirmed|Normal
+|[Wintergrasp - Graveyard](http://www.wow-mania.com/armory/?zone=4197)|Battleground|Unconfirmed|High|[#337](https://github.com/wow-mania/Redemption/issues/337)
 |[You, Robot](http://www.wow-mania.com/armory/?quest=10248)|Quest|Confirmed|Normal|[#153](https://github.com/wow-mania/Redemption/issues/153)
 |[You'll Need a Gryphon](http://www.wow-mania.com/armory/?quest=12814)|Quest|Unconfirmed|Normal|[#41](https://github.com/wow-mania/Redemption/issues/41)
 |[Zero Tolerance](http://www.wow-mania.com/armory/?quest=12686)|Quest|Confirmed|Normal|[#157](https://github.com/wow-mania/Redemption/issues/157)
