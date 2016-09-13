@@ -75,6 +75,7 @@ This list has been updated on: September 13, 2016.
 |[Gods like Shiny Things](http://www.wow-mania.com/armory/?quest=12572)|Quest|Unconfirmed|Normal|
 |[Grace - Priest](http://www.wow-mania.com/armory/?spell=47517)|Talent|Confirmed|High|[#258](https://github.com/wow-mania/Redemption/issues/258)
 |[Guardian of the Monument](http://www.wow-mania.com/armory/?quest=11059)|Quest|Confirmed|Normal|[#185](https://github.com/wow-mania/Redemption/issues/185)
+|[Gun'Drak - Gal'Darah](http://www.wow-mania.com/armory/?npc=29306)|Dungeon|Doable!|High|[#134](https://github.com/wow-mania/Redemption/issues/134)
 |[Heated Battle](http://www.wow-mania.com/armory/?quest=12448)|Quest|Confirmed|Normal|[#224](https://github.com/wow-mania/Redemption/issues/224)
 |[High Commander Halford Wyrmbane](http://www.wow-mania.com/armory/?quest=12174)|Quest|Pending|Normal|[#310](https://github.com/wow-mania/Redemption/issues/310)|September 7th, 2016
 |[Honor Challenge](http://www.wow-mania.com/armory/?quest=12939)|Quest|Unconfirmed|Normal|
