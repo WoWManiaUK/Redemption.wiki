@@ -135,6 +135,7 @@ This list has been updated on: September 13, 2016.
 |[Ruby Sanctum - Halion](http://www.wow-mania.com/armory/?npc=39863)|Raid|Confirmed|High|[#220](https://github.com/wow-mania/Redemption/issues/220)
 |[Sacred Cleansing](http://www.wow-mania.com/armory/?spell=53553)|Talent|Pending|High|[#322](https://github.com/wow-mania/Redemption/issues/322)|September 21, 2016
 |[Sarathstra, Scourge of the North](http://www.wow-mania.com/armory/?quest=12097)|Quest|Confirmed|Normal|[#214](https://github.com/wow-mania/Redemption/issues/214)
+|[Scare the Guano Out of Them!](http://www.wow-mania.com/armory/?quest=11154)|Quest|Confirmed|Normal|[#338](https://github.com/wow-mania/Redemption/issues/338)
 |[Scarlet Diversions](http://www.wow-mania.com/armory/?quest=5096)|Quest|Confirmed|High|[#189](https://github.com/wow-mania/Redemption/issues/189)
 |[Seeds of the Blacksouled Keepers](http://www.wow-mania.com/armory/?quest=11319)|Quest|Confirmed|Normal|[#201](https://github.com/wow-mania/Redemption/issues/201)
 |[Shadow Vault Decree](http://www.wow-mania.com/armory/?quest=12943)|Quest|Unconfirmed|Normal|
