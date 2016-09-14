@@ -4,7 +4,7 @@ All known 'bugs' are labeled underneath. When the status is Doable! we've confir
 
 If you want to report a bug, please read the topic [How to Properly Report an Issue](https://github.com/wow-mania/Redemption/wiki/How-to-Properly-Report-an-Issue) first.
 
-This list has been updated on: September 13, 2016.
+This list has been updated on: September 14, 2016.
 
 |Name                           |Category|Status|Priority|GitHub|(Expected) fix date|
 |:------------------------------|:------:|:----:|:------:|:----:|:-----------------:|
@@ -25,6 +25,7 @@ This list has been updated on: September 13, 2016.
 |[Blackhand's Command](http://www.wow-mania.com/armory/?quest=7761)|Dungeon|Unconfirmed|Normal
 |[Blackwing Lair - Nefarian](http://www.wow-mania.com/armory/?npc=11583)|Raid|Fixed|High|[#311](https://github.com/wow-mania/Redemption/issues/311)|September 9, 2016
 |[Blinding the Eyes in the Sky](http://www.wow-mania.com/armory/?quest=13313)|Quest|Doable!|Normal|[#282](https://github.com/wow-mania/Redemption/issues/282)
+|[Blood Craze](http://www.wow-mania.com/armory/?spell=16492)|Talent|Unconfirmed|High|[#341](https://github.com/wow-mania/Redemption/issues/341)
 |[Bloody Breakout](http://www.wow-mania.com/armory/?quest=12727)|Quest|Fixed|Normal|[#303](https://github.com/wow-mania/Redemption/issues/303)|September 7th, 2016
 |[Blueleaf Tubers](http://www.wow-mania.com/armory/?quest=1221)|Quest|Confirmed|Normal|[#226](https://github.com/wow-mania/Redemption/issues/226)
 |[Bodyguard for Hire](http://www.wow-mania.com/armory/?quest=5821)|Quest|Confirmed|Normal|[#262](https://github.com/wow-mania/Redemption/issues/262)
@@ -73,6 +74,7 @@ This list has been updated on: September 13, 2016.
 |[Gerenzo's Orders](http://www.wow-mania.com/armory/?quest=1090)|Quest|Confirmed|Normal|[#242](https://github.com/wow-mania/Redemption/issues/242)
 |[Get to Getry](http://www.wow-mania.com/armory/?quest=11703)|Quest|Fixed|Normal|[#290](https://github.com/wow-mania/Redemption/issues/290)|August 26th, 2016
 |[Gizelton Caravan](http://www.wow-mania.com/armory/?quest=5943)|Quest|Confirmed|Normal|[#261](https://github.com/wow-mania/Redemption/issues/261)
+|[Glyph of Sunder Armor](http://www.wow-mania.com/armory/?item=43427)|Glyph]Pending|High|[#217](https://github.com/wow-mania/Redemption/issues/217)|September 21, 2016
 |[Gods like Shiny Things](http://www.wow-mania.com/armory/?quest=12572)|Quest|Unconfirmed|Normal|
 |[Grace - Priest](http://www.wow-mania.com/armory/?spell=47517)|Talent|Confirmed|High|[#258](https://github.com/wow-mania/Redemption/issues/258)
 |[Guardian of the Monument](http://www.wow-mania.com/armory/?quest=11059)|Quest|Confirmed|Normal|[#185](https://github.com/wow-mania/Redemption/issues/185)
@@ -94,7 +96,7 @@ This list has been updated on: September 13, 2016.
 |[It Goes to 11...](http://www.wow-mania.com/armory/?quest=11421)|Quest|Fixed|Normal|[#162](https://github.com/wow-mania/Redemption/issues/162)|September 7th, 2016
 |[It Rolls Downhill](http://www.wow-mania.com/armory/?quest=12673)|Quest|Confirmed|High|[#334](https://github.com/wow-mania/Redemption/issues/334)
 |[It's a Fel Reaver, But with Heart](http://www.wow-mania.com/armory/?quest=10309)|Quest|Pending|Normal|[#117](https://github.com/wow-mania/Redemption/issues/117)|September 21, 2016
-|[It's All Fun and Games](http://www.wow-mania.com/armory/?quest=12887)|Quest|Confirmed|High|[#169](https://github.com/wow-mania/Redemption/issues/169)
+|[It's All Fun and Games](http://www.wow-mania.com/armory/?quest=12887)|Quest|Pending|High|[#169](https://github.com/wow-mania/Redemption/issues/169)|September 21, 2016
 |[Just Following Orders](http://www.wow-mania.com/armory/?quest=12540)|Quest|Confirmed|Normal|[#191](https://github.com/wow-mania/Redemption/issues/191)
 |[Karazhan - Attumen the Huntsmen](http://www.wow-mania.com/armory/?npc=15550)|Raid|Confirmed|High|[#259](https://github.com/wow-mania/Redemption/issues/259)
 |[Kharazan - Opera Event](http://www.wow-mania.com/armory/?npc=17533)|Raid|Confirmed|High|[#155](https://github.com/wow-mania/Redemption/issues/155)
@@ -176,7 +178,7 @@ This list has been updated on: September 13, 2016.
 |[The Defias Brotherhood](http://www.wow-mania.com/armory/?quest=142)|Quest|Confirmed|Normal|[#198](https://github.com/wow-mania/Redemption/issues/198)
 |[The Demon Hunter](http://www.wow-mania.com/armory/?quest=2744)|Quest|Confirmed|Normal|[#315](https://github.com/wow-mania/Redemption/issues/315)
 |[The Denouncement](http://www.wow-mania.com/armory/?quest=12273)|Quest|Confirmed|Normal|[#227](https://github.com/wow-mania/Redemption/issues/227)
-|[The Drakkensryd](http://www.wow-mania.com/armory/?quest=12886)|Quest|Doable!|High|[#264](https://github.com/wow-mania/Redemption/issues/264)
+|[The Drakkensryd](http://www.wow-mania.com/armory/?quest=12886)|Quest|Pending|High|[#264](https://github.com/wow-mania/Redemption/issues/264)|September 21, 2016
 |[The Fallen Sisters](http://www.wow-mania.com/armory/?quest=11314)|Quest|Confirmed|High|[#166](https://github.com/wow-mania/Redemption/issues/166)
 |[The Fate of Bloodbane](http://www.wow-mania.com/armory/?quest=13164)|Quest|Unconfirmed|Normal|
 |[The Fate of Kagrosh](http://www.wow-mania.com/armory/?quest=10601)|Quest|Confirmed|Normal|[#176](https://github.com/wow-mania/Redemption/issues/176)
