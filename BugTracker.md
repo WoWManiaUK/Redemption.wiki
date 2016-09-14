@@ -167,7 +167,7 @@ This list has been updated on: September 14, 2016.
 |[The Art of Being a Water Terror](http://www.wow-mania.com/armory/?quest=13091)|Quest|Confirmed|High|[#151](https://github.com/wow-mania/Redemption/issues/151)
 |[The Balance of Light and Shadow](http://www.wow-mania.com/armory/?quest=7622)|Quest|Unconfirmed|Normal|
 |[The Basilisk's Bite](http://www.wow-mania.com/armory/?quest=2601)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
-|[The Battle For The Ebon Hold - Patchwerk](http://www.wow-mania.com/armory/?quest=13166)|NPC|Pending|High|[#78](https://github.com/wow-mania/Redemption/issues/78)|September 21, 2016
+|[The Battle For The Ebon Hold - Patchwerk](http://www.wow-mania.com/armory/?quest=13166)|NPC|Fixed|High|[#78](https://github.com/wow-mania/Redemption/issues/78)|September 21, 2016
 |[The Big Bone Worm](http://www.wow-mania.com/armory/?quest=10930)|Quest|Confirmed|Normal|[97](https://github.com/wow-mania/Redemption/issues/97)
 |[The Black Knight's Fall](http://www.wow-mania.com/armory/?quest=13664)|Quest|Fixed|Normal|[#301](https://github.com/wow-mania/Redemption/issues/301)|September 7th, 2016
 |[The Blessing of Zim'Rhuk](http://www.wow-mania.com/armory/?quest=12655)|Quest|Confirmed|Normal|[#205](https://github.com/wow-mania/Redemption/issues/205)
