@@ -96,7 +96,7 @@ This list has been updated on: September 14, 2016.
 |[It Goes to 11...](http://www.wow-mania.com/armory/?quest=11421)|Quest|Fixed|Normal|[#162](https://github.com/wow-mania/Redemption/issues/162)|September 7th, 2016
 |[It Rolls Downhill](http://www.wow-mania.com/armory/?quest=12673)|Quest|Confirmed|High|[#334](https://github.com/wow-mania/Redemption/issues/334)
 |[It's a Fel Reaver, But with Heart](http://www.wow-mania.com/armory/?quest=10309)|Quest|Pending|Normal|[#117](https://github.com/wow-mania/Redemption/issues/117)|September 21, 2016
-|[It's All Fun and Games](http://www.wow-mania.com/armory/?quest=12887)|Quest|Pending|High|[#169](https://github.com/wow-mania/Redemption/issues/169)|September 21, 2016
+|[It's All Fun and Games](http://www.wow-mania.com/armory/?quest=12887)|Quest|Fixed|High|[#169](https://github.com/wow-mania/Redemption/issues/169)|September 21, 2016
 |[Just Following Orders](http://www.wow-mania.com/armory/?quest=12540)|Quest|Confirmed|Normal|[#191](https://github.com/wow-mania/Redemption/issues/191)
 |[Karazhan - Attumen the Huntsmen](http://www.wow-mania.com/armory/?npc=15550)|Raid|Confirmed|High|[#259](https://github.com/wow-mania/Redemption/issues/259)
 |[Kharazan - Opera Event](http://www.wow-mania.com/armory/?npc=17533)|Raid|Confirmed|High|[#155](https://github.com/wow-mania/Redemption/issues/155)
