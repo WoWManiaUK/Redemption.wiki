@@ -76,7 +76,7 @@ This list has been updated on: September 14, 2016.
 |[Gizelton Caravan](http://www.wow-mania.com/armory/?quest=5943)|Quest|Confirmed|Normal|[#261](https://github.com/wow-mania/Redemption/issues/261)
 |[Glyph of Sunder Armor](http://www.wow-mania.com/armory/?item=43427)|Glyph]Pending|High|[#217](https://github.com/wow-mania/Redemption/issues/217)|September 21, 2016
 |[Gods like Shiny Things](http://www.wow-mania.com/armory/?quest=12572)|Quest|Unconfirmed|Normal|
-|[Grace - Priest](http://www.wow-mania.com/armory/?spell=47517)|Talent|Confirmed|High|[#258](https://github.com/wow-mania/Redemption/issues/258)
+|[Grace - Priest](http://www.wow-mania.com/armory/?spell=47517)|Talent|Pending|High|[#258](https://github.com/wow-mania/Redemption/issues/258)|September 21, 2016
 |[Guardian of the Monument](http://www.wow-mania.com/armory/?quest=11059)|Quest|Confirmed|Normal|[#185](https://github.com/wow-mania/Redemption/issues/185)
 |[Gun'Drak - Gal'Darah](http://www.wow-mania.com/armory/?npc=29306)|Dungeon|Doable!|High|[#134](https://github.com/wow-mania/Redemption/issues/134)
 |[Heated Battle](http://www.wow-mania.com/armory/?quest=12448)|Quest|Confirmed|Normal|[#224](https://github.com/wow-mania/Redemption/issues/224)
