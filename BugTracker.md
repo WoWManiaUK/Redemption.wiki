@@ -120,7 +120,7 @@ This list has been updated on: September 14, 2016.
 |[Mutiny on the Mercy](http://www.wow-mania.com/armory/?quest=11527)|Quest|Doable!|Normal|[#270](https://github.com/wow-mania/Redemption/issues/270)
 |[Neltharaku](http://www.wow-mania.com/armory/?npc=21657)|NPC|Confirmed|Normal|[#142](https://github.com/wow-mania/Redemption/issues/142)
 |[Neutralizing the Plague, A & H](http://www.wow-mania.com/armory/?quest=13281)|Quest|Unconfirmed|Normal|
-|[No Place to Run](http://www.wow-mania.com/armory/?quest=12261)|Quest|Pending|Normal|[#203](https://github.com/wow-mania/Redemption/issues/203)|September 21st, 2016
+|[No Place to Run](http://www.wow-mania.com/armory/?quest=12261)|Quest|Fixed|Normal|[#203](https://github.com/wow-mania/Redemption/issues/203)|September 21st, 2016
 |[On Nethery Wings](http://www.wow-mania.com/armory/?quest=10438)|Quest|Confirmed|Normal|[#147](https://github.com/wow-mania/Redemption/issues/147)
 |[Patching Up](http://www.wow-mania.com/armory/?quest=11894)|Quest|Doable!|Normal|[#161](https://github.com/wow-mania/Redemption/issues/161)
 |[Pit of Saron - Cave Encounter](http://www.wow-mania.com/armory/?zone=4813)|Dungeon|Fixed|High|[#120](https://github.com/wow-mania/Redemption/issues/120)|August 31th, 2016
