@@ -148,7 +148,7 @@ This list has been updated on: September 14, 2016.
 |[Skywing](http://www.wow-mania.com/armory/?quest=10898)|Quest|Fixed|Normal|[#246](https://github.com/wow-mania/Redemption/issues/246)|August 25th, 2016
 |[Slay Loguhn](http://www.wow-mania.com/armory/?quest=11959)|Quest|Confirmed|Normal|[#149](https://github.com/wow-mania/Redemption/issues/149)
 |[Snickerfang Jowls](http://www.wow-mania.com/armory/?quest=2581)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
-|[Sniffing Out the Perpetrator, A & H](http://www.wow-mania.com/armory/?quest=12855)|Quest|Confirmed|Normal|[#288](https://github.com/wow-mania/Redemption/issues/288)
+|[Sniffing Out the Perpetrator, A & H](http://www.wow-mania.com/armory/?quest=12855)|Quest|Fixed|Normal|[#288](https://github.com/wow-mania/Redemption/issues/288)
 |[Spirit of the Boar](http://www.wow-mania.com/armory/?quest=2584)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
 |[Spiritual Domination](http://www.wow-mania.com/armory/?quest=2604)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
 |[Springing the Trap](http://www.wow-mania.com/armory/?quest=11969)|Quest|Fixed|Normal|[#297](https://github.com/wow-mania/Redemption/issues/297)|August 31th, 2016
