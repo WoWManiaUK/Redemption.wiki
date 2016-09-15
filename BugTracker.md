@@ -111,7 +111,6 @@ This list has been updated on: September 15, 2016.
 |[Last Rites](http://www.wow-mania.com/armory/?quest=12019)|Quest|Confirmed|Normal|[#178](https://github.com/wow-mania/Redemption/issues/178)
 |[Leader of the Bloodscale](http://www.wow-mania.com/armory/?quest=9817)|Quest|Confirmed|Normal|[#245](https://github.com/wow-mania/Redemption/issues/245)
 |[Leading the Charge](http://www.wow-mania.com/armory/?quest=13380)|Quest|Confirmed|Normal|[#266](https://github.com/wow-mania/Redemption/issues/266)
-|[Learning to Leave and Return: the Magical Way](http://www.wow-mania.com/armory/?quest=12790)|Quest|Unconfirmed|Normal|
 |[Load'er Up!](http://www.wow-mania.com/armory/?quest=11881)|Quest|Confirmed|Normal|[#344](https://github.com/wow-mania/Redemption/issues/344)
 |[Loramus](http://www.wow-mania.com/armory/?quest=3141)|Quest|Fixed|Normal|[#316](https://github.com/wow-mania/Redemption/issues/316)|September 9, 2016
 |[Lost Thunderbrew Recipe](http://www.wow-mania.com/armory/?quest=4134)|Quest|Confirmed|Normal|[#237](https://github.com/wow-mania/Redemption/issues/237)
