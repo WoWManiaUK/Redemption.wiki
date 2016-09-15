@@ -181,7 +181,7 @@ This list has been updated on: September 15, 2016.
 |[The Fallen Sisters](http://www.wow-mania.com/armory/?quest=11314)|Quest|Confirmed|High|[#166](https://github.com/wow-mania/Redemption/issues/166)
 |[The Fate of Bloodbane](http://www.wow-mania.com/armory/?quest=13164)|Quest|Unconfirmed|Normal|
 |[The Fate of Kagrosh](http://www.wow-mania.com/armory/?quest=10601)|Quest|Confirmed|Normal|[#176](https://github.com/wow-mania/Redemption/issues/176)
-|[The Fel and the Furious](http://www.wow-mania.com/armory/?quest=10612)|Quest|Confirmed|Normal|[#17](https://github.com/wow-mania/Redemption/issues/17)
+|[The Fel and the Furious](http://www.wow-mania.com/armory/?quest=10612)|Quest|Pending|Normal|[#17](https://github.com/wow-mania/Redemption/issues/17)|September 21, 2016
 |[The Flesh Giant Champion](http://www.wow-mania.com/armory/?quest=13235)|Quest|Unconfirmed|Normal|
 |[The Frost Wyrm and its Master](http://www.wow-mania.com/armory/?quest=11267)|Quest|Confirmed|High|[#194](https://github.com/wow-mania/Redemption/issues/194)
 |[The Grand Melee](http://www.wow-mania.com/armory/?quest=13745)|Quest|Doable!|Normal|[#32](https://github.com/wow-mania/Redemption/issues/32)
