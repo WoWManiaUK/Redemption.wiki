@@ -33,7 +33,7 @@ This list has been updated on: September 16, 2016.
 |[Cave Medicine](http://www.wow-mania.com/armory/?quest=13055)|Quest|Fixed|Normal|[#304](https://github.com/wow-mania/Redemption/issues/304)|September 7, 2016
 |[Cleverly Encrypted Letter](http://www.wow-mania.com/armory/?item=3521)|Item|Confirmed|Normal|[#233](https://github.com/wow-mania/Redemption/issues/233)
 |[Coilfang Ray](http://www.wow-mania.com/armory/?npc=21128)|NPC|Confirmed|Normal|[#170](https://github.com/wow-mania/Redemption/issues/170)
-|[Cold Hearted](http://www.wow-mania.com/armory/?quest=12856)|Quest|Pending|Normal|[#269](https://github.com/wow-mania/Redemption/issues/269)|September 21, 2016
+|[Cold Hearted](http://www.wow-mania.com/armory/?quest=12856)|Quest|Fixed|Normal|[#269](https://github.com/wow-mania/Redemption/issues/269)|September 21, 2016
 |[Consecration](http://www.wow-mania.com/armory/?spell=20924)|Spell|Fixed|High|[#5](https://github.com/wow-mania/Redemption/issues/5)|September 9, 2016
 |[Counterattack](http://www.wow-mania.com/armory/?quest=4021)|Quest|Confirmed|Normal|[#329](https://github.com/wow-mania/Redemption/issues/329)
 |[Dahlia's Tears](http://www.wow-mania.com/armory/?quest=13078)|Quest|Confirmed|Normal|[#243](https://github.com/wow-mania/Redemption/issues/243)
