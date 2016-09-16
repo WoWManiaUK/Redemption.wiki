@@ -18,7 +18,7 @@ This list has been updated on: September 16, 2016.
 |[Anatoly Will Talk](http://www.wow-mania.com/armory/?quest=12330)|Quest|Confirmed|Normal|[#167](https://github.com/wow-mania/Redemption/issues/167)
 |[Army of the Damned, A & H](http://www.wow-mania.com/armory/?quest=13395)|Quest|Fixed|High|[#321](https://github.com/wow-mania/Redemption/issues/321)|September 21, 2016
 |[Assault by Ground, A & H](http://www.wow-mania.com/armory/?quest=13301)|Quest|Fixed|Normal|[#250](https://github.com/wow-mania/Redemption/issues/250)|August 25th, 2016
-|[Basic Chemistry](http://www.wow-mania.com/armory/?quest=13279)|Quest|Pending|Normal|[#333](https://github.com/wow-mania/Redemption/issues/333)|September 21, 2016
+|[Basic Chemistry](http://www.wow-mania.com/armory/?quest=13279)|Quest|Fixed|Normal|[#333](https://github.com/wow-mania/Redemption/issues/333)|September 21, 2016
 |[Beat Bartleby](http://www.wow-mania.com/armory/?quest=1640)|Quest|Confirmed|Normal|[#163](https://github.com/wow-mania/Redemption/issues/163)
 |[Betrayal](http://www.wow-mania.com/armory/?quest=12713)|Quest|Fixed|Normal|[#302](https://github.com/wow-mania/Redemption/issues/302)|September 7, 2016
 |[Blackhand's Command](http://www.wow-mania.com/armory/?quest=7761)|Dungeon|Unconfirmed|Normal
