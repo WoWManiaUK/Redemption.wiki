@@ -139,7 +139,6 @@ This list has been updated on: September 16, 2016.
 |[Stunning Defeat at the Ring](http://www.wow-mania.com/armory/?quest=11300)|Quest|Confirmed|Normal|[#12](https://github.com/wow-mania/Redemption/issues/12)
 |[Subdue the Subduer](http://www.wow-mania.com/armory/?quest=11090)|Quest|Confirmed|Normal|[#190](https://github.com/wow-mania/Redemption/issues/190)
 |[Suntara Stones](http://www.wow-mania.com/armory/?quest=3367)|Quest|Fixed|Normal|[#299](https://github.com/wow-mania/Redemption/issues/299)|August 25, 2016
-|[Taming the Beast](http://www.wow-mania.com/armory/?quest=6085)|Quest|Unconfirmed|High|
 |[Terokk's Downfall](http://www.wow-mania.com/armory/?quest=11073)|Quest|Confirmed|Normal|[#327](https://github.com/wow-mania/Redemption/issues/327)
 |[Territorial Trespass](http://www.wow-mania.com/armory/?quest=13051)|Quest|Doable!|Normal|[#121](https://github.com/wow-mania/Redemption/issues/121)
 |[Test of Lore, A & H](http://www.wow-mania.com/armory/?quest=6627)|Quest|Doable|Normal|[#34](https://github.com/wow-mania/Redemption/issues/34)
