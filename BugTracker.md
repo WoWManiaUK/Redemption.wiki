@@ -27,7 +27,7 @@ This list has been updated on: September 16, 2016.
 |[Blood Craze](http://www.wow-mania.com/armory/?spell=16492)|Talent|Unconfirmed|High|[#341](https://github.com/wow-mania/Redemption/issues/341)
 |[Bloody Breakout](http://www.wow-mania.com/armory/?quest=12727)|Quest|Fixed|Normal|[#303](https://github.com/wow-mania/Redemption/issues/303)|September 7, 2016
 |[Blueleaf Tubers](http://www.wow-mania.com/armory/?quest=1221)|Quest|Confirmed|Normal|[#226](https://github.com/wow-mania/Redemption/issues/226)
-|[Bodyguard for Hire](http://www.wow-mania.com/armory/?quest=5821)|Quest|Confirmed|Normal|[#262](https://github.com/wow-mania/Redemption/issues/262)
+|[Bodyguard for Hire](http://www.wow-mania.com/armory/?quest=5821)|Quest|Fixed|Normal|[#262](https://github.com/wow-mania/Redemption/issues/262)|September 21, 2016
 |[Bury Those Cockroaches](http://www.wow-mania.com/armory/?quest=11608)|Quest|Confirmed|Normal|[#324](https://github.com/wow-mania/Redemption/issues/324)
 |[Captain Tyralius](http://www.wow-mania.com/armory/?quest=10422)|Quest|Confirmed|Normal|[#229](https://github.com/wow-mania/Redemption/issues/229)
 |[Cave Medicine](http://www.wow-mania.com/armory/?quest=13055)|Quest|Fixed|Normal|[#304](https://github.com/wow-mania/Redemption/issues/304)|September 7, 2016
