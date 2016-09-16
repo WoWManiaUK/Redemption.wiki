@@ -96,7 +96,6 @@ This list has been updated on: September 15, 2016.
 |[It Rolls Downhill](http://www.wow-mania.com/armory/?quest=12673)|Quest|Confirmed|High|[#334](https://github.com/wow-mania/Redemption/issues/334)
 |[It's a Fel Reaver, But with Heart](http://www.wow-mania.com/armory/?quest=10309)|Quest|Fixed|Normal|[#117](https://github.com/wow-mania/Redemption/issues/117)|September 21, 2016
 |[It's All Fun and Games](http://www.wow-mania.com/armory/?quest=12887)|Quest|Fixed|High|[#169](https://github.com/wow-mania/Redemption/issues/169)|September 21, 2016
-|[Just Following Orders](http://www.wow-mania.com/armory/?quest=12540)|Quest|Confirmed|Normal|[#191](https://github.com/wow-mania/Redemption/issues/191)
 |[Karazhan - Attumen the Huntsmen](http://www.wow-mania.com/armory/?npc=15550)|Raid|Confirmed|High|[#259](https://github.com/wow-mania/Redemption/issues/259)
 |[Kharazan - Opera Event](http://www.wow-mania.com/armory/?npc=17533)|Raid|Confirmed|High|[#155](https://github.com/wow-mania/Redemption/issues/155)
 |[Keeping Pace](http://www.wow-mania.com/armory/?quest=1190)|Quest|Confirmed|Normal|[#212](https://github.com/wow-mania/Redemption/issues/212)
@@ -194,7 +193,7 @@ This list has been updated on: September 15, 2016.
 |[The Madness Within](http://www.wow-mania.com/armory/?quest=7461)|Quest|Confirmed|Normal|[#126](https://github.com/wow-mania/Redemption/issues/126)
 |[The Missing Diplomat](http://www.wow-mania.com/armory/?quest=1249)|Quest|Confirmed|Normal|[#241](https://github.com/wow-mania/Redemption/issues/241)
 |[The Nightmare Manifests](http://www.wow-mania.com/armory/?quest=8736)|Quest|Confirmed|Normal|[#314](https://github.com/wow-mania/Redemption/issues/314)
-|The Oracles quest chain|Quest|Confirmed|High
+|[The Oracles](http://www.wow-mania.com/armory/?faction=1105) / [Frenzyheart](http://www.wow-mania.com/armory/?faction=1104)|Quest|Confirmed|High|[Project](https://github.com/wow-mania/Redemption/projects/2)
 |[The Perfect Dissemblance](http://www.wow-mania.com/armory/?quest=12260)|Quest|Unconfirmed|Normal
 |[The Plains of Nasam](http://www.wow-mania.com/armory/?quest=11652)|Quest|Confirmed|Normal|[#244](https://github.com/wow-mania/Redemption/issues/244)
 |[The Raven Stones](http://www.wow-mania.com/armory/?quest=10988)|Quest|Confirmed|Normal|[#323](https://github.com/wow-mania/Redemption/issues/323)
@@ -233,7 +232,6 @@ This list has been updated on: September 15, 2016.
 |[We Call Him Steelfeather](http://www.wow-mania.com/armory/?quest=11418)|Quest|Fixed|Normal|[#195](https://github.com/wow-mania/Redemption/issues/195)|September 7, 2016
 |[We Have the Power, A & H](http://www.wow-mania.com/armory/?quest=12131)|Quest|Doable!|Normal|[#283](https://github.com/wow-mania/Redemption/issues/283)
 |[What Is Going On?](http://www.wow-mania.com/armory/?quest=4001)|Quest|Unconfirmed|Normal
-|[Will of the Titans](http://www.wow-mania.com/armory/?quest=12705)|Quest|Unconfirmed|Normal|[#48](https://github.com/wow-mania/Redemption/issues/48)
 |[Willix the Importer](http://www.wow-mania.com/armory/?quest=1144)|Dungeon|Unconfirmed|Normal
 |Wintergarde Mausoleum spawns|Zone|Doable!|Normal|[#137](https://github.com/wow-mania/Redemption/issues/137)
 |[You, Robot](http://www.wow-mania.com/armory/?quest=10248)|Quest|Confirmed|Normal|[#153](https://github.com/wow-mania/Redemption/issues/153)
