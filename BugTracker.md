@@ -218,8 +218,7 @@ This list has been updated on: September 15, 2016.
 |[Trial of the Sea Lion](http://www.wow-mania.com/armory/?quest=30)|Quest|Unconfirmed|Normal|
 |[Troll Patrol: High Standards](http://www.wow-mania.com/armory/?quest=12502)|Quest|Confirmed|Normal|[#150](https://github.com/wow-mania/Redemption/issues/150)
 |[Turning Point](http://www.wow-mania.com/armory/?quest=10507)|Quest|Confirmed|Normal|[#223](https://github.com/wow-mania/Redemption/issues/223)
-|Ulduar |Raid |Confirmed|High
-|[Ulduar10 Siege/Demol/Chopper](http://www.wow-mania.com/armory/?zone=4273)|Raid |Confirmed|High|[#346](https://github.com/wow-mania/Redemption/issues/346)
+|[Ulduar 10](http://www.wow-mania.com/armory/?zone=4273)|Raid |Confirmed|High|[Project](https://github.com/wow-mania/Redemption/projects/3)
 |[Unholy Infusion](http://www.wow-mania.com/armory/?quest=24749)|Quest|Unconfirmed|Normal|
 |[Untold Truths](http://www.wow-mania.com/armory/?quest=11614)|Quest|Confirmed|Normal|[#285](https://github.com/wow-mania/Redemption/issues/285)
 |[UpperBRS Warchief Rend Blackhand](http://www.wow-mania.com/armory/?achievement=1307)|Dungeon|Fixed|Normal|[#319](https://github.com/wow-mania/Redemption/issues/319)|September 9, 2016
