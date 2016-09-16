@@ -4,7 +4,7 @@ All known 'bugs' are labeled underneath. When the status is Doable! we've confir
 
 If you want to report a bug, please read the topic [How to Properly Report an Issue](https://github.com/wow-mania/Redemption/wiki/How-to-Properly-Report-an-Issue) first.
 
-This list has been updated on: September 15, 2016.
+This list has been updated on: September 16, 2016.
 
 |Name                           |Category|Status|Priority|GitHub|(Expected) fix date|
 |:------------------------------|:------:|:----:|:------:|:----:|:-----------------:|
@@ -100,7 +100,7 @@ This list has been updated on: September 15, 2016.
 |[Kharazan - Opera Event](http://www.wow-mania.com/armory/?npc=17533)|Raid|Confirmed|High|[#155](https://github.com/wow-mania/Redemption/issues/155)
 |[Keeping Pace](http://www.wow-mania.com/armory/?quest=1190)|Quest|Confirmed|Normal|[#212](https://github.com/wow-mania/Redemption/issues/212)
 |[Keeping the Enemy at Bay](http://www.wow-mania.com/armory/?quest=11543)|Quest|Confirmed|Normal|[#318](https://github.com/wow-mania/Redemption/issues/318)
-|[Kharan's Tale](http://www.wow-mania.com/armory/?quest=4342)|Quest|Unconfirmed|Normal|[#342](https://github.com/wow-mania/Redemption/issues/342)
+|[Kharan's Tale](http://www.wow-mania.com/armory/?quest=4342)|Quest|Fixed|Normal|[#342](https://github.com/wow-mania/Redemption/issues/342)|September 21, 2016
 |[Kickin' Nass and Takin' Manes](http://www.wow-mania.com/armory/?quest=12630)|Quest|Confirmed|High|[#325](https://github.com/wow-mania/Redemption/issues/325)
 |[Killing Two Scourge With One Skeleton](http://www.wow-mania.com/armory/?quest=13144)|Quest|Confirmed|Normal|[#339](https://github.com/wow-mania/Redemption/issues/339)
 |[Krolmir, Hammer of Storms](http://www.wow-mania.com/armory/?quest=13010)|Quest|Fixed|High|[#336](https://github.com/wow-mania/Redemption/issues/336)|September 21, 2016
