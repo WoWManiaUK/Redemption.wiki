@@ -136,7 +136,7 @@ This list has been updated on: September 15, 2016.
 |[Rise, Obsidion!](http://www.wow-mania.com/armory/?quest=3566)|Quest|Confirmed|Normal|[#154](https://github.com/wow-mania/Redemption/issues/154)
 |[Rivenwood Captives](http://www.wow-mania.com/armory/?quest=11296)|Quest|Confirmed|Normal|[#236](https://github.com/wow-mania/Redemption/issues/236)
 |[Ruby Sanctum - Halion](http://www.wow-mania.com/armory/?npc=39863)|Raid|Confirmed|High|[#220](https://github.com/wow-mania/Redemption/issues/220)
-|[Sacred Cleansing](http://www.wow-mania.com/armory/?spell=53553)|Talent|Pending|High|[#322](https://github.com/wow-mania/Redemption/issues/322)|September 21, 2016
+|[Sacred Cleansing](http://www.wow-mania.com/armory/?spell=53553)|Talent|Pending|High|[#322](https://github.com/wow-mania/Redemption/issues/322)|Fixed
 |[Sarathstra, Scourge of the North](http://www.wow-mania.com/armory/?quest=12097)|Quest|Confirmed|Normal|[#214](https://github.com/wow-mania/Redemption/issues/214)
 |[Scare the Guano Out of Them!](http://www.wow-mania.com/armory/?quest=11154)|Quest|Confirmed|Normal|[#338](https://github.com/wow-mania/Redemption/issues/338)
 |[Scarlet Diversions](http://www.wow-mania.com/armory/?quest=5096)|Quest|Confirmed|High|[#189](https://github.com/wow-mania/Redemption/issues/189)
