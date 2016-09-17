@@ -4,7 +4,7 @@ All known 'bugs' are labeled underneath. When the status is Doable! we've confir
 
 If you want to report a bug, please read the topic [How to Properly Report an Issue](https://github.com/wow-mania/Redemption/wiki/How-to-Properly-Report-an-Issue) first.
 
-This list has been updated on: September 16, 2016.
+This list has been updated on: September 17, 2016.
 
 |Name                           |Category|Status|Priority|GitHub|(Expected) fix date|
 |:------------------------------|:------:|:----:|:------:|:----:|:-----------------:|
@@ -110,6 +110,7 @@ This list has been updated on: September 16, 2016.
 |[Mending Fences](http://www.wow-mania.com/armory/?quest=12915)|Quest|Fixed|Normal|[#289](https://github.com/wow-mania/Redemption/issues/289)|August 25, 2016
 |[Mutiny on the Mercy](http://www.wow-mania.com/armory/?quest=11527)|Quest|Doable!|Normal|[#270](https://github.com/wow-mania/Redemption/issues/270)
 |[Neltharaku](http://www.wow-mania.com/armory/?npc=21657)|NPC|Confirmed|Normal|[#142](https://github.com/wow-mania/Redemption/issues/142)
+|[Neutralizing the Plague](http://www.wow-mania.com/armory/?quest=13281)|Quest|Confirmed|Normal|[#347](https://github.com/wow-mania/Redemption/issues/347)
 |[No Place to Run](http://www.wow-mania.com/armory/?quest=12261)|Quest|Fixed|Normal|[#203](https://github.com/wow-mania/Redemption/issues/203)|September 21, 2016
 |[On Nethery Wings](http://www.wow-mania.com/armory/?quest=10438)|Quest|Confirmed|Normal|[#147](https://github.com/wow-mania/Redemption/issues/147)
 |[Patching Up](http://www.wow-mania.com/armory/?quest=11894)|Quest|Doable!|Normal|[#161](https://github.com/wow-mania/Redemption/issues/161)
