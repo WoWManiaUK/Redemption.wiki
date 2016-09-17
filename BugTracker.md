@@ -76,6 +76,7 @@ This list has been updated on: September 17, 2016.
 |[Gun'Drak - Gal'Darah](http://www.wow-mania.com/armory/?npc=29306)|Dungeon|Doable!|High|[#134](https://github.com/wow-mania/Redemption/issues/134)
 |[Heated Battle](http://www.wow-mania.com/armory/?quest=12448)|Quest|Confirmed|Normal|[#224](https://github.com/wow-mania/Redemption/issues/224)
 |[High Commander Halford Wyrmbane](http://www.wow-mania.com/armory/?quest=12174)|Quest|Pending|Normal|[#310](https://github.com/wow-mania/Redemption/issues/310)|September 7, 2016
+|[Honor Challenge](http://www.wow-mania.com/armory/?quest=12939)|Quest|Doable!|Normal|[#349](https://github.com/wow-mania/Redemption/issues/349)
 |[Humble Beginnings](http://www.wow-mania.com/armory/?quest=399)|Quest|Confirmed|Normal|[#230](https://github.com/wow-mania/Redemption/issues/230)
 |[I've Got a Flying Machine!](http://www.wow-mania.com/armory/?quest=11390)|Quest|Confirmed|Normal|[#196](https://github.com/wow-mania/Redemption/issues/196)
 |[In Dreams](http://www.wow-mania.com/armory/?quest=5944)|Quest|Confirmed|Normal|[#22](https://github.com/wow-mania/Redemption/issues/22)
