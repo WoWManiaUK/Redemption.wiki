@@ -96,6 +96,7 @@ This list has been updated on: September 17, 2016.
 |[Kharan's Tale](http://www.wow-mania.com/armory/?quest=4342)|Quest|Fixed|Normal|[#342](https://github.com/wow-mania/Redemption/issues/342)|September 21, 2016
 |[Kickin' Nass and Takin' Manes](http://www.wow-mania.com/armory/?quest=12630)|Quest|Confirmed|High|[#325](https://github.com/wow-mania/Redemption/issues/325)
 |[Killing Two Scourge With One Skeleton](http://www.wow-mania.com/armory/?quest=13144)|Quest|Confirmed|Normal|[#339](https://github.com/wow-mania/Redemption/issues/339)
+|[Kodo Roundup](http://www.wow-mania.com/armory/?quest=5561)|Quest|Confirmed|Normal|[#348](https://github.com/wow-mania/Redemption/issues/348)
 |[Krolmir, Hammer of Storms](http://www.wow-mania.com/armory/?quest=13010)|Quest|Fixed|High|[#336](https://github.com/wow-mania/Redemption/issues/336)|September 21, 2016
 |[Kurzen's Mystery](http://www.wow-mania.com/armory/?quest=207)|Quest|Confirmed|Normal|[#156](https://github.com/wow-mania/Redemption/issues/156)
 |[Lab Work](http://www.wow-mania.com/armory/?quest=12557)|Quest|Confirmed|Normal|[#249](https://github.com/wow-mania/Redemption/issues/249)
