@@ -139,6 +139,7 @@ This list has been updated on: September 17, 2016.
 |[Spirit of the Boar](http://www.wow-mania.com/armory/?quest=2584)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
 |[Spiritual Domination](http://www.wow-mania.com/armory/?quest=2604)|Quest|Doable!|Normal|[#267](https://github.com/wow-mania/Redemption/issues/267)
 |[Springing the Trap](http://www.wow-mania.com/armory/?quest=11969)|Quest|Fixed|Normal|[#297](https://github.com/wow-mania/Redemption/issues/297)|August 31th, 2016
+|[Steamtank Surprise](http://www.wow-mania.com/armory/?quest=12326)|Quest|Confirmed|Normal|[#350](https://github.com/wow-mania/Redemption/issues/350)
 |[Stunning Defeat at the Ring](http://www.wow-mania.com/armory/?quest=11300)|Quest|Confirmed|Normal|[#12](https://github.com/wow-mania/Redemption/issues/12)
 |[Subdue the Subduer](http://www.wow-mania.com/armory/?quest=11090)|Quest|Confirmed|Normal|[#190](https://github.com/wow-mania/Redemption/issues/190)
 |[Suntara Stones](http://www.wow-mania.com/armory/?quest=3367)|Quest|Fixed|Normal|[#299](https://github.com/wow-mania/Redemption/issues/299)|August 25, 2016
