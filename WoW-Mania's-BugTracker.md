@@ -12,5 +12,5 @@ An example of a properly reported bug can be found in the image below.
 
 ![](http://i.imgur.com/ptdzgIl.png)
 
-Note that the formatting starts in the title and it provides details bout the IDs of npc, item and quest.
+Note that the formatting starts with the title and it provides details bout the IDs of npc, item and quest.
 It's also useful to include the expected and actual behavior in the description.
