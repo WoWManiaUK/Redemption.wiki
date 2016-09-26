@@ -7,3 +7,10 @@ If you want to report a bug, please read the topic [How to Properly Report an Is
 Most bugs will have a milestone associated with them that can be used to estimate when the fix will be live.
 
 Please try to add as much information as possible when logging a new issue. Use [OpenWoW](http://wotlk.openwow.com/) as your source of information for quests, spells, NPC and object IDs. Adding this sort of information will simplify a lot our work.
+
+An example of a properly reported bug can be found in the image below.
+
+![](http://i.imgur.com/SOJn5y7.png)
+
+Note that the formatting starts in the title and it provides details bout the IDs of npc, item and quest.
+It's also useful to include the expected and actual behavior in the description.
