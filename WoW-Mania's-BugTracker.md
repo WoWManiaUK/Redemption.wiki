@@ -10,7 +10,7 @@ Please try to add as much information as possible when logging a new issue. Use 
 
 An example of a properly reported bug can be found in the image below.
 
-![](http://i.imgur.com/SOJn5y7.png)
+![](http://i.imgur.com/0Ho0WQL.png)
 
 Note that the formatting starts in the title and it provides details bout the IDs of npc, item and quest.
 It's also useful to include the expected and actual behavior in the description.
