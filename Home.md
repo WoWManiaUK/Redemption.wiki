@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/n2btoyI.png)
 
-Welcome to the Redemption wiki!
+Welcome to the WoW-Mania's Wiki!
 
 * [Intro](https://github.com/wow-mania/Redemption/wiki/WoW-Mania's-BugTracker)
 * [How to Properly Report an Issue](https://github.com/wow-mania/Redemption/wiki/How-to-Properly-Report-an-Issue)
