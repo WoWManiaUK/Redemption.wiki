@@ -1,3 +1,5 @@
+![](http://imgur.com/n2btoyI)
+
 Welcome to the Redemption wiki!
 
 * [Intro](https://github.com/wow-mania/Redemption/wiki/WoW-Mania's-BugTracker)
