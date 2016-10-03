@@ -1,4 +1,4 @@
-![](http://imgur.com/n2btoyI)
+![](http://i.imgur.com/n2btoyI.png)
 
 Welcome to the Redemption wiki!
 
