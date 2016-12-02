@@ -20,6 +20,10 @@ If the answers is yes to any of the points above you should NOT enter the issue 
   * Be descriptive and precise.
   * DO NOT log multiple issues in one!
 
+Please include links to reputable sources to confirm your statements. The acceptable list is:
+* http://wotlk.openwow.com/
+* http://www.wowhead.com/
+
 
 Now that you have read and understood the rules click on the link below to go to the issues repository:
 
