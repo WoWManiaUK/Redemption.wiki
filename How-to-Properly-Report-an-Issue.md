@@ -12,11 +12,12 @@ If the answers is yes to any of the points above you should NOT enter the issue 
 
 **Proper issue self checklist:**
 
-  * Are you using our client? (Note: don't even open issue if not)
-  * Are you using the latest Launcher? (Note: don't even open issue if not)
-  * Did I include the operating system I am using?
+  * Am I using our client? (Note: don't even open issue if not)
+  * Am I using the latest Launcher? (Note: don't even open issue if not)
   * Did I include the steps to reproduce the problem?
-  * Include NPC/Item/Spell names (or IDs) from wowhead.com
+  * Did I include the description of how it should work?
+  * Did I include the description of what is happening?
+  * Did I include NPC/Item/Spell names (or IDs) from wowhead.com or Armory?
   * Be descriptive and precise.
   * DO NOT log multiple issues in one!
 
