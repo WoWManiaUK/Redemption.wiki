@@ -12,8 +12,8 @@ If the answers is yes to any of the points above you should NOT enter the issue 
 
 **Proper issue self checklist:**
 
-  * Are you using our client?
-  * Are you using the latest Launcher?
+  * Are you using our client (don't even open issue if not)?
+  * Are you using the latest Launcher (don't even open issue if not)?
   * Did I include the operating system I am using?
   * Did I include the steps to reproduce the problem?
   * Include NPC/Item/Spell names (or IDs) from wowhead.com
