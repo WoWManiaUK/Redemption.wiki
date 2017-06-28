@@ -22,10 +22,14 @@ If the answers is yes to any of the points above you should NOT enter the issue 
   * DO NOT log multiple issues in one!
 
 Please include links to reputable sources to confirm your statements. The acceptable list is:
-* http://wotlk.openwow.com/
+* http://www.wow-mania.com/armory/
 * http://www.wowhead.com/
 
 
 Now that you have read and understood the rules click on the link below to go to the issues repository:
 
 https://github.com/wow-mania/Redemption/issues
+
+Remember that if you rush to log an "FAKE" issue you will be delaying the fix of "REAL" issues. So don't be lazy, try read the references about the quest, location of NPCs, spell values etc before logging an issue. Try to find workarounds where possible.
+
+Thank you!
