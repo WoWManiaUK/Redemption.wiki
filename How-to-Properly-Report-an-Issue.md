@@ -30,6 +30,6 @@ Now that you have read and understood the rules click on the link below to go to
 
 https://github.com/wow-mania/Redemption/issues
 
-Remember that if you rush to log an "FAKE" issue you will be delaying the fix of "REAL" issues. So don't be lazy, try read the references about the quest, location of NPCs, spell values etc before logging an issue. Try to find workarounds where possible.
+Remember that if you rush to log a "FAKE" issue you will be delaying the fix of "REAL" issues. So don't be lazy, try read the references about the quest, location of NPCs, spell values etc before logging an issue. Try to find workarounds where possible.
 
 Thank you!
