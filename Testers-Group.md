@@ -2,7 +2,7 @@
 
 First things first, here is a list of things you must know or do...
 
-* Make sure you re the instruction on how to create a new issue.
+* Make sure you read the instruction on how to create a new issue.
 * All tester should be part of our Dev/Test group on Skype.
 * Communicate with other members, let them know what you are up to.
 * Take the initiative on issues or types of issues (i.e. class or area specific).
