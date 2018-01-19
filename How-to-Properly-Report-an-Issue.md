@@ -19,11 +19,13 @@ If the answers is yes to any of the points above you should NOT enter the issue 
   * Did I include the description of what is happening?
   * Did I include NPC/Item/Spell names (or IDs) from wowhead.com or Armory?
   * Be descriptive and precise.
-  * DO NOT log multiple issues in one!
+  * DO NOT log multiple issues in one! (each boss/item/quest must have its own issue).
+
 
 Please include links to reputable sources to confirm your statements. The acceptable list is:
 * http://www.wow-mania.com/armory/
 * http://www.wowhead.com/
+We will ignore and potentially close issues with links to other server or unacceptable reference.
 
 
 Now that you have read and understood the rules click on the link below to go to the issues repository:
@@ -31,5 +33,7 @@ Now that you have read and understood the rules click on the link below to go to
 https://github.com/wow-mania/Redemption/issues
 
 Remember that if you rush to log a "FAKE" issue you will be delaying the fix of "REAL" issues. So don't be lazy, try read the references about the quest, location of NPCs, spell values etc before logging an issue. Try to find workarounds where possible.
+
+Another point to keep in mind is that we are **"Blizzlike"** not **Blizzard**. So if a fight or any other aspect of the game is not exactly as you remember but still functional and does not affect the continuity of the game we will not fix it unless we have nothing else to do (which is probably never). We do not have 200 developers to deal with everything so be selective about what you consider a bug. 
 
 Thank you!
