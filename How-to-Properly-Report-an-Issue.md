@@ -37,4 +37,5 @@ Remember that if you rush to log a "FAKE" issue you will be delaying the fix of 
 Another point to keep in mind is that we are **"Blizzlike"** not **Blizzard**. So if a fight or any other aspect of the game is not exactly as you remember but still functional and does not affect the continuity of the game we will not fix it unless we have nothing else to do (which is probably never). We do not have 200 developers to deal with everything so be selective about what you consider a bug. 
 
 Thank you!
+
 Janitor
