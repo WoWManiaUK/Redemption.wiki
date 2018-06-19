@@ -30,7 +30,7 @@ Basically, you should use this repository **ONLY** for game/server issues.
 * etc.
 
 ### What should I **NOT** log here?
-Anything that is NOT connected to the server itself but specifically to you. 
+Anything that is not connected to the server itself but specifically to you. 
 
 * Connection issues
 * Donation issues
