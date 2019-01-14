@@ -31,9 +31,11 @@ We will ignore and potentially close issues with links to other server or unacce
 Now that you have read and understood the rules click on the link below to go to the issues repository:
 
 WotLK Issues:
+
 https://github.com/wow-mania/Redemption/issues
 
 Cata Issues:
+
 https://github.com/WoWManiaUK/Blackwing-Lair/issues
 
 Remember that if you rush to log a "FAKE" issue you will be delaying the fix of "REAL" issues. So don't be lazy, try read the references about the quest, location of NPCs, spell values etc before logging an issue. Try to find workarounds where possible.
