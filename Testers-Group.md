@@ -14,4 +14,4 @@ If you are inactive for a long period of time without notice or do not effective
 
 # How to Join
 
-You can ask for more information via Skype or in-game with a Metaxa (GM) or Elagen (Player).
+You can ask for more information via Discord to @Maniac#4655
