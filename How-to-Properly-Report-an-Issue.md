@@ -34,10 +34,6 @@ WotLK Issues:
 
 https://github.com/wow-mania/Redemption/issues
 
-Cata Issues:
-
-https://github.com/WoWManiaUK/Blackwing-Lair/issues
-
 Remember that if you rush to log a "FAKE" issue you will be delaying the fix of "REAL" issues. So don't be lazy, try read the references about the quest, location of NPCs, spell values etc before logging an issue. Try to find workarounds where possible.
 
 Another point to keep in mind is that we are **"Blizzlike"** not **Blizzard**. So if a fight or any other aspect of the game is not exactly as you remember but still functional and does not affect the continuity of the game we will not fix it unless we have nothing else to do (which is probably never). We do not have 200 developers to deal with everything so be selective about what you consider a bug. 
