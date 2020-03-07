@@ -14,4 +14,4 @@ If you are inactive for a long period of time without notice or do not effective
 
 # How to Join
 
-You can ask for more information via Discord to @Maniac#4655
+You can ask for more information via Discord to @Aristo#2856
