@@ -1,4 +1,4 @@
-![](https://imgur.com/yG0f6qT.png)
+![](https://imgur.com/HybtPos)
 
 Welcome to the WoW-Mania's Wiki!
 
