@@ -14,4 +14,4 @@ If you are inactive for a long period of time without notice or do not effective
 
 # How to Join
 
-You can ask for more information via Discord to @Aristo#2856
+You can ask for more information via Discord by contacting Jeyrella on the Mania's user list, Tester section in the right hand side.
