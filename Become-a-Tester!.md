@@ -1,11 +1,11 @@
-# So you want to be a tester?
+# So you want to be a Tester?
 
 First things first, here is a list of things you must know or do...
 
-* Make sure you read the instruction on how to create a new issue.
-* All tester should be part of our Dev/Test group on Discord.
+* Make sure you fully understand how to create a new issue, and be able to guide others in how to do so.
 * Communicate with other members, let them know what you are up to.
 * Take the initiative on issues or types of issues (i.e. class or area specific).
+* All tester must be part of our Dev/Test group on Discord.
 
 # Rewards
 
