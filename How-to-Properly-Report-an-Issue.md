@@ -8,7 +8,7 @@ This is a simple guideline on how to report an issue in a way that makes it easi
   * Is it a personal or character-specific issue?
   * Is it a UI or addon issue?
 
-If the answers are yes to any of the points above you should NOT enter the issue here. Open a ticket.
+If the answers are yes to any of the points above you should NOT enter the issue here. Open a ticket in the game (click the red "?" mark on the micro menu.)
 
 **Proper issue self checklist:**
 
