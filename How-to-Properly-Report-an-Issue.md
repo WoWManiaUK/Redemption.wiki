@@ -6,9 +6,10 @@ This is a simple guideline on how to report an issue in a way that makes it easi
 
   * Search for an existing issue before reporting a problem as a new issue.
   * Is it a personal or character-specific issue?
-  * Is it a UI or addon issue?
+  * Check if it is a UI or addon issue? 
+  * Are you using the Mania Launcher, and cleared your cache?
 
-If the answers are yes to any of the points above you should NOT enter the issue here. Open a ticket in the game (click the red "?" mark on the micro menu.)
+If you have not completed any of the points above you should **NOT** enter the issue here.  If you need assistance with completing any of these points, open a ticket in the game (click the red "?" mark on the micro menu.)
 
 **Proper issue self checklist:**
 
@@ -34,9 +35,9 @@ WotLK Issues:
 
 https://github.com/WoWManiaUK/Redemption/issues
 
-Remember that if you rush to log a "FAKE" issue you will be delaying the fix of "REAL" issues. So don't be lazy, try to read the references about the quest, location of NPCs, spell values, etc before logging an issue. Try to find workarounds where possible.
+Remember that if you rush to log a "FAKE" issue you will be delaying the fix of "REAL" issues. The more detail you put, the quicker it can be looked at, so, don't be lazy! Read the references about the quest, location of NPCs, spell values, etc before logging an issue. Try to find workarounds where possible.
 
-Another point to keep in mind is that we are **"Blizzlike"** not **Blizzard**. So if a fight or any other aspect of the game is not exactly as you remember but still functional and does not affect the continuity of the game we will not fix it unless we have nothing else to do (which is probably never). We do not have 200 developers to deal with everything, so be selective about what you consider a bug. 
+Another point to keep in mind is that we are **"Blizzlike"** not **Blizzard**. So if a fight or any other aspect of the game is not exactly as you remember but still functional and does not affect the continuity of the game we will not fix it unless we have nothing else to do (which is probably never). **We do not have 200 developers to deal with everything, so be selective about what you consider a bug.**
 
 Thank you!
 
