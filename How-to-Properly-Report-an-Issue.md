@@ -11,25 +11,28 @@ This is a simple guideline on how to report an issue in a way that makes it easi
 
 If you have not completed any of the points above you should **NOT** enter the issue here.  If you need assistance with completing any of these points, open a ticket in the game (click the red "?" mark on the micro menu.)
 
-**Proper issue self checklist:**
+**Proper issue checklist:**
 
   * Am I using the Wow-Mania client? (Note: don't even open an issue if not)
-  * Am I using the latest Launcher? (Note: don't even open an issue if not)
-  * Did I include the steps to reproduce the problem?
-  * Did I include the description of how it should work?
-  * Did I include the description of what is happening?
+  * Am I using the latest Launcher? (if not, update it first. See https://wow-mania.com/downloads )
+  * Did I include the description of what is happening and a step by step guide on how to reproduce the problem?
+  * Did I attach a screenshot or video of the issue?
+  * Did I include the description of how it should work, **including source proof**?
   * Did I include NPC/Item/Spell names (or IDs) from wowhead.com or Armory?
-  * Be descriptive and precise.  (Remember: Screenshots and/or video can be the best description possible :) )
+
+Other Tips to help us help you
+  * While we are as flexible as possible, our general position is that of status quo; i.e. we do not change unless we can _**prove**_ how it is wrong.  
+  * Be descriptive and precise.  (We are a small but dedicated team and not all of us have English as our first language - or even the 2nd.  Remember: Screenshots and/or video can be the best description possible :) )
   * DO NOT log multiple issues in one (each boss/item/quest must have its own issue).
 
 
 Please include links to reputable sources to confirm your statements. The acceptable list is:
 * http://www.wow-mania.com/armory/
 * http://www.wowhead.com/
-We will ignore and potentially close issues with links to other server or unacceptable reference materials.
+We may potentially immediately close issues with links to other server or unacceptable reference materials.
 
 
-Now that you have read and understood the rules click on the link below to go to the issues repository:
+Now that you have read and understood the guidelines click on the link below to go to the issues repository:
 
 WotLK Issues:
 
