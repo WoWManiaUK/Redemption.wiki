@@ -29,6 +29,8 @@ Other Tips to help us help you
 Please include links to reputable sources to confirm your statements. The acceptable list is:
 * http://www.wow-mania.com/armory/
 * http://www.wowhead.com/
+Any source videos should show as it was before October 2010 i.e. not "Classic WoW" versions, as these do not always accurately portray actual WotLK retail experiences.
+
 We may potentially immediately close issues with links to other server or unacceptable reference materials.
 
 
